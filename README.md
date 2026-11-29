@@ -108,6 +108,20 @@ Then rebuild the fonts with `tools/build_fonts.py` and run the checks above.
   with the answer, or is another known reading of the glyph. This filters obvious overlaps but
   cannot guarantee that no wrong option is a near-synonym.
 
+### Quality estimate
+
+A second language-model pass (not a human review) audited 300 randomly sampled generated
+cards on 2026-11-30:
+
+| Deck | Sample | Wrong gloss or unfair options | Any problem, including minor ones |
+| --- | --- | --- | --- |
+| Mandarin | 200 | 3 (1.5%) | 14 (7.0%) |
+| Chữ Nôm | 100 | 4 (4.0%) | 14 (14.0%) |
+
+Typical problems: a Nôm gloss taken from a different word with the same spelling, a Vietnamese
+gloss that is broader than the English one, and a wrong option that is a near-synonym of the
+answer.
+
 ## Sources and reuse terms
 
 **Tiếng Trung, all levels.** Simplified and traditional forms and pinyin come from
