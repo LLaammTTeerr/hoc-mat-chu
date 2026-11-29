@@ -23,8 +23,9 @@
 - Nothing.
 
 ## Next
-- Branch `feat/hoc-mat-chu` holds the expansion; `main` (deployed at https://hannom.lamter.cc,
-  HTTPS enforced) is still the 20+20 version until the branch is merged.
+- The expansion is merged to `main` and live at https://hannom.lamter.cc (HTTPS enforced),
+  deployed 2026-11-30. Later changes: work on `feat/hoc-mat-chu` or a new branch, ask before
+  merging to `main`.
 - Source downloads (CC-CEDICT, jieba dict, Unihan, Kaikki, vi_50k, fonts) were in the session
   scratchpad and are not in the repo; README lists where to get them.
 - Possible follow-ups: review the machine-written glosses level by level; add Wiktionary-only
