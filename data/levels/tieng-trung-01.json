@@ -1,0 +1,7195 @@
+{
+ "meta": {
+  "deck": "tieng-trung",
+  "level": 1,
+  "generated": true,
+  "lang": "zh-Hans",
+  "readingLabel": {
+   "vi": "Pinyin",
+   "en": "Pinyin"
+  },
+  "notice": {
+   "vi": "Thẻ tạo tự động từ CC-CEDICT; nghĩa rút gọn và bản dịch tiếng Việt do máy viết, chưa được hiệu đính.",
+   "en": "Generated automatically from CC-CEDICT; the short glosses and Vietnamese translations are machine-written and unreviewed."
+  },
+  "source": {
+   "name": "CC-CEDICT",
+   "publisher": "MDBG",
+   "release": "2026-11-29",
+   "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": "Characters, traditional forms, pinyin and example words come from CC-CEDICT © CC-CEDICT contributors, published by MDBG under CC BY-SA 4.0. Order and choice of reading and example use word frequencies from jieba (MIT).",
+  "changes": "Adaptations by Học mặt chữ: numbered pinyin converted to tone marks; one reading, one short English gloss and one example word selected per character; Vietnamese glosses machine-translated; wrong options drawn automatically from other cards. Cards marked checked are the hand-checked starter cards. This file is redistributed under CC BY-SA 4.0."
+ },
+ "cards": [
+  {
+   "id": "zh-u4e00",
+   "glyph": "一",
+   "reading": "yī",
+   "example": {
+    "text": "一个",
+    "traditional": "一個",
+    "reading": "yīge"
+   },
+   "vi": {
+    "meaning": "một",
+    "distractors": ["mười nghìn", "năm", "hai"],
+    "note": "一 đọc là yī, nghĩa là “một”. Ví dụ: 一个 (yīge) nghĩa là “một cái”."
+   },
+   "en": {
+    "meaning": "one",
+    "distractors": ["ten thousand", "five", "two"],
+    "note": "一 is read yī and means “one”. Example: 一个 (yīge) means “one”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=一",
+    "key": "一"
+   }
+  },
+  {
+   "id": "zh-u662f",
+   "glyph": "是",
+   "reading": "shì",
+   "example": {
+    "text": "不是",
+    "reading": "bùshì"
+   },
+   "vi": {
+    "meaning": "là",
+    "distractors": ["bổ nhiệm", "cai trị", "học"],
+    "note": "是 đọc là shì, nghĩa là “là”. Ví dụ: 不是 (bùshì) nghĩa là “không phải”."
+   },
+   "en": {
+    "meaning": "to be",
+    "distractors": ["to appoint", "to govern", "to study"],
+    "note": "是 is read shì and means “to be”. Example: 不是 (bùshì) means “is not”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=是",
+    "key": "是"
+   }
+  },
+  {
+   "id": "zh-u4eba",
+   "checked": true,
+   "glyph": "人",
+   "reading": "rén",
+   "example": {
+    "text": "大人",
+    "reading": "dàren"
+   },
+   "vi": {
+    "meaning": "con người",
+    "distractors": ["con vật", "cây cối", "đồ vật"],
+    "note": "Trong từ 大人 (dàren), 大 là “lớn”, còn 人 nghĩa là “người”. 大人 là người lớn."
+   },
+   "en": {
+    "meaning": "person",
+    "distractors": ["animal", "plant", "object"],
+    "note": "In 大人 (dàren), 大 means “big” and 人 means “person”. 大人 is an adult."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=人",
+    "key": "人"
+   }
+  },
+  {
+   "id": "zh-u4e86",
+   "glyph": "了",
+   "reading": "le",
+   "example": {
+    "text": "为了",
+    "traditional": "為了",
+    "reading": "wèile"
+   },
+   "vi": {
+    "meaning": "trợ từ hoàn thành",
+    "distractors": ["trợ từ tiếp diễn", "tiền tố thứ tự", "hậu tố nghi vấn"],
+    "note": "了 đọc là le, nghĩa là “trợ từ hoàn thành”. Ví dụ: 为了 (wèile) nghĩa là “để”."
+   },
+   "en": {
+    "meaning": "completed action particle",
+    "distractors": ["continuous aspect particle", "ordinal prefix", "question word suffix"],
+    "note": "了 is read le and means “completed action particle”. Example: 为了 (wèile) means “in order to”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=了",
+    "key": "了"
+   }
+  },
+  {
+   "id": "zh-u4e0d",
+   "glyph": "不",
+   "reading": "bù",
+   "example": {
+    "text": "不是",
+    "reading": "bùshì"
+   },
+   "vi": {
+    "meaning": "không",
+    "distractors": ["thường", "mới", "nhất"],
+    "note": "不 đọc là bù, nghĩa là “không”. Ví dụ: 不是 (bùshì) nghĩa là “không phải”."
+   },
+   "en": {
+    "meaning": "not",
+    "distractors": ["often", "only then", "most"],
+    "note": "不 is read bù and means “not”. Example: 不是 (bùshì) means “is not”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=不",
+    "key": "不"
+   }
+  },
+  {
+   "id": "zh-u5728",
+   "glyph": "在",
+   "reading": "zài",
+   "example": {
+    "text": "现在",
+    "traditional": "現在",
+    "reading": "xiànzài"
+   },
+   "vi": {
+    "meaning": "ở",
+    "distractors": ["thay đổi", "dậy", "quay về"],
+    "note": "在 đọc là zài, nghĩa là “ở”. Ví dụ: 现在 (xiànzài) nghĩa là “bây giờ”."
+   },
+   "en": {
+    "meaning": "to be at",
+    "distractors": ["to change", "to rise", "to return"],
+    "note": "在 is read zài and means “to be at”. Example: 现在 (xiànzài) means “now”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=在",
+    "key": "在"
+   }
+  },
+  {
+   "id": "zh-u6709",
+   "glyph": "有",
+   "reading": "yǒu",
+   "example": {
+    "text": "没有",
+    "traditional": "沒有",
+    "reading": "méiyǒu"
+   },
+   "vi": {
+    "meaning": "có",
+    "distractors": ["vào", "xách", "bàn bạc"],
+    "note": "有 đọc là yǒu, nghĩa là “có”. Ví dụ: 没有 (méiyǒu) nghĩa là “không có”."
+   },
+   "en": {
+    "meaning": "to have",
+    "distractors": ["to enter", "to lift", "to discuss"],
+    "note": "有 is read yǒu and means “to have”. Example: 没有 (méiyǒu) means “to not have”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=有",
+    "key": "有"
+   }
+  },
+  {
+   "id": "zh-u5927",
+   "glyph": "大",
+   "reading": "dà",
+   "example": {
+    "text": "大学",
+    "traditional": "大學",
+    "reading": "dàxué"
+   },
+   "vi": {
+    "meaning": "to",
+    "distractors": ["cao", "trong", "đúng"],
+    "note": "大 đọc là dà, nghĩa là “to”. Ví dụ: 大学 (dàxué) nghĩa là “trường đại học”."
+   },
+   "en": {
+    "meaning": "big",
+    "distractors": ["tall", "clear", "correct"],
+    "note": "大 is read dà and means “big”. Example: 大学 (dàxué) means “university”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=大",
+    "key": "大"
+   }
+  },
+  {
+   "id": "zh-u4e2d",
+   "glyph": "中",
+   "reading": "zhōng",
+   "example": {
+    "text": "其中",
+    "reading": "qízhōng"
+   },
+   "vi": {
+    "meaning": "giữa",
+    "distractors": ["biển", "núi", "dân tộc"],
+    "note": "中 đọc là zhōng, nghĩa là “giữa”. Ví dụ: 其中 (qízhōng) nghĩa là “trong số đó”."
+   },
+   "en": {
+    "meaning": "middle",
+    "distractors": ["sea", "mountain", "ethnic group"],
+    "note": "中 is read zhōng and means “middle”. Example: 其中 (qízhōng) means “among”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=中",
+    "key": "中"
+   }
+  },
+  {
+   "id": "zh-u56fd",
+   "glyph": "国",
+   "traditional": "國",
+   "reading": "guó",
+   "example": {
+    "text": "国家",
+    "traditional": "國家",
+    "reading": "guójiā"
+   },
+   "vi": {
+    "meaning": "nước",
+    "distractors": ["núi", "chấm", "màu"],
+    "note": "国 đọc là guó, nghĩa là “nước”. Ví dụ: 国家 (guójiā) nghĩa là “đất nước”."
+   },
+   "en": {
+    "meaning": "country",
+    "distractors": ["mountain", "dot", "color"],
+    "note": "国 is read guó and means “country”. Example: 国家 (guójiā) means “country”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=国",
+    "key": "国"
+   }
+  },
+  {
+   "id": "zh-u548c",
+   "glyph": "和",
+   "reading": "hé",
+   "example": {
+    "text": "和平",
+    "reading": "hépíng"
+   },
+   "vi": {
+    "meaning": "và",
+    "distractors": ["này", "vì", "ở"],
+    "note": "和 đọc là hé, nghĩa là “và”. Ví dụ: 和平 (hépíng) nghĩa là “hòa bình”."
+   },
+   "en": {
+    "meaning": "and",
+    "distractors": ["this", "because", "at"],
+    "note": "和 is read hé and means “and”. Example: 和平 (hépíng) means “peace”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=和",
+    "key": "和"
+   }
+  },
+  {
+   "id": "zh-u4e3a",
+   "glyph": "为",
+   "traditional": "為",
+   "reading": "wéi",
+   "example": {
+    "text": "成为",
+    "traditional": "成為",
+    "reading": "chéngwéi"
+   },
+   "vi": {
+    "meaning": "làm",
+    "distractors": ["ra", "quay về", "khiến"],
+    "note": "为 đọc là wéi, nghĩa là “làm”. Ví dụ: 成为 (chéngwéi) nghĩa là “trở thành”."
+   },
+   "en": {
+    "meaning": "to act as",
+    "distractors": ["to go out", "to return", "to make"],
+    "note": "为 is read wéi and means “to act as”. Example: 成为 (chéngwéi) means “to become”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=为",
+    "key": "为"
+   }
+  },
+  {
+   "id": "zh-u8fd9",
+   "glyph": "这",
+   "traditional": "這",
+   "reading": "zhè",
+   "example": {
+    "text": "这个",
+    "traditional": "這個",
+    "reading": "zhège"
+   },
+   "vi": {
+    "meaning": "này",
+    "distractors": ["hướng về", "và", "giữa"],
+    "note": "这 đọc là zhè, nghĩa là “này”. Ví dụ: 这个 (zhège) nghĩa là “cái này”."
+   },
+   "en": {
+    "meaning": "this",
+    "distractors": ["towards", "and", "between"],
+    "note": "这 is read zhè and means “this”. Example: 这个 (zhège) means “this”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=这",
+    "key": "这"
+   }
+  },
+  {
+   "id": "zh-u4e0a",
+   "glyph": "上",
+   "reading": "shàng",
+   "example": {
+    "text": "以上",
+    "reading": "yǐshàng"
+   },
+   "vi": {
+    "meaning": "trên",
+    "distractors": ["tim", "dưới", "chữ viết"],
+    "note": "上 đọc là shàng, nghĩa là “trên”. Ví dụ: 以上 (yǐshàng) nghĩa là “trở lên”."
+   },
+   "en": {
+    "meaning": "up",
+    "distractors": ["heart", "down", "writing"],
+    "note": "上 is read shàng and means “up”. Example: 以上 (yǐshàng) means “or more”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=上",
+    "key": "上"
+   }
+  },
+  {
+   "id": "zh-u4ed6",
+   "glyph": "他",
+   "reading": "tā",
+   "example": {
+    "text": "他们",
+    "traditional": "他們",
+    "reading": "tāmen"
+   },
+   "vi": {
+    "meaning": "anh ấy",
+    "distractors": ["ở", "mỗi", "hướng về"],
+    "note": "他 đọc là tā, nghĩa là “anh ấy”. Ví dụ: 他们 (tāmen) nghĩa là “họ”."
+   },
+   "en": {
+    "meaning": "he",
+    "distractors": ["at", "each", "towards"],
+    "note": "他 is read tā and means “he”. Example: 他们 (tāmen) means “they”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=他",
+    "key": "他"
+   }
+  },
+  {
+   "id": "zh-u4e2a",
+   "glyph": "个",
+   "traditional": "個",
+   "reading": "gè",
+   "example": {
+    "text": "一个",
+    "traditional": "一個",
+    "reading": "yīge"
+   },
+   "vi": {
+    "meaning": "lượng từ chung",
+    "distractors": ["trợ từ văn ngôn", "hậu tố giảm nhẹ", "trợ từ hoàn thành"],
+    "note": "个 đọc là gè, nghĩa là “lượng từ chung”. Ví dụ: 一个 (yīge) nghĩa là “một cái”."
+   },
+   "en": {
+    "meaning": "general measure word",
+    "distractors": ["literary particle", "diminutive suffix", "completed action particle"],
+    "note": "个 is read gè and means “general measure word”. Example: 一个 (yīge) means “one”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=个",
+    "key": "个"
+   }
+  },
+  {
+   "id": "zh-u5730",
+   "glyph": "地",
+   "reading": "dì",
+   "example": {
+    "text": "地方",
+    "reading": "dìfāng"
+   },
+   "vi": {
+    "meaning": "đất",
+    "distractors": ["nước", "tay", "thế giới"],
+    "note": "地 đọc là dì, nghĩa là “đất”. Ví dụ: 地方 (dìfāng) nghĩa là “nơi”."
+   },
+   "en": {
+    "meaning": "ground",
+    "distractors": ["country", "hand", "world"],
+    "note": "地 is read dì and means “ground”. Example: 地方 (dìfāng) means “place”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=地",
+    "key": "地"
+   }
+  },
+  {
+   "id": "zh-u5e74",
+   "glyph": "年",
+   "reading": "nián",
+   "example": {
+    "text": "年代",
+    "reading": "niándài"
+   },
+   "vi": {
+    "meaning": "năm",
+    "distractors": ["chủ", "thời gian", "phủ"],
+    "note": "年 đọc là nián, nghĩa là “năm”. Ví dụ: 年代 (niándài) nghĩa là “thập niên”."
+   },
+   "en": {
+    "meaning": "year",
+    "distractors": ["owner", "time", "government office"],
+    "note": "年 is read nián and means “year”. Example: 年代 (niándài) means “decade”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=年",
+    "key": "年"
+   }
+  },
+  {
+   "id": "zh-u6765",
+   "glyph": "来",
+   "traditional": "來",
+   "reading": "lái",
+   "example": {
+    "text": "起来",
+    "traditional": "起來",
+    "reading": "qǐlai"
+   },
+   "vi": {
+    "meaning": "đến",
+    "distractors": ["ở", "lớn lên", "thấy"],
+    "note": "来 đọc là lái, nghĩa là “đến”. Ví dụ: 起来 (qǐlai) nghĩa là “đứng dậy”."
+   },
+   "en": {
+    "meaning": "to come",
+    "distractors": ["to be at", "to grow", "to see"],
+    "note": "来 is read lái and means “to come”. Example: 起来 (qǐlai) means “to get up”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=来",
+    "key": "来"
+   }
+  },
+  {
+   "id": "zh-u6211",
+   "glyph": "我",
+   "reading": "wǒ",
+   "example": {
+    "text": "我们",
+    "traditional": "我們",
+    "reading": "wǒmen"
+   },
+   "vi": {
+    "meaning": "tôi",
+    "distractors": ["cô ấy", "ở", "mấy"],
+    "note": "我 đọc là wǒ, nghĩa là “tôi”. Ví dụ: 我们 (wǒmen) nghĩa là “chúng tôi”."
+   },
+   "en": {
+    "meaning": "i",
+    "distractors": ["she", "at", "how many"],
+    "note": "我 is read wǒ and means “i”. Example: 我们 (wǒmen) means “we”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=我",
+    "key": "我"
+   }
+  },
+  {
+   "id": "zh-u4f1a",
+   "glyph": "会",
+   "traditional": "會",
+   "reading": "huì",
+   "example": {
+    "text": "社会",
+    "traditional": "社會",
+    "reading": "shèhuì"
+   },
+   "vi": {
+    "meaning": "biết",
+    "distractors": ["nói", "quản lý", "học"],
+    "note": "会 đọc là huì, nghĩa là “biết”. Ví dụ: 社会 (shèhuì) nghĩa là “xã hội”."
+   },
+   "en": {
+    "meaning": "can",
+    "distractors": ["to speak", "to manage", "to study"],
+    "note": "会 is read huì and means “can”. Example: 社会 (shèhuì) means “society”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=会",
+    "key": "会"
+   }
+  },
+  {
+   "id": "zh-u4ee5",
+   "glyph": "以",
+   "reading": "yǐ",
+   "example": {
+    "text": "可以",
+    "reading": "kěyǐ"
+   },
+   "vi": {
+    "meaning": "bằng",
+    "distractors": ["người", "như", "mà"],
+    "note": "以 đọc là yǐ, nghĩa là “bằng”. Ví dụ: 可以 (kěyǐ) nghĩa là “có thể”."
+   },
+   "en": {
+    "meaning": "by means of",
+    "distractors": ["one who", "as if", "and yet"],
+    "note": "以 is read yǐ and means “by means of”. Example: 可以 (kěyǐ) means “can”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=以",
+    "key": "以"
+   }
+  },
+  {
+   "id": "zh-u5230",
+   "glyph": "到",
+   "reading": "dào",
+   "example": {
+    "text": "得到",
+    "reading": "dédào"
+   },
+   "vi": {
+    "meaning": "đến",
+    "distractors": ["dùng", "ủy thác", "quản lý"],
+    "note": "到 đọc là dào, nghĩa là “đến”. Ví dụ: 得到 (dédào) nghĩa là “nhận được”."
+   },
+   "en": {
+    "meaning": "to arrive",
+    "distractors": ["to use", "to entrust", "to manage"],
+    "note": "到 is read dào and means “to arrive”. Example: 得到 (dédào) means “to get”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=到",
+    "key": "到"
+   }
+  },
+  {
+   "id": "zh-u65f6",
+   "glyph": "时",
+   "traditional": "時",
+   "reading": "shí",
+   "example": {
+    "text": "时间",
+    "traditional": "時間",
+    "reading": "shíjiān"
+   },
+   "vi": {
+    "meaning": "thời gian",
+    "distractors": ["chiến tranh", "lượng", "đất"],
+    "note": "时 đọc là shí, nghĩa là “thời gian”. Ví dụ: 时间 (shíjiān) nghĩa là “thời gian”."
+   },
+   "en": {
+    "meaning": "time",
+    "distractors": ["war", "quantity", "ground"],
+    "note": "时 is read shí and means “time”. Example: 时间 (shíjiān) means “time”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=时",
+    "key": "时"
+   }
+  },
+  {
+   "id": "zh-u8981",
+   "glyph": "要",
+   "reading": "yào",
+   "example": {
+    "text": "主要",
+    "reading": "zhǔyào"
+   },
+   "vi": {
+    "meaning": "muốn",
+    "distractors": ["làm", "vào", "đợi"],
+    "note": "要 đọc là yào, nghĩa là “muốn”. Ví dụ: 主要 (zhǔyào) nghĩa là “chủ yếu”."
+   },
+   "en": {
+    "meaning": "to want",
+    "distractors": ["to act as", "to enter", "to wait"],
+    "note": "要 is read yào and means “to want”. Example: 主要 (zhǔyào) means “main”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=要",
+    "key": "要"
+   }
+  },
+  {
+   "id": "zh-u51fa",
+   "glyph": "出",
+   "reading": "chū",
+   "example": {
+    "text": "出来",
+    "traditional": "出來",
+    "reading": "chūlái"
+   },
+   "vi": {
+    "meaning": "ra",
+    "distractors": ["báo cáo", "nghĩ", "vào"],
+    "note": "出 đọc là chū, nghĩa là “ra”. Ví dụ: 出来 (chūlái) nghĩa là “đi ra”."
+   },
+   "en": {
+    "meaning": "to go out",
+    "distractors": ["to report", "to think", "to enter"],
+    "note": "出 is read chū and means “to go out”. Example: 出来 (chūlái) means “to come out”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=出",
+    "key": "出"
+   }
+  },
+  {
+   "id": "zh-u7684",
+   "glyph": "的",
+   "reading": "de",
+   "example": {
+    "text": "真的",
+    "reading": "zhēnde"
+   },
+   "vi": {
+    "meaning": "trợ từ sở hữu",
+    "distractors": ["trợ từ hoàn thành", "trợ từ tiếp diễn", "hậu tố nghi vấn"],
+    "note": "的 đọc là de, nghĩa là “trợ từ sở hữu”. Ví dụ: 真的 (zhēnde) nghĩa là “thật sự”."
+   },
+   "en": {
+    "meaning": "possessive particle",
+    "distractors": ["completed action particle", "continuous aspect particle", "question word suffix"],
+    "note": "的 is read de and means “possessive particle”. Example: 真的 (zhēnde) means “really”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=的",
+    "key": "的"
+   }
+  },
+  {
+   "id": "zh-u751f",
+   "glyph": "生",
+   "reading": "shēng",
+   "example": {
+    "text": "生产",
+    "traditional": "生產",
+    "reading": "shēngchǎn"
+   },
+   "vi": {
+    "meaning": "sinh ra",
+    "distractors": ["muốn", "xử lý", "xách"],
+    "note": "生 đọc là shēng, nghĩa là “sinh ra”. Ví dụ: 生产 (shēngchǎn) nghĩa là “sản xuất”."
+   },
+   "en": {
+    "meaning": "to be born",
+    "distractors": ["to want", "to deal with", "to lift"],
+    "note": "生 is read shēng and means “to be born”. Example: 生产 (shēngchǎn) means “to produce”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=生",
+    "key": "生"
+   }
+  },
+  {
+   "id": "zh-u5b66",
+   "glyph": "学",
+   "traditional": "學",
+   "reading": "xué",
+   "example": {
+    "text": "学生",
+    "traditional": "學生",
+    "reading": "xuésheng"
+   },
+   "vi": {
+    "meaning": "học",
+    "distractors": ["trải qua", "nói", "đến"],
+    "note": "学 đọc là xué, nghĩa là “học”. Ví dụ: 学生 (xuésheng) nghĩa là “học sinh”."
+   },
+   "en": {
+    "meaning": "to study",
+    "distractors": ["to pass through", "to speak", "to arrive"],
+    "note": "学 is read xué and means “to study”. Example: 学生 (xuésheng) means “student”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=学",
+    "key": "学"
+   }
+  },
+  {
+   "id": "zh-u8bf4",
+   "glyph": "说",
+   "traditional": "說",
+   "reading": "shuō",
+   "example": {
+    "text": "说道",
+    "traditional": "說道",
+    "reading": "shuōdào"
+   },
+   "vi": {
+    "meaning": "nói",
+    "distractors": ["nghĩ", "được", "đánh"],
+    "note": "说 đọc là shuō, nghĩa là “nói”. Ví dụ: 说道 (shuōdào) nghĩa là “nói rằng”."
+   },
+   "en": {
+    "meaning": "to speak",
+    "distractors": ["to think", "to obtain", "to hit"],
+    "note": "说 is read shuō and means “to speak”. Example: 说道 (shuōdào) means “to say”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=说",
+    "key": "说"
+   }
+  },
+  {
+   "id": "zh-u9053",
+   "glyph": "道",
+   "reading": "dào",
+   "example": {
+    "text": "知道",
+    "reading": "zhīdào"
+   },
+   "vi": {
+    "meaning": "đường",
+    "distractors": ["nam", "đông", "việc"],
+    "note": "道 đọc là dào, nghĩa là “đường”. Ví dụ: 知道 (zhīdào) nghĩa là “biết”."
+   },
+   "en": {
+    "meaning": "road",
+    "distractors": ["south", "east", "matter"],
+    "note": "道 is read dào and means “road”. Example: 知道 (zhīdào) means “to know”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=道",
+    "key": "道"
+   }
+  },
+  {
+   "id": "zh-u6c11",
+   "glyph": "民",
+   "reading": "mín",
+   "example": {
+    "text": "人民",
+    "reading": "rénmín"
+   },
+   "vi": {
+    "meaning": "nhân dân",
+    "distractors": ["thời gian", "dân tộc", "điện"],
+    "note": "民 đọc là mín, nghĩa là “nhân dân”. Ví dụ: 人民 (rénmín) nghĩa là “nhân dân”."
+   },
+   "en": {
+    "meaning": "the people",
+    "distractors": ["time", "ethnic group", "electricity"],
+    "note": "民 is read mín and means “the people”. Example: 人民 (rénmín) means “the people”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=民",
+    "key": "民"
+   }
+  },
+  {
+   "id": "zh-u5bb6",
+   "glyph": "家",
+   "reading": "jiā",
+   "example": {
+    "text": "国家",
+    "traditional": "國家",
+    "reading": "guójiā"
+   },
+   "vi": {
+    "meaning": "nhà",
+    "distractors": ["nay", "hệ thống", "tay"],
+    "note": "家 đọc là jiā, nghĩa là “nhà”. Ví dụ: 国家 (guójiā) nghĩa là “đất nước”."
+   },
+   "en": {
+    "meaning": "home",
+    "distractors": ["now", "system", "hand"],
+    "note": "家 is read jiā and means “home”. Example: 国家 (guójiā) means “country”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=家",
+    "key": "家"
+   }
+  },
+  {
+   "id": "zh-u5b50",
+   "glyph": "子",
+   "reading": "zǐ",
+   "example": {
+    "text": "孩子",
+    "reading": "háizi"
+   },
+   "vi": {
+    "meaning": "con trai",
+    "distractors": ["nay", "trước", "nền móng"],
+    "note": "子 đọc là zǐ, nghĩa là “con trai”. Ví dụ: 孩子 (háizi) nghĩa là “đứa trẻ”."
+   },
+   "en": {
+    "meaning": "son",
+    "distractors": ["now", "front", "foundation"],
+    "note": "子 is read zǐ and means “son”. Example: 孩子 (háizi) means “child”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=子",
+    "key": "子"
+   }
+  },
+  {
+   "id": "zh-u4e5f",
+   "glyph": "也",
+   "reading": "yě",
+   "example": {
+    "text": "也许",
+    "traditional": "也許",
+    "reading": "yěxǔ"
+   },
+   "vi": {
+    "meaning": "cũng",
+    "distractors": ["nhất", "như vậy", "đã"],
+    "note": "也 đọc là yě, nghĩa là “cũng”. Ví dụ: 也许 (yěxǔ) nghĩa là “có lẽ”."
+   },
+   "en": {
+    "meaning": "also",
+    "distractors": ["most", "so", "already"],
+    "note": "也 is read yě and means “also”. Example: 也许 (yěxǔ) means “perhaps”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=也",
+    "key": "也"
+   }
+  },
+  {
+   "id": "zh-u6210",
+   "glyph": "成",
+   "reading": "chéng",
+   "example": {
+    "text": "成为",
+    "traditional": "成為",
+    "reading": "chéngwéi"
+   },
+   "vi": {
+    "meaning": "trở thành",
+    "distractors": ["thông qua", "thiết lập", "nhìn"],
+    "note": "成 đọc là chéng, nghĩa là “trở thành”. Ví dụ: 成为 (chéngwéi) nghĩa là “trở thành”."
+   },
+   "en": {
+    "meaning": "to become",
+    "distractors": ["to go through", "to set up", "to look at"],
+    "note": "成 is read chéng and means “to become”. Example: 成为 (chéngwéi) means “to become”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=成",
+    "key": "成"
+   }
+  },
+  {
+   "id": "zh-u884c",
+   "glyph": "行",
+   "reading": "xíng",
+   "example": {
+    "text": "进行",
+    "traditional": "進行",
+    "reading": "jìnxíng"
+   },
+   "vi": {
+    "meaning": "đi",
+    "distractors": ["mở", "biến thành", "được"],
+    "note": "行 đọc là xíng, nghĩa là “đi”. Ví dụ: 进行 (jìnxíng) nghĩa là “tiến hành”."
+   },
+   "en": {
+    "meaning": "to walk",
+    "distractors": ["to open", "to change into", "to obtain"],
+    "note": "行 is read xíng and means “to walk”. Example: 进行 (jìnxíng) means “to carry out”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=行",
+    "key": "行"
+   }
+  },
+  {
+   "id": "zh-u4e0b",
+   "glyph": "下",
+   "reading": "xià",
+   "example": {
+    "text": "下来",
+    "traditional": "下來",
+    "reading": "xiàlai"
+   },
+   "vi": {
+    "meaning": "dưới",
+    "distractors": ["nước", "kỹ năng", "hồ"],
+    "note": "下 đọc là xià, nghĩa là “dưới”. Ví dụ: 下来 (xiàlai) nghĩa là “đi xuống”."
+   },
+   "en": {
+    "meaning": "down",
+    "distractors": ["country", "skill", "lake"],
+    "note": "下 is read xià and means “down”. Example: 下来 (xiàlai) means “to come down”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=下",
+    "key": "下"
+   }
+  },
+  {
+   "id": "zh-u4eec",
+   "glyph": "们",
+   "traditional": "們",
+   "reading": "men",
+   "example": {
+    "text": "我们",
+    "traditional": "我們",
+    "reading": "wǒmen"
+   },
+   "vi": {
+    "meaning": "hậu tố số nhiều",
+    "distractors": ["tiền tố thứ tự", "lượng từ chung", "trợ từ tiếp diễn"],
+    "note": "们 đọc là men, nghĩa là “hậu tố số nhiều”. Ví dụ: 我们 (wǒmen) nghĩa là “chúng tôi”."
+   },
+   "en": {
+    "meaning": "plural suffix",
+    "distractors": ["ordinal prefix", "general measure word", "continuous aspect particle"],
+    "note": "们 is read men and means “plural suffix”. Example: 我们 (wǒmen) means “we”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=们",
+    "key": "们"
+   }
+  },
+  {
+   "id": "zh-u4e8e",
+   "glyph": "于",
+   "traditional": "於",
+   "reading": "yú",
+   "example": {
+    "text": "由于",
+    "traditional": "由於",
+    "reading": "yóuyú"
+   },
+   "vi": {
+    "meaning": "ở",
+    "distractors": ["bạn", "tờ", "vì"],
+    "note": "于 đọc là yú, nghĩa là “ở”. Ví dụ: 由于 (yóuyú) nghĩa là “do”."
+   },
+   "en": {
+    "meaning": "at",
+    "distractors": ["you", "sheet", "because"],
+    "note": "于 is read yú and means “at”. Example: 由于 (yóuyú) means “due to”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=于",
+    "key": "于"
+   }
+  },
+  {
+   "id": "zh-u540e",
+   "glyph": "后",
+   "traditional": "後",
+   "reading": "hòu",
+   "example": {
+    "text": "以后",
+    "traditional": "以後",
+    "reading": "yǐhòu"
+   },
+   "vi": {
+    "meaning": "sau",
+    "distractors": ["con trai", "người hán", "ngày"],
+    "note": "后 đọc là hòu, nghĩa là “sau”. Ví dụ: 以后 (yǐhòu) nghĩa là “sau này”."
+   },
+   "en": {
+    "meaning": "behind",
+    "distractors": ["son", "han chinese", "day"],
+    "note": "后 is read hòu and means “behind”. Example: 以后 (yǐhòu) means “afterwards”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=后",
+    "key": "后"
+   }
+  },
+  {
+   "id": "zh-u5c31",
+   "glyph": "就",
+   "reading": "jiù",
+   "example": {
+    "text": "就是",
+    "reading": "jiùshì"
+   },
+   "vi": {
+    "meaning": "thì",
+    "distractors": ["đã", "không có", "lại"],
+    "note": "就 đọc là jiù, nghĩa là “thì”. Ví dụ: 就是 (jiùshì) nghĩa là “chính là”."
+   },
+   "en": {
+    "meaning": "then",
+    "distractors": ["already", "not have", "again"],
+    "note": "就 is read jiù and means “then”. Example: 就是 (jiùshì) means “exactly”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=就",
+    "key": "就"
+   }
+  },
+  {
+   "id": "zh-u53d1",
+   "glyph": "发",
+   "traditional": "發",
+   "reading": "fā",
+   "example": {
+    "text": "发展",
+    "traditional": "發展",
+    "reading": "fāzhǎn"
+   },
+   "vi": {
+    "meaning": "phát ra",
+    "distractors": ["mở", "giao", "thêm"],
+    "note": "发 đọc là fā, nghĩa là “phát ra”. Ví dụ: 发展 (fāzhǎn) nghĩa là “phát triển”."
+   },
+   "en": {
+    "meaning": "to send out",
+    "distractors": ["to open", "to hand over", "to add"],
+    "note": "发 is read fā and means “to send out”. Example: 发展 (fāzhǎn) means “to develop”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=发",
+    "key": "发"
+   }
+  },
+  {
+   "id": "zh-u81ea",
+   "glyph": "自",
+   "reading": "zì",
+   "example": {
+    "text": "自己",
+    "reading": "zìjǐ"
+   },
+   "vi": {
+    "meaning": "tự mình",
+    "distractors": ["và", "người", "nhưng"],
+    "note": "自 đọc là zì, nghĩa là “tự mình”. Ví dụ: 自己 (zìjǐ) nghĩa là “bản thân”."
+   },
+   "en": {
+    "meaning": "self",
+    "distractors": ["and", "one who", "but"],
+    "note": "自 is read zì and means “self”. Example: 自己 (zìjǐ) means “oneself”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=自",
+    "key": "自"
+   }
+  },
+  {
+   "id": "zh-u4e4b",
+   "glyph": "之",
+   "reading": "zhī",
+   "example": {
+    "text": "之间",
+    "traditional": "之間",
+    "reading": "zhījiān"
+   },
+   "vi": {
+    "meaning": "trợ từ văn ngôn",
+    "distractors": ["trợ từ hoàn thành", "tiền tố thứ tự", "lượng từ chung"],
+    "note": "之 đọc là zhī, nghĩa là “trợ từ văn ngôn”. Ví dụ: 之间 (zhījiān) nghĩa là “giữa”."
+   },
+   "en": {
+    "meaning": "literary particle",
+    "distractors": ["completed action particle", "ordinal prefix", "general measure word"],
+    "note": "之 is read zhī and means “literary particle”. Example: 之间 (zhījiān) means “between”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=之",
+    "key": "之"
+   }
+  },
+  {
+   "id": "zh-u5bf9",
+   "glyph": "对",
+   "traditional": "對",
+   "reading": "duì",
+   "example": {
+    "text": "对于",
+    "traditional": "對於",
+    "reading": "duìyú"
+   },
+   "vi": {
+    "meaning": "đúng",
+    "distractors": ["nặng", "ít", "công cộng"],
+    "note": "对 đọc là duì, nghĩa là “đúng”. Ví dụ: 对于 (duìyú) nghĩa là “đối với”."
+   },
+   "en": {
+    "meaning": "correct",
+    "distractors": ["heavy", "few", "public"],
+    "note": "对 is read duì and means “correct”. Example: 对于 (duìyú) means “regarding”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=对",
+    "key": "对"
+   }
+  },
+  {
+   "id": "zh-u5f97",
+   "glyph": "得",
+   "reading": "dé",
+   "example": {
+    "text": "得到",
+    "reading": "dédào"
+   },
+   "vi": {
+    "meaning": "được",
+    "distractors": ["giao", "ở", "bàn bạc"],
+    "note": "得 đọc là dé, nghĩa là “được”. Ví dụ: 得到 (dédào) nghĩa là “nhận được”."
+   },
+   "en": {
+    "meaning": "to obtain",
+    "distractors": ["to hand over", "to be at", "to discuss"],
+    "note": "得 is read dé and means “to obtain”. Example: 得到 (dédào) means “to get”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=得",
+    "key": "得"
+   }
+  },
+  {
+   "id": "zh-u4e3b",
+   "glyph": "主",
+   "reading": "zhǔ",
+   "example": {
+    "text": "主要",
+    "reading": "zhǔyào"
+   },
+   "vi": {
+    "meaning": "chủ",
+    "distractors": ["nhân dân", "nền móng", "độ"],
+    "note": "主 đọc là zhǔ, nghĩa là “chủ”. Ví dụ: 主要 (zhǔyào) nghĩa là “chủ yếu”."
+   },
+   "en": {
+    "meaning": "owner",
+    "distractors": ["the people", "foundation", "degree"],
+    "note": "主 is read zhǔ and means “owner”. Example: 主要 (zhǔyào) means “main”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=主",
+    "key": "主"
+   }
+  },
+  {
+   "id": "zh-u957f",
+   "glyph": "长",
+   "traditional": "長",
+   "reading": "zhǎng",
+   "example": {
+    "text": "增长",
+    "traditional": "增長",
+    "reading": "zēngzhǎng"
+   },
+   "vi": {
+    "meaning": "lớn lên",
+    "distractors": ["thay đổi", "bảo vệ", "nghĩ"],
+    "note": "长 đọc là zhǎng, nghĩa là “lớn lên”. Ví dụ: 增长 (zēngzhǎng) nghĩa là “tăng lên”."
+   },
+   "en": {
+    "meaning": "to grow",
+    "distractors": ["to change", "to protect", "to think"],
+    "note": "长 is read zhǎng and means “to grow”. Example: 增长 (zēngzhǎng) means “to increase”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=长",
+    "key": "长"
+   }
+  },
+  {
+   "id": "zh-u53ef",
+   "glyph": "可",
+   "reading": "kě",
+   "example": {
+    "text": "可以",
+    "reading": "kěyǐ"
+   },
+   "vi": {
+    "meaning": "có thể",
+    "distractors": ["mở", "báo cáo", "chảy"],
+    "note": "可 đọc là kě, nghĩa là “có thể”. Ví dụ: 可以 (kěyǐ) nghĩa là “có thể”."
+   },
+   "en": {
+    "meaning": "can",
+    "distractors": ["to open", "to report", "to flow"],
+    "note": "可 is read kě and means “can”. Example: 可以 (kěyǐ) means “can”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=可",
+    "key": "可"
+   }
+  },
+  {
+   "id": "zh-u8fc7",
+   "glyph": "过",
+   "traditional": "過",
+   "reading": "guò",
+   "example": {
+    "text": "通过",
+    "traditional": "通過",
+    "reading": "tōngguò"
+   },
+   "vi": {
+    "meaning": "qua",
+    "distractors": ["làm", "thay đổi", "biết"],
+    "note": "过 đọc là guò, nghĩa là “qua”. Ví dụ: 通过 (tōngguò) nghĩa là “thông qua”."
+   },
+   "en": {
+    "meaning": "to cross",
+    "distractors": ["to act as", "to change", "to know"],
+    "note": "过 is read guò and means “to cross”. Example: 通过 (tōngguò) means “to pass through”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=过",
+    "key": "过"
+   }
+  },
+  {
+   "id": "zh-u5929",
+   "glyph": "天",
+   "reading": "tiān",
+   "example": {
+    "text": "今天",
+    "reading": "jīntiān"
+   },
+   "vi": {
+    "meaning": "ngày",
+    "distractors": ["con trai", "tướng", "chữ viết"],
+    "note": "天 đọc là tiān, nghĩa là “ngày”. Ví dụ: 今天 (jīntiān) nghĩa là “hôm nay”."
+   },
+   "en": {
+    "meaning": "day",
+    "distractors": ["son", "general", "writing"],
+    "note": "天 is read tiān and means “day”. Example: 今天 (jīntiān) means “today”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=天",
+    "key": "天"
+   }
+  },
+  {
+   "id": "zh-u4f5c",
+   "glyph": "作",
+   "reading": "zuò",
+   "example": {
+    "text": "工作",
+    "reading": "gōngzuò"
+   },
+   "vi": {
+    "meaning": "làm",
+    "distractors": ["sống", "thay thế", "mở rộng"],
+    "note": "作 đọc là zuò, nghĩa là “làm”. Ví dụ: 工作 (gōngzuò) nghĩa là “làm việc”."
+   },
+   "en": {
+    "meaning": "to do",
+    "distractors": ["to live", "to replace", "to spread out"],
+    "note": "作 is read zuò and means “to do”. Example: 工作 (gōngzuò) means “to work”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=作",
+    "key": "作"
+   }
+  },
+  {
+   "id": "zh-u5206",
+   "glyph": "分",
+   "reading": "fēn",
+   "example": {
+    "text": "部分",
+    "reading": "bùfen"
+   },
+   "vi": {
+    "meaning": "chia",
+    "distractors": ["mở", "gọi là", "dẫn dắt"],
+    "note": "分 đọc là fēn, nghĩa là “chia”. Ví dụ: 部分 (bùfen) nghĩa là “phần”."
+   },
+   "en": {
+    "meaning": "to divide",
+    "distractors": ["to open", "to call", "to lead"],
+    "note": "分 is read fēn and means “to divide”. Example: 部分 (bùfen) means “part”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=分",
+    "key": "分"
+   }
+  },
+  {
+   "id": "zh-u65b9",
+   "glyph": "方",
+   "reading": "fāng",
+   "example": {
+    "text": "地方",
+    "reading": "dìfāng"
+   },
+   "vi": {
+    "meaning": "vuông",
+    "distractors": ["tốt", "to", "ít"],
+    "note": "方 đọc là fāng, nghĩa là “vuông”. Ví dụ: 地方 (dìfāng) nghĩa là “nơi”."
+   },
+   "en": {
+    "meaning": "square",
+    "distractors": ["good", "big", "few"],
+    "note": "方 is read fāng and means “square”. Example: 地方 (dìfāng) means “place”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=方",
+    "key": "方"
+   }
+  },
+  {
+   "id": "zh-u7528",
+   "glyph": "用",
+   "reading": "yòng",
+   "example": {
+    "text": "使用",
+    "reading": "shǐyòng"
+   },
+   "vi": {
+    "meaning": "dùng",
+    "distractors": ["thêm", "thay thế", "quản lý"],
+    "note": "用 đọc là yòng, nghĩa là “dùng”. Ví dụ: 使用 (shǐyòng) nghĩa là “sử dụng”."
+   },
+   "en": {
+    "meaning": "to use",
+    "distractors": ["to add", "to replace", "to manage"],
+    "note": "用 is read yòng and means “to use”. Example: 使用 (shǐyòng) means “to use”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=用",
+    "key": "用"
+   }
+  },
+  {
+   "id": "zh-u591a",
+   "glyph": "多",
+   "reading": "duō",
+   "example": {
+    "text": "许多",
+    "traditional": "許多",
+    "reading": "xǔduō"
+   },
+   "vi": {
+    "meaning": "nhiều",
+    "distractors": ["tiện", "đúng", "lộng lẫy"],
+    "note": "多 đọc là duō, nghĩa là “nhiều”. Ví dụ: 许多 (xǔduō) nghĩa là “nhiều”."
+   },
+   "en": {
+    "meaning": "many",
+    "distractors": ["convenient", "correct", "splendid"],
+    "note": "多 is read duō and means “many”. Example: 许多 (xǔduō) means “many”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=多",
+    "key": "多"
+   }
+  },
+  {
+   "id": "zh-u4f60",
+   "glyph": "你",
+   "reading": "nǐ",
+   "example": {
+    "text": "你们",
+    "traditional": "你們",
+    "reading": "nǐmen"
+   },
+   "vi": {
+    "meaning": "bạn",
+    "distractors": ["mình", "anh ấy", "mỗi"],
+    "note": "你 đọc là nǐ, nghĩa là “bạn”. Ví dụ: 你们 (nǐmen) nghĩa là “các bạn”."
+   },
+   "en": {
+    "meaning": "you",
+    "distractors": ["self", "he", "each"],
+    "note": "你 is read nǐ and means “you”. Example: 你们 (nǐmen) means “you all”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=你",
+    "key": "你"
+   }
+  },
+  {
+   "id": "zh-u7740",
+   "glyph": "着",
+   "traditional": "著",
+   "reading": "zhe",
+   "example": {
+    "text": "随着",
+    "traditional": "隨著",
+    "reading": "suízhe"
+   },
+   "vi": {
+    "meaning": "trợ từ tiếp diễn",
+    "distractors": ["trợ từ sở hữu", "lượng từ chung", "hậu tố giảm nhẹ"],
+    "note": "着 đọc là zhe, nghĩa là “trợ từ tiếp diễn”. Ví dụ: 随着 (suízhe) nghĩa là “cùng với”."
+   },
+   "en": {
+    "meaning": "continuous aspect particle",
+    "distractors": ["possessive particle", "general measure word", "diminutive suffix"],
+    "note": "着 is read zhe and means “continuous aspect particle”. Example: 随着 (suízhe) means “along with”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=着",
+    "key": "着"
+   }
+  },
+  {
+   "id": "zh-u90e8",
+   "glyph": "部",
+   "reading": "bù",
+   "example": {
+    "text": "部分",
+    "reading": "bùfen"
+   },
+   "vi": {
+    "meaning": "phần",
+    "distractors": ["chế độ", "bãi", "đầu"],
+    "note": "部 đọc là bù, nghĩa là “phần”. Ví dụ: 部分 (bùfen) nghĩa là “phần”."
+   },
+   "en": {
+    "meaning": "part",
+    "distractors": ["system", "open space", "head"],
+    "note": "部 is read bù and means “part”. Example: 部分 (bùfen) means “part”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=部",
+    "key": "部"
+   }
+  },
+  {
+   "id": "zh-u80fd",
+   "glyph": "能",
+   "reading": "néng",
+   "example": {
+    "text": "不能",
+    "reading": "bùnéng"
+   },
+   "vi": {
+    "meaning": "có thể",
+    "distractors": ["được", "xách", "thống nhất"],
+    "note": "能 đọc là néng, nghĩa là “có thể”. Ví dụ: 不能 (bùnéng) nghĩa là “không thể”."
+   },
+   "en": {
+    "meaning": "can",
+    "distractors": ["to obtain", "to lift", "to unite"],
+    "note": "能 is read néng and means “can”. Example: 不能 (bùnéng) means “cannot”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=能",
+    "key": "能"
+   }
+  },
+  {
+   "id": "zh-u5e02",
+   "glyph": "市",
+   "reading": "shì",
+   "example": {
+    "text": "市场",
+    "traditional": "市場",
+    "reading": "shìchǎng"
+   },
+   "vi": {
+    "meaning": "thành phố",
+    "distractors": ["trong", "sau", "vàng"],
+    "note": "市 đọc là shì, nghĩa là “thành phố”. Ví dụ: 市场 (shìchǎng) nghĩa là “thị trường”."
+   },
+   "en": {
+    "meaning": "city",
+    "distractors": ["inside", "behind", "gold"],
+    "note": "市 is read shì and means “city”. Example: 市场 (shìchǎng) means “market”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=市",
+    "key": "市"
+   }
+  },
+  {
+   "id": "zh-u7b49",
+   "glyph": "等",
+   "reading": "děng",
+   "example": {
+    "text": "平等",
+    "reading": "píngděng"
+   },
+   "vi": {
+    "meaning": "đợi",
+    "distractors": ["thay đổi", "qua", "bảo vệ"],
+    "note": "等 đọc là děng, nghĩa là “đợi”. Ví dụ: 平等 (píngděng) nghĩa là “bình đẳng”."
+   },
+   "en": {
+    "meaning": "to wait",
+    "distractors": ["to change", "to cross", "to protect"],
+    "note": "等 is read děng and means “to wait”. Example: 平等 (píngděng) means “equal”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=等",
+    "key": "等"
+   }
+  },
+  {
+   "id": "zh-u4e1a",
+   "glyph": "业",
+   "traditional": "業",
+   "reading": "yè",
+   "example": {
+    "text": "企业",
+    "traditional": "企業",
+    "reading": "qǐyè"
+   },
+   "vi": {
+    "meaning": "ngành nghề",
+    "distractors": ["vua", "dáng vẻ", "chính trị"],
+    "note": "业 đọc là yè, nghĩa là “ngành nghề”. Ví dụ: 企业 (qǐyè) nghĩa là “doanh nghiệp”."
+   },
+   "en": {
+    "meaning": "industry",
+    "distractors": ["king", "appearance", "politics"],
+    "note": "业 is read yè and means “industry”. Example: 企业 (qǐyè) means “enterprise”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=业",
+    "key": "业"
+   }
+  },
+  {
+   "id": "zh-u5168",
+   "glyph": "全",
+   "reading": "quán",
+   "example": {
+    "text": "全国",
+    "traditional": "全國",
+    "reading": "quánguó"
+   },
+   "vi": {
+    "meaning": "toàn bộ",
+    "distractors": ["nhiều", "vuông", "công cộng"],
+    "note": "全 đọc là quán, nghĩa là “toàn bộ”. Ví dụ: 全国 (quánguó) nghĩa là “toàn quốc”."
+   },
+   "en": {
+    "meaning": "whole",
+    "distractors": ["many", "square", "public"],
+    "note": "全 is read quán and means “whole”. Example: 全国 (quánguó) means “nationwide”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=全",
+    "key": "全"
+   }
+  },
+  {
+   "id": "zh-u91cc",
+   "glyph": "里",
+   "traditional": "裡",
+   "reading": "lǐ",
+   "example": {
+    "text": "这里",
+    "traditional": "這裡",
+    "reading": "zhèlǐ"
+   },
+   "vi": {
+    "meaning": "trong",
+    "distractors": ["lượng", "mặt", "năm"],
+    "note": "里 đọc là lǐ, nghĩa là “trong”. Ví dụ: 这里 (zhèlǐ) nghĩa là “ở đây”."
+   },
+   "en": {
+    "meaning": "inside",
+    "distractors": ["quantity", "face", "year"],
+    "note": "里 is read lǐ and means “inside”. Example: 这里 (zhèlǐ) means “here”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=里",
+    "key": "里"
+   }
+  },
+  {
+   "id": "zh-u5de5",
+   "glyph": "工",
+   "reading": "gōng",
+   "example": {
+    "text": "工作",
+    "reading": "gōngzuò"
+   },
+   "vi": {
+    "meaning": "công việc",
+    "distractors": ["vật", "nay", "thân thể"],
+    "note": "工 đọc là gōng, nghĩa là “công việc”. Ví dụ: 工作 (gōngzuò) nghĩa là “làm việc”."
+   },
+   "en": {
+    "meaning": "work",
+    "distractors": ["thing", "now", "body"],
+    "note": "工 is read gōng and means “work”. Example: 工作 (gōngzuò) means “to work”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=工",
+    "key": "工"
+   }
+  },
+  {
+   "id": "zh-u516c",
+   "glyph": "公",
+   "reading": "gōng",
+   "example": {
+    "text": "公司",
+    "reading": "gōngsī"
+   },
+   "vi": {
+    "meaning": "công cộng",
+    "distractors": ["tiện", "mới", "tốt"],
+    "note": "公 đọc là gōng, nghĩa là “công cộng”. Ví dụ: 公司 (gōngsī) nghĩa là “công ty”."
+   },
+   "en": {
+    "meaning": "public",
+    "distractors": ["convenient", "new", "good"],
+    "note": "公 is read gōng and means “public”. Example: 公司 (gōngsī) means “company”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=公",
+    "key": "公"
+   }
+  },
+  {
+   "id": "zh-u7ecf",
+   "glyph": "经",
+   "traditional": "經",
+   "reading": "jīng",
+   "example": {
+    "text": "已经",
+    "traditional": "已經",
+    "reading": "yǐjīng"
+   },
+   "vi": {
+    "meaning": "trải qua",
+    "distractors": ["là", "cai trị", "học"],
+    "note": "经 đọc là jīng, nghĩa là “trải qua”. Ví dụ: 已经 (yǐjīng) nghĩa là “đã”."
+   },
+   "en": {
+    "meaning": "to pass through",
+    "distractors": ["to be", "to govern", "to study"],
+    "note": "经 is read jīng and means “to pass through”. Example: 已经 (yǐjīng) means “already”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=经",
+    "key": "经"
+   }
+  },
+  {
+   "id": "zh-u672c",
+   "glyph": "本",
+   "reading": "běn",
+   "example": {
+    "text": "基本",
+    "reading": "jīběn"
+   },
+   "vi": {
+    "meaning": "gốc",
+    "distractors": ["ngành nghề", "thân thể", "mắt"],
+    "note": "本 đọc là běn, nghĩa là “gốc”. Ví dụ: 基本 (jīběn) nghĩa là “cơ bản”."
+   },
+   "en": {
+    "meaning": "root",
+    "distractors": ["industry", "body", "eye"],
+    "note": "本 is read běn and means “root”. Example: 基本 (jīběn) means “basic”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=本",
+    "key": "本"
+   }
+  },
+  {
+   "id": "zh-u90fd",
+   "glyph": "都",
+   "reading": "dū",
+   "example": {
+    "text": "首都",
+    "reading": "shǒudū"
+   },
+   "vi": {
+    "meaning": "thủ đô",
+    "distractors": ["sức", "thành viên", "vật"],
+    "note": "都 đọc là dū, nghĩa là “thủ đô”. Ví dụ: 首都 (shǒudū) nghĩa là “thủ đô”."
+   },
+   "en": {
+    "meaning": "capital city",
+    "distractors": ["strength", "member", "thing"],
+    "note": "都 is read dū and means “capital city”. Example: 首都 (shǒudū) means “capital city”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=都",
+    "key": "都"
+   }
+  },
+  {
+   "id": "zh-u800c",
+   "glyph": "而",
+   "reading": "ér",
+   "example": {
+    "text": "而且",
+    "reading": "érqiě"
+   },
+   "vi": {
+    "meaning": "mà",
+    "distractors": ["của nó", "hoặc", "này"],
+    "note": "而 đọc là ér, nghĩa là “mà”. Ví dụ: 而且 (érqiě) nghĩa là “hơn nữa”."
+   },
+   "en": {
+    "meaning": "and yet",
+    "distractors": ["its", "or", "this"],
+    "note": "而 is read ér and means “and yet”. Example: 而且 (érqiě) means “moreover”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=而",
+    "key": "而"
+   }
+  },
+  {
+   "id": "zh-u9ad8",
+   "glyph": "高",
+   "reading": "gāo",
+   "example": {
+    "text": "提高",
+    "reading": "tígāo"
+   },
+   "vi": {
+    "meaning": "cao",
+    "distractors": ["ít", "lộng lẫy", "nhiều"],
+    "note": "高 đọc là gāo, nghĩa là “cao”. Ví dụ: 提高 (tígāo) nghĩa là “nâng cao”."
+   },
+   "en": {
+    "meaning": "tall",
+    "distractors": ["few", "splendid", "many"],
+    "note": "高 is read gāo and means “tall”. Example: 提高 (tígāo) means “to raise”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=高",
+    "key": "高"
+   }
+  },
+  {
+   "id": "zh-u653f",
+   "glyph": "政",
+   "reading": "zhèng",
+   "example": {
+    "text": "政治",
+    "reading": "zhèngzhì"
+   },
+   "vi": {
+    "meaning": "chính trị",
+    "distractors": ["cửa", "quân đội", "việc"],
+    "note": "政 đọc là zhèng, nghĩa là “chính trị”. Ví dụ: 政治 (zhèngzhì) nghĩa là “chính trị”."
+   },
+   "en": {
+    "meaning": "politics",
+    "distractors": ["door", "army", "matter"],
+    "note": "政 is read zhèng and means “politics”. Example: 政治 (zhèngzhì) means “politics”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=政",
+    "key": "政"
+   }
+  },
+  {
+   "id": "zh-u6cd5",
+   "glyph": "法",
+   "reading": "fǎ",
+   "example": {
+    "text": "法律",
+    "reading": "fǎlǜ"
+   },
+   "vi": {
+    "meaning": "cách",
+    "distractors": ["trước", "thủ đô", "sức"],
+    "note": "法 đọc là fǎ, nghĩa là “cách”. Ví dụ: 法律 (fǎlǜ) nghĩa là “pháp luật”."
+   },
+   "en": {
+    "meaning": "method",
+    "distractors": ["front", "capital city", "strength"],
+    "note": "法 is read fǎ and means “method”. Example: 法律 (fǎlǜ) means “law”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=法",
+    "key": "法"
+   }
+  },
+  {
+   "id": "zh-u9762",
+   "glyph": "面",
+   "reading": "miàn",
+   "example": {
+    "text": "方面",
+    "reading": "fāngmiàn"
+   },
+   "vi": {
+    "meaning": "mặt",
+    "distractors": ["chiến tranh", "núi", "quả"],
+    "note": "面 đọc là miàn, nghĩa là “mặt”. Ví dụ: 方面 (fāngmiàn) nghĩa là “phương diện”."
+   },
+   "en": {
+    "meaning": "face",
+    "distractors": ["war", "mountain", "fruit"],
+    "note": "面 is read miàn and means “face”. Example: 方面 (fāngmiàn) means “aspect”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=面",
+    "key": "面"
+   }
+  },
+  {
+   "id": "zh-u95e8",
+   "checked": true,
+   "glyph": "门",
+   "traditional": "門",
+   "reading": "mén",
+   "example": {
+    "text": "开门",
+    "traditional": "開門",
+    "reading": "kāimén"
+   },
+   "vi": {
+    "meaning": "cửa",
+    "distractors": ["tường", "mái", "sàn"],
+    "note": "Trong cụm 开门 (kāimén), 开 là “mở”, còn 门 nghĩa là “cửa”. 开门 là mở cửa."
+   },
+   "en": {
+    "meaning": "door",
+    "distractors": ["wall", "roof", "floor"],
+    "note": "In 开门 (kāimén), 开 means “to open” and 门 means “door”. 开门 is to open the door."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=门",
+    "key": "门"
+   }
+  },
+  {
+   "id": "zh-u52a8",
+   "glyph": "动",
+   "traditional": "動",
+   "reading": "dòng",
+   "example": {
+    "text": "活动",
+    "traditional": "活動",
+    "reading": "huódòng"
+   },
+   "vi": {
+    "meaning": "động đậy",
+    "distractors": ["có", "đứng", "biến thành"],
+    "note": "动 đọc là dòng, nghĩa là “động đậy”. Ví dụ: 活动 (huódòng) nghĩa là “hoạt động”."
+   },
+   "en": {
+    "meaning": "to move",
+    "distractors": ["to have", "to stand", "to change into"],
+    "note": "动 is read dòng and means “to move”. Example: 活动 (huódòng) means “activity”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=动",
+    "key": "动"
+   }
+  },
+  {
+   "id": "zh-u65e5",
+   "glyph": "日",
+   "reading": "rì",
+   "example": {
+    "text": "今日",
+    "reading": "jīnrì"
+   },
+   "vi": {
+    "meaning": "mặt trời",
+    "distractors": ["người hán", "nam", "tim"],
+    "note": "日 đọc là rì, nghĩa là “mặt trời”. Ví dụ: 今日 (jīnrì) nghĩa là “hôm nay”."
+   },
+   "en": {
+    "meaning": "sun",
+    "distractors": ["han chinese", "south", "heart"],
+    "note": "日 is read rì and means “sun”. Example: 今日 (jīnrì) means “today”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=日",
+    "key": "日"
+   }
+  },
+  {
+   "id": "zh-u8fdb",
+   "glyph": "进",
+   "traditional": "進",
+   "reading": "jìn",
+   "example": {
+    "text": "进行",
+    "traditional": "進行",
+    "reading": "jìnxíng"
+   },
+   "vi": {
+    "meaning": "vào",
+    "distractors": ["đi", "quản lý", "thêm"],
+    "note": "进 đọc là jìn, nghĩa là “vào”. Ví dụ: 进行 (jìnxíng) nghĩa là “tiến hành”."
+   },
+   "en": {
+    "meaning": "to enter",
+    "distractors": ["to walk", "to manage", "to add"],
+    "note": "进 is read jìn and means “to enter”. Example: 进行 (jìnxíng) means “to carry out”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=进",
+    "key": "进"
+   }
+  },
+  {
+   "id": "zh-u533a",
+   "glyph": "区",
+   "traditional": "區",
+   "reading": "qū",
+   "example": {
+    "text": "地区",
+    "traditional": "地區",
+    "reading": "dìqū"
+   },
+   "vi": {
+    "meaning": "khu vực",
+    "distractors": ["chấm", "chủ", "cấp"],
+    "note": "区 đọc là qū, nghĩa là “khu vực”. Ví dụ: 地区 (dìqū) nghĩa là “khu vực”."
+   },
+   "en": {
+    "meaning": "district",
+    "distractors": ["dot", "owner", "level"],
+    "note": "区 is read qū and means “district”. Example: 地区 (dìqū) means “region”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=区",
+    "key": "区"
+   }
+  },
+  {
+   "id": "zh-u4e8b",
+   "glyph": "事",
+   "reading": "shì",
+   "example": {
+    "text": "军事",
+    "traditional": "軍事",
+    "reading": "jūnshì"
+   },
+   "vi": {
+    "meaning": "việc",
+    "distractors": ["đông", "ý nghĩa", "quân đội"],
+    "note": "事 đọc là shì, nghĩa là “việc”. Ví dụ: 军事 (jūnshì) nghĩa là “quân sự”."
+   },
+   "en": {
+    "meaning": "matter",
+    "distractors": ["east", "meaning", "army"],
+    "note": "事 is read shì and means “matter”. Example: 军事 (jūnshì) means “military affairs”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=事",
+    "key": "事"
+   }
+  },
+  {
+   "id": "zh-u4ee3",
+   "glyph": "代",
+   "reading": "dài",
+   "example": {
+    "text": "代表",
+    "reading": "dàibiǎo"
+   },
+   "vi": {
+    "meaning": "thay thế",
+    "distractors": ["nghĩ", "thông qua", "làm"],
+    "note": "代 đọc là dài, nghĩa là “thay thế”. Ví dụ: 代表 (dàibiǎo) nghĩa là “đại biểu”."
+   },
+   "en": {
+    "meaning": "to replace",
+    "distractors": ["to think", "to go through", "to act as"],
+    "note": "代 is read dài and means “to replace”. Example: 代表 (dàibiǎo) means “representative”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=代",
+    "key": "代"
+   }
+  },
+  {
+   "id": "zh-u90a3",
+   "glyph": "那",
+   "reading": "nà",
+   "example": {
+    "text": "那么",
+    "traditional": "那麼",
+    "reading": "nàme"
+   },
+   "vi": {
+    "meaning": "kia",
+    "distractors": ["bạn", "tôi", "cô ấy"],
+    "note": "那 đọc là nà, nghĩa là “kia”. Ví dụ: 那么 (nàme) nghĩa là “như vậy”."
+   },
+   "en": {
+    "meaning": "that",
+    "distractors": ["you", "i", "she"],
+    "note": "那 is read nà and means “that”. Example: 那么 (nàme) means “like that”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=那",
+    "key": "那"
+   }
+  },
+  {
+   "id": "zh-u53bb",
+   "glyph": "去",
+   "reading": "qù",
+   "example": {
+    "text": "过去",
+    "traditional": "過去",
+    "reading": "guòqu"
+   },
+   "vi": {
+    "meaning": "đi",
+    "distractors": ["thay thế", "quản lý", "không có"],
+    "note": "去 đọc là qù, nghĩa là “đi”. Ví dụ: 过去 (guòqu) nghĩa là “quá khứ”."
+   },
+   "en": {
+    "meaning": "to go",
+    "distractors": ["to replace", "to manage", "not have"],
+    "note": "去 is read qù and means “to go”. Example: 过去 (guòqu) means “the past”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=去",
+    "key": "去"
+   }
+  },
+  {
+   "id": "zh-u5fc3",
+   "glyph": "心",
+   "reading": "xīn",
+   "example": {
+    "text": "中心",
+    "reading": "zhōngxīn"
+   },
+   "vi": {
+    "meaning": "tim",
+    "distractors": ["miệng", "nhân dân", "công việc"],
+    "note": "心 đọc là xīn, nghĩa là “tim”. Ví dụ: 中心 (zhōngxīn) nghĩa là “trung tâm”."
+   },
+   "en": {
+    "meaning": "heart",
+    "distractors": ["mouth", "the people", "affair"],
+    "note": "心 is read xīn and means “heart”. Example: 中心 (zhōngxīn) means “center”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=心",
+    "key": "心"
+   }
+  },
+  {
+   "id": "zh-u5c0f",
+   "glyph": "小",
+   "reading": "xiǎo",
+   "example": {
+    "text": "小时",
+    "traditional": "小時",
+    "reading": "xiǎoshí"
+   },
+   "vi": {
+    "meaning": "nhỏ",
+    "distractors": ["đúng", "lộng lẫy", "to"],
+    "note": "小 đọc là xiǎo, nghĩa là “nhỏ”. Ví dụ: 小时 (xiǎoshí) nghĩa là “giờ”."
+   },
+   "en": {
+    "meaning": "small",
+    "distractors": ["correct", "splendid", "big"],
+    "note": "小 is read xiǎo and means “small”. Example: 小时 (xiǎoshí) means “hour”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=小",
+    "key": "小"
+   }
+  },
+  {
+   "id": "zh-u540c",
+   "glyph": "同",
+   "reading": "tóng",
+   "example": {
+    "text": "同时",
+    "traditional": "同時",
+    "reading": "tóngshí"
+   },
+   "vi": {
+    "meaning": "giống nhau",
+    "distractors": ["lộng lẫy", "sáng", "đẹp"],
+    "note": "同 đọc là tóng, nghĩa là “giống nhau”. Ví dụ: 同时 (tóngshí) nghĩa là “đồng thời”."
+   },
+   "en": {
+    "meaning": "same",
+    "distractors": ["splendid", "bright", "beautiful"],
+    "note": "同 is read tóng and means “same”. Example: 同时 (tóngshí) means “at the same time”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=同",
+    "key": "同"
+   }
+  },
+  {
+   "id": "zh-u5317",
+   "glyph": "北",
+   "reading": "běi",
+   "example": {
+    "text": "东北",
+    "traditional": "東北",
+    "reading": "dōngběi"
+   },
+   "vi": {
+    "meaning": "bắc",
+    "distractors": ["dáng vẻ", "nền móng", "tây"],
+    "note": "北 đọc là běi, nghĩa là “bắc”. Ví dụ: 东北 (dōngběi) nghĩa là “đông bắc”."
+   },
+   "en": {
+    "meaning": "north",
+    "distractors": ["appearance", "foundation", "west"],
+    "note": "北 is read běi and means “north”. Example: 东北 (dōngběi) means “northeast”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=北",
+    "key": "北"
+   }
+  },
+  {
+   "id": "zh-u5b9a",
+   "glyph": "定",
+   "reading": "dìng",
+   "example": {
+    "text": "决定",
+    "traditional": "決定",
+    "reading": "juédìng"
+   },
+   "vi": {
+    "meaning": "định",
+    "distractors": ["dẫn dắt", "dạy", "sản xuất"],
+    "note": "定 đọc là dìng, nghĩa là “định”. Ví dụ: 决定 (juédìng) nghĩa là “quyết định”."
+   },
+   "en": {
+    "meaning": "to fix",
+    "distractors": ["to lead", "to teach", "to produce"],
+    "note": "定 is read dìng and means “to fix”. Example: 决定 (juédìng) means “to decide”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=定",
+    "key": "定"
+   }
+  },
+  {
+   "id": "zh-u5f00",
+   "glyph": "开",
+   "traditional": "開",
+   "reading": "kāi",
+   "example": {
+    "text": "开始",
+    "traditional": "開始",
+    "reading": "kāishǐ"
+   },
+   "vi": {
+    "meaning": "mở",
+    "distractors": ["đợi", "thống nhất", "dậy"],
+    "note": "开 đọc là kāi, nghĩa là “mở”. Ví dụ: 开始 (kāishǐ) nghĩa là “bắt đầu”."
+   },
+   "en": {
+    "meaning": "to open",
+    "distractors": ["to wait", "to unite", "to rise"],
+    "note": "开 is read kāi and means “to open”. Example: 开始 (kāishǐ) means “to begin”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=开",
+    "key": "开"
+   }
+  },
+  {
+   "id": "zh-u4ea7",
+   "glyph": "产",
+   "traditional": "產",
+   "reading": "chǎn",
+   "example": {
+    "text": "生产",
+    "traditional": "生產",
+    "reading": "shēngchǎn"
+   },
+   "vi": {
+    "meaning": "sản xuất",
+    "distractors": ["đến", "biết", "làm"],
+    "note": "产 đọc là chǎn, nghĩa là “sản xuất”. Ví dụ: 生产 (shēngchǎn) nghĩa là “sản xuất”."
+   },
+   "en": {
+    "meaning": "to produce",
+    "distractors": ["to arrive", "to know", "to act as"],
+    "note": "产 is read chǎn and means “to produce”. Example: 生产 (shēngchǎn) means “to produce”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=产",
+    "key": "产"
+   }
+  },
+  {
+   "id": "zh-u524d",
+   "glyph": "前",
+   "reading": "qián",
+   "example": {
+    "text": "目前",
+    "reading": "mùqián"
+   },
+   "vi": {
+    "meaning": "trước",
+    "distractors": ["trình tự", "lượng", "trong"],
+    "note": "前 đọc là qián, nghĩa là “trước”. Ví dụ: 目前 (mùqián) nghĩa là “hiện nay”."
+   },
+   "en": {
+    "meaning": "front",
+    "distractors": ["procedure", "quantity", "inside"],
+    "note": "前 is read qián and means “front”. Example: 目前 (mùqián) means “currently”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=前",
+    "key": "前"
+   }
+  },
+  {
+   "id": "zh-u5176",
+   "glyph": "其",
+   "reading": "qí",
+   "example": {
+    "text": "其中",
+    "reading": "qízhōng"
+   },
+   "vi": {
+    "meaning": "của nó",
+    "distractors": ["và", "mấy", "bạn"],
+    "note": "其 đọc là qí, nghĩa là “của nó”. Ví dụ: 其中 (qízhōng) nghĩa là “trong số đó”."
+   },
+   "en": {
+    "meaning": "its",
+    "distractors": ["and also", "how many", "you"],
+    "note": "其 is read qí and means “its”. Example: 其中 (qízhōng) means “among”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=其",
+    "key": "其"
+   }
+  },
+  {
+   "id": "zh-u519b",
+   "glyph": "军",
+   "traditional": "軍",
+   "reading": "jūn",
+   "example": {
+    "text": "军事",
+    "traditional": "軍事",
+    "reading": "jūnshì"
+   },
+   "vi": {
+    "meaning": "quân đội",
+    "distractors": ["hồ", "tài nguyên", "sân"],
+    "note": "军 đọc là jūn, nghĩa là “quân đội”. Ví dụ: 军事 (jūnshì) nghĩa là “quân sự”."
+   },
+   "en": {
+    "meaning": "army",
+    "distractors": ["lake", "resources", "courtyard"],
+    "note": "军 is read jūn and means “army”. Example: 军事 (jūnshì) means “military affairs”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=军",
+    "key": "军"
+   }
+  },
+  {
+   "id": "zh-u8fd8",
+   "glyph": "还",
+   "traditional": "還",
+   "reading": "hái",
+   "example": {
+    "text": "还有",
+    "traditional": "還有",
+    "reading": "háiyǒu"
+   },
+   "vi": {
+    "meaning": "vẫn",
+    "distractors": ["hiện nay", "lại", "rất"],
+    "note": "还 đọc là hái, nghĩa là “vẫn”. Ví dụ: 还有 (háiyǒu) nghĩa là “còn có”."
+   },
+   "en": {
+    "meaning": "still",
+    "distractors": ["now", "again", "very"],
+    "note": "还 is read hái and means “still”. Example: 还有 (háiyǒu) means “in addition”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=还",
+    "key": "还"
+   }
+  },
+  {
+   "id": "zh-u7136",
+   "glyph": "然",
+   "reading": "rán",
+   "example": {
+    "text": "虽然",
+    "traditional": "雖然",
+    "reading": "suīrán"
+   },
+   "vi": {
+    "meaning": "như vậy",
+    "distractors": ["cùng nhau", "trước", "luôn luôn"],
+    "note": "然 đọc là rán, nghĩa là “như vậy”. Ví dụ: 虽然 (suīrán) nghĩa là “mặc dù”."
+   },
+   "en": {
+    "meaning": "so",
+    "distractors": ["together", "first", "always"],
+    "note": "然 is read rán and means “so”. Example: 虽然 (suīrán) means “although”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=然",
+    "key": "然"
+   }
+  },
+  {
+   "id": "zh-u8d77",
+   "glyph": "起",
+   "reading": "qǐ",
+   "example": {
+    "text": "起来",
+    "traditional": "起來",
+    "reading": "qǐlai"
+   },
+   "vi": {
+    "meaning": "dậy",
+    "distractors": ["vào", "muốn", "khép lại"],
+    "note": "起 đọc là qǐ, nghĩa là “dậy”. Ví dụ: 起来 (qǐlai) nghĩa là “đứng dậy”."
+   },
+   "en": {
+    "meaning": "to rise",
+    "distractors": ["to enter", "to want", "to close"],
+    "note": "起 is read qǐ and means “to rise”. Example: 起来 (qǐlai) means “to get up”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=起",
+    "key": "起"
+   }
+  },
+  {
+   "id": "zh-u79cd",
+   "glyph": "种",
+   "traditional": "種",
+   "reading": "zhǒng",
+   "example": {
+    "text": "这种",
+    "traditional": "這種",
+    "reading": "zhèzhǒng"
+   },
+   "vi": {
+    "meaning": "loại",
+    "distractors": ["thế giới", "trình tự", "đường"],
+    "note": "种 đọc là zhǒng, nghĩa là “loại”. Ví dụ: 这种 (zhèzhǒng) nghĩa là “loại này”."
+   },
+   "en": {
+    "meaning": "kind",
+    "distractors": ["world", "procedure", "road"],
+    "note": "种 is read zhǒng and means “kind”. Example: 这种 (zhèzhǒng) means “this kind”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=种",
+    "key": "种"
+   }
+  },
+  {
+   "id": "zh-u6240",
+   "glyph": "所",
+   "reading": "suǒ",
+   "example": {
+    "text": "所以",
+    "reading": "suǒyǐ"
+   },
+   "vi": {
+    "meaning": "nơi",
+    "distractors": ["tim", "chiến tranh", "tay"],
+    "note": "所 đọc là suǒ, nghĩa là “nơi”. Ví dụ: 所以 (suǒyǐ) nghĩa là “vì vậy”."
+   },
+   "en": {
+    "meaning": "place",
+    "distractors": ["heart", "war", "hand"],
+    "note": "所 is read suǒ and means “place”. Example: 所以 (suǒyǐ) means “therefore”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=所",
+    "key": "所"
+   }
+  },
+  {
+   "id": "zh-u5982",
+   "glyph": "如",
+   "reading": "rú",
+   "example": {
+    "text": "如果",
+    "reading": "rúguǒ"
+   },
+   "vi": {
+    "meaning": "như",
+    "distractors": ["từ", "lần", "bạn"],
+    "note": "如 đọc là rú, nghĩa là “như”. Ví dụ: 如果 (rúguǒ) nghĩa là “nếu”."
+   },
+   "en": {
+    "meaning": "as if",
+    "distractors": ["from", "time", "you"],
+    "note": "如 is read rú and means “as if”. Example: 如果 (rúguǒ) means “if”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=如",
+    "key": "如"
+   }
+  },
+  {
+   "id": "zh-u73b0",
+   "glyph": "现",
+   "traditional": "現",
+   "reading": "xiàn",
+   "example": {
+    "text": "现在",
+    "traditional": "現在",
+    "reading": "xiànzài"
+   },
+   "vi": {
+    "meaning": "hiện nay",
+    "distractors": ["đã", "không", "lại"],
+    "note": "现 đọc là xiàn, nghĩa là “hiện nay”. Ví dụ: 现在 (xiànzài) nghĩa là “bây giờ”."
+   },
+   "en": {
+    "meaning": "now",
+    "distractors": ["already", "not", "again"],
+    "note": "现 is read xiàn and means “now”. Example: 现在 (xiànzài) means “now”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=现",
+    "key": "现"
+   }
+  },
+  {
+   "id": "zh-u7406",
+   "glyph": "理",
+   "reading": "lǐ",
+   "example": {
+    "text": "管理",
+    "reading": "guǎnlǐ"
+   },
+   "vi": {
+    "meaning": "lý lẽ",
+    "distractors": ["dáng vẻ", "sân", "thành phố"],
+    "note": "理 đọc là lǐ, nghĩa là “lý lẽ”. Ví dụ: 管理 (guǎnlǐ) nghĩa là “quản lý”."
+   },
+   "en": {
+    "meaning": "reason",
+    "distractors": ["appearance", "courtyard", "city"],
+    "note": "理 is read lǐ and means “reason”. Example: 管理 (guǎnlǐ) means “to manage”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=理",
+    "key": "理"
+   }
+  },
+  {
+   "id": "zh-u673a",
+   "glyph": "机",
+   "traditional": "機",
+   "reading": "jī",
+   "example": {
+    "text": "机关",
+    "traditional": "機關",
+    "reading": "jīguān"
+   },
+   "vi": {
+    "meaning": "máy",
+    "distractors": ["độ", "mặt", "hệ thống"],
+    "note": "机 đọc là jī, nghĩa là “máy”. Ví dụ: 机关 (jīguān) nghĩa là “cơ quan”."
+   },
+   "en": {
+    "meaning": "machine",
+    "distractors": ["degree", "face", "system"],
+    "note": "机 is read jī and means “machine”. Example: 机关 (jīguān) means “mechanism”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=机",
+    "key": "机"
+   }
+  },
+  {
+   "id": "zh-u4f53",
+   "glyph": "体",
+   "traditional": "體",
+   "reading": "tǐ",
+   "example": {
+    "text": "政体",
+    "traditional": "政體",
+    "reading": "zhèngtǐ"
+   },
+   "vi": {
+    "meaning": "cơ thể",
+    "distractors": ["việc", "nay", "đường"],
+    "note": "体 đọc là tǐ, nghĩa là “cơ thể”. Ví dụ: 政体 (zhèngtǐ) nghĩa là “chính thể”."
+   },
+   "en": {
+    "meaning": "body",
+    "distractors": ["matter", "now", "road"],
+    "note": "体 is read tǐ and means “body”. Example: 政体 (zhèngtǐ) means “form of government”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=体",
+    "key": "体"
+   }
+  },
+  {
+   "id": "zh-u8868",
+   "glyph": "表",
+   "reading": "biǎo",
+   "example": {
+    "text": "代表",
+    "reading": "dàibiǎo"
+   },
+   "vi": {
+    "meaning": "biểu thị",
+    "distractors": ["đóng", "giao", "đặt"],
+    "note": "表 đọc là biǎo, nghĩa là “biểu thị”. Ví dụ: 代表 (dàibiǎo) nghĩa là “đại biểu”."
+   },
+   "en": {
+    "meaning": "to show",
+    "distractors": ["to close", "to hand over", "to put"],
+    "note": "表 is read biǎo and means “to show”. Example: 代表 (dàibiǎo) means “representative”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=表",
+    "key": "表"
+   }
+  },
+  {
+   "id": "zh-u529b",
+   "glyph": "力",
+   "reading": "lì",
+   "example": {
+    "text": "能力",
+    "reading": "nénglì"
+   },
+   "vi": {
+    "meaning": "sức",
+    "distractors": ["sản phẩm", "sau", "quân đội"],
+    "note": "力 đọc là lì, nghĩa là “sức”. Ví dụ: 能力 (nénglì) nghĩa là “năng lực”."
+   },
+   "en": {
+    "meaning": "strength",
+    "distractors": ["product", "behind", "army"],
+    "note": "力 is read lì and means “strength”. Example: 能力 (nénglì) means “ability”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=力",
+    "key": "力"
+   }
+  },
+  {
+   "id": "zh-u597d",
+   "glyph": "好",
+   "reading": "hǎo",
+   "example": {
+    "text": "良好",
+    "reading": "liánghǎo"
+   },
+   "vi": {
+    "meaning": "tốt",
+    "distractors": ["vuông", "ban đầu", "thật"],
+    "note": "好 đọc là hǎo, nghĩa là “tốt”. Ví dụ: 良好 (liánghǎo) nghĩa là “tốt đẹp”."
+   },
+   "en": {
+    "meaning": "good",
+    "distractors": ["square", "original", "real"],
+    "note": "好 is read hǎo and means “good”. Example: 良好 (liánghǎo) means “good”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=好",
+    "key": "好"
+   }
+  },
+  {
+   "id": "zh-u5916",
+   "glyph": "外",
+   "reading": "wài",
+   "example": {
+    "text": "另外",
+    "reading": "lìngwài"
+   },
+   "vi": {
+    "meaning": "ngoài",
+    "distractors": ["hình dạng", "tài nguyên", "ngựa"],
+    "note": "外 đọc là wài, nghĩa là “ngoài”. Ví dụ: 另外 (lìngwài) nghĩa là “ngoài ra”."
+   },
+   "en": {
+    "meaning": "outside",
+    "distractors": ["shape", "resources", "horse"],
+    "note": "外 is read wài and means “outside”. Example: 另外 (lìngwài) means “in addition”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=外",
+    "key": "外"
+   }
+  },
+  {
+   "id": "zh-u4e0e",
+   "glyph": "与",
+   "traditional": "與",
+   "reading": "yù",
+   "example": {
+    "text": "参与",
+    "traditional": "參與",
+    "reading": "cānyù"
+   },
+   "vi": {
+    "meaning": "tham gia",
+    "distractors": ["phát ra", "trải qua", "sinh ra"],
+    "note": "与 đọc là yù, nghĩa là “tham gia”. Ví dụ: 参与 (cānyù) nghĩa là “tham gia”."
+   },
+   "en": {
+    "meaning": "to take part in",
+    "distractors": ["to send out", "to pass through", "to be born"],
+    "note": "与 is read yù and means “to take part in”. Example: 参与 (cānyù) means “to participate”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=与",
+    "key": "与"
+   }
+  },
+  {
+   "id": "zh-u6587",
+   "glyph": "文",
+   "reading": "wén",
+   "example": {
+    "text": "文化",
+    "reading": "wénhuà"
+   },
+   "vi": {
+    "meaning": "chữ viết",
+    "distractors": ["sách", "chấm", "phụ nữ"],
+    "note": "文 đọc là wén, nghĩa là “chữ viết”. Ví dụ: 文化 (wénhuà) nghĩa là “văn hóa”."
+   },
+   "en": {
+    "meaning": "writing",
+    "distractors": ["book", "dot", "woman"],
+    "note": "文 is read wén and means “writing”. Example: 文化 (wénhuà) means “culture”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=文",
+    "key": "文"
+   }
+  },
+  {
+   "id": "zh-u5f53",
+   "glyph": "当",
+   "traditional": "當",
+   "reading": "dāng",
+   "example": {
+    "text": "当时",
+    "traditional": "當時",
+    "reading": "dāngshí"
+   },
+   "vi": {
+    "meaning": "làm",
+    "distractors": ["biến thành", "thiết lập", "qua"],
+    "note": "当 đọc là dāng, nghĩa là “làm”. Ví dụ: 当时 (dāngshí) nghĩa là “lúc đó”."
+   },
+   "en": {
+    "meaning": "to act as",
+    "distractors": ["to change into", "to set up", "to cross"],
+    "note": "当 is read dāng and means “to act as”. Example: 当时 (dāngshí) means “at that time”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=当",
+    "key": "当"
+   }
+  },
+  {
+   "id": "zh-u4e24",
+   "glyph": "两",
+   "traditional": "兩",
+   "reading": "liǎng",
+   "example": {
+    "text": "两侧",
+    "traditional": "兩側",
+    "reading": "liǎngcè"
+   },
+   "vi": {
+    "meaning": "hai",
+    "distractors": ["mười", "bốn", "ba"],
+    "note": "两 đọc là liǎng, nghĩa là “hai”. Ví dụ: 两侧 (liǎngcè) nghĩa là “hai bên”."
+   },
+   "en": {
+    "meaning": "two",
+    "distractors": ["ten", "four", "three"],
+    "note": "两 is read liǎng and means “two”. Example: 两侧 (liǎngcè) means “both sides”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=两",
+    "key": "两"
+   }
+  },
+  {
+   "id": "zh-u5b9e",
+   "glyph": "实",
+   "traditional": "實",
+   "reading": "shí",
+   "example": {
+    "text": "实行",
+    "traditional": "實行",
+    "reading": "shíxíng"
+   },
+   "vi": {
+    "meaning": "thật",
+    "distractors": ["đúng", "giống nhau", "tốt"],
+    "note": "实 đọc là shí, nghĩa là “thật”. Ví dụ: 实行 (shíxíng) nghĩa là “thực hiện”."
+   },
+   "en": {
+    "meaning": "real",
+    "distractors": ["correct", "same", "good"],
+    "note": "实 is read shí and means “real”. Example: 实行 (shíxíng) means “to implement”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=实",
+    "key": "实"
+   }
+  },
+  {
+   "id": "zh-u91cd",
+   "glyph": "重",
+   "reading": "zhòng",
+   "example": {
+    "text": "重要",
+    "reading": "zhòngyào"
+   },
+   "vi": {
+    "meaning": "nặng",
+    "distractors": ["ban đầu", "trong", "cao"],
+    "note": "重 đọc là zhòng, nghĩa là “nặng”. Ví dụ: 重要 (zhòngyào) nghĩa là “quan trọng”."
+   },
+   "en": {
+    "meaning": "heavy",
+    "distractors": ["original", "clear", "tall"],
+    "note": "重 is read zhòng and means “heavy”. Example: 重要 (zhòngyào) means “important”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=重",
+    "key": "重"
+   }
+  },
+  {
+   "id": "zh-u65b0",
+   "glyph": "新",
+   "reading": "xīn",
+   "example": {
+    "text": "新闻",
+    "traditional": "新聞",
+    "reading": "xīnwén"
+   },
+   "vi": {
+    "meaning": "mới",
+    "distractors": ["trong", "thẳng", "đẹp"],
+    "note": "新 đọc là xīn, nghĩa là “mới”. Ví dụ: 新闻 (xīnwén) nghĩa là “tin tức”."
+   },
+   "en": {
+    "meaning": "new",
+    "distractors": ["clear", "straight", "beautiful"],
+    "note": "新 is read xīn and means “new”. Example: 新闻 (xīnwén) means “news”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=新",
+    "key": "新"
+   }
+  },
+  {
+   "id": "zh-u4e09",
+   "glyph": "三",
+   "reading": "sān",
+   "example": {
+    "text": "三分",
+    "reading": "sānfēn"
+   },
+   "vi": {
+    "meaning": "ba",
+    "distractors": ["mười", "hai", "bốn"],
+    "note": "三 đọc là sān, nghĩa là “ba”. Ví dụ: 三分 (sānfēn) nghĩa là “phần nào”."
+   },
+   "en": {
+    "meaning": "three",
+    "distractors": ["ten", "two", "four"],
+    "note": "三 is read sān and means “three”. Example: 三分 (sānfēn) means “somewhat”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=三",
+    "key": "三"
+   }
+  },
+  {
+   "id": "zh-u4e48",
+   "glyph": "么",
+   "traditional": "麼",
+   "reading": "me",
+   "example": {
+    "text": "什么",
+    "traditional": "什麼",
+    "reading": "shénme"
+   },
+   "vi": {
+    "meaning": "hậu tố nghi vấn",
+    "distractors": ["trợ từ sở hữu", "trợ từ tiếp diễn", "tiền tố thứ tự"],
+    "note": "么 đọc là me, nghĩa là “hậu tố nghi vấn”. Ví dụ: 什么 (shénme) nghĩa là “cái gì”."
+   },
+   "en": {
+    "meaning": "question word suffix",
+    "distractors": ["possessive particle", "continuous aspect particle", "ordinal prefix"],
+    "note": "么 is read me and means “question word suffix”. Example: 什么 (shénme) means “what”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=么",
+    "key": "么"
+   }
+  },
+  {
+   "id": "zh-u53ea",
+   "glyph": "只",
+   "reading": "zhǐ",
+   "example": {
+    "text": "只要",
+    "reading": "zhǐyào"
+   },
+   "vi": {
+    "meaning": "chỉ",
+    "distractors": ["không có", "thường", "hiện nay"],
+    "note": "只 đọc là zhǐ, nghĩa là “chỉ”. Ví dụ: 只要 (zhǐyào) nghĩa là “chỉ cần”."
+   },
+   "en": {
+    "meaning": "only",
+    "distractors": ["not have", "often", "now"],
+    "note": "只 is read zhǐ and means “only”. Example: 只要 (zhǐyào) means “as long as”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=只",
+    "key": "只"
+   }
+  },
+  {
+   "id": "zh-u5c71",
+   "checked": true,
+   "glyph": "山",
+   "reading": "shān",
+   "example": {
+    "text": "山路",
+    "reading": "shānlù"
+   },
+   "vi": {
+    "meaning": "núi",
+    "distractors": ["sông", "biển", "rừng"],
+    "note": "Trong từ 山路 (shānlù), 山 nghĩa là “núi”, còn 路 là “đường”. 山路 là đường núi."
+   },
+   "en": {
+    "meaning": "mountain",
+    "distractors": ["river", "sea", "forest"],
+    "note": "In 山路 (shānlù), 山 means “mountain” and 路 means “road”. 山路 is a mountain road."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=山",
+    "key": "山"
+   }
+  },
+  {
+   "id": "zh-u6c34",
+   "checked": true,
+   "glyph": "水",
+   "reading": "shuǐ",
+   "example": {
+    "text": "雨水",
+    "reading": "yǔshuǐ"
+   },
+   "vi": {
+    "meaning": "nước",
+    "distractors": ["lửa", "đất", "đá"],
+    "note": "Trong từ 雨水 (yǔshuǐ), 雨 là “mưa”, còn 水 nghĩa là “nước”. 雨水 là nước mưa."
+   },
+   "en": {
+    "meaning": "water",
+    "distractors": ["fire", "soil", "stone"],
+    "note": "In 雨水 (yǔshuǐ), 雨 means “rain” and 水 means “water”. 雨水 is rainwater."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=水",
+    "key": "水"
+   }
+  },
+  {
+   "id": "zh-u5173",
+   "glyph": "关",
+   "traditional": "關",
+   "reading": "guān",
+   "example": {
+    "text": "关系",
+    "traditional": "關係",
+    "reading": "guānxi"
+   },
+   "vi": {
+    "meaning": "đóng",
+    "distractors": ["thay đổi", "so sánh", "bảo vệ"],
+    "note": "关 đọc là guān, nghĩa là “đóng”. Ví dụ: 关系 (guānxi) nghĩa là “quan hệ”."
+   },
+   "en": {
+    "meaning": "to close",
+    "distractors": ["to change", "to compare", "to protect"],
+    "note": "关 is read guān and means “to close”. Example: 关系 (guānxi) means “relationship”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=关",
+    "key": "关"
+   }
+  },
+  {
+   "id": "zh-u660e",
+   "glyph": "明",
+   "reading": "míng",
+   "example": {
+    "text": "明白",
+    "reading": "míngbai"
+   },
+   "vi": {
+    "meaning": "sáng",
+    "distractors": ["võ", "cao", "mới"],
+    "note": "明 đọc là míng, nghĩa là “sáng”. Ví dụ: 明白 (míngbai) nghĩa là “hiểu”."
+   },
+   "en": {
+    "meaning": "bright",
+    "distractors": ["martial", "tall", "new"],
+    "note": "明 is read míng and means “bright”. Example: 明白 (míngbai) means “to understand”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=明",
+    "key": "明"
+   }
+  },
+  {
+   "id": "zh-u4ece",
+   "glyph": "从",
+   "traditional": "從",
+   "reading": "cóng",
+   "example": {
+    "text": "从而",
+    "traditional": "從而",
+    "reading": "cóngér"
+   },
+   "vi": {
+    "meaning": "từ",
+    "distractors": ["mình", "mấy", "một số"],
+    "note": "从 đọc là cóng, nghĩa là “từ”. Ví dụ: 从而 (cóngér) nghĩa là “do đó”."
+   },
+   "en": {
+    "meaning": "from",
+    "distractors": ["self", "how many", "some"],
+    "note": "从 is read cóng and means “from”. Example: 从而 (cóngér) means “thereby”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=从",
+    "key": "从"
+   }
+  },
+  {
+   "id": "zh-u5316",
+   "glyph": "化",
+   "reading": "huà",
+   "example": {
+    "text": "文化",
+    "reading": "wénhuà"
+   },
+   "vi": {
+    "meaning": "biến thành",
+    "distractors": ["nhìn", "khép lại", "chảy"],
+    "note": "化 đọc là huà, nghĩa là “biến thành”. Ví dụ: 文化 (wénhuà) nghĩa là “văn hóa”."
+   },
+   "en": {
+    "meaning": "to change into",
+    "distractors": ["to look at", "to close", "to flow"],
+    "note": "化 is read huà and means “to change into”. Example: 文化 (wénhuà) means “culture”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=化",
+    "key": "化"
+   }
+  },
+  {
+   "id": "zh-u5e73",
+   "glyph": "平",
+   "reading": "píng",
+   "example": {
+    "text": "水平",
+    "reading": "shuǐpíng"
+   },
+   "vi": {
+    "meaning": "phẳng",
+    "distractors": ["ban đầu", "nhiều", "to"],
+    "note": "平 đọc là píng, nghĩa là “phẳng”. Ví dụ: 水平 (shuǐpíng) nghĩa là “trình độ”."
+   },
+   "en": {
+    "meaning": "flat",
+    "distractors": ["original", "many", "big"],
+    "note": "平 is read píng and means “flat”. Example: 水平 (shuǐpíng) means “level”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=平",
+    "key": "平"
+   }
+  },
+  {
+   "id": "zh-u5efa",
+   "glyph": "建",
+   "reading": "jiàn",
+   "example": {
+    "text": "建设",
+    "traditional": "建設",
+    "reading": "jiànshè"
+   },
+   "vi": {
+    "meaning": "xây dựng",
+    "distractors": ["quyết định", "nhìn", "học"],
+    "note": "建 đọc là jiàn, nghĩa là “xây dựng”. Ví dụ: 建设 (jiànshè) nghĩa là “xây dựng”."
+   },
+   "en": {
+    "meaning": "to build",
+    "distractors": ["to decide", "to look at", "to study"],
+    "note": "建 is read jiàn and means “to build”. Example: 建设 (jiànshè) means “to build”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=建",
+    "key": "建"
+   }
+  },
+  {
+   "id": "zh-u53c8",
+   "glyph": "又",
+   "reading": "yòu",
+   "example": {
+    "text": "又称",
+    "traditional": "又稱",
+    "reading": "yòuchēng"
+   },
+   "vi": {
+    "meaning": "lại",
+    "distractors": ["đã", "đừng", "hơn"],
+    "note": "又 đọc là yòu, nghĩa là “lại”. Ví dụ: 又称 (yòuchēng) nghĩa là “còn gọi là”."
+   },
+   "en": {
+    "meaning": "again",
+    "distractors": ["already", "do not", "more"],
+    "note": "又 is read yòu and means “again”. Example: 又称 (yòuchēng) means “also called”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=又",
+    "key": "又"
+   }
+  },
+  {
+   "id": "zh-u5236",
+   "glyph": "制",
+   "reading": "zhì",
+   "example": {
+    "text": "制度",
+    "reading": "zhìdù"
+   },
+   "vi": {
+    "meaning": "chế độ",
+    "distractors": ["lượng", "cách", "tình cảm"],
+    "note": "制 đọc là zhì, nghĩa là “chế độ”. Ví dụ: 制度 (zhìdù) nghĩa là “chế độ”."
+   },
+   "en": {
+    "meaning": "system",
+    "distractors": ["quantity", "method", "feeling"],
+    "note": "制 is read zhì and means “system”. Example: 制度 (zhìdù) means “system”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=制",
+    "key": "制"
+   }
+  },
+  {
+   "id": "zh-u5357",
+   "glyph": "南",
+   "reading": "nán",
+   "example": {
+    "text": "南北",
+    "reading": "nánběi"
+   },
+   "vi": {
+    "meaning": "nam",
+    "distractors": ["trước", "ngựa", "màu"],
+    "note": "南 đọc là nán, nghĩa là “nam”. Ví dụ: 南北 (nánběi) nghĩa là “nam bắc”."
+   },
+   "en": {
+    "meaning": "south",
+    "distractors": ["front", "horse", "color"],
+    "note": "南 is read nán and means “south”. Example: 南北 (nánběi) means “north and south”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=南",
+    "key": "南"
+   }
+  },
+  {
+   "id": "zh-u5185",
+   "glyph": "内",
+   "traditional": "內",
+   "reading": "nèi",
+   "example": {
+    "text": "内容",
+    "traditional": "內容",
+    "reading": "nèiróng"
+   },
+   "vi": {
+    "meaning": "bên trong",
+    "distractors": ["thủ đô", "mặt trăng", "ý nghĩa"],
+    "note": "内 đọc là nèi, nghĩa là “bên trong”. Ví dụ: 内容 (nèiróng) nghĩa là “nội dung”."
+   },
+   "en": {
+    "meaning": "inside",
+    "distractors": ["capital city", "moon", "meaning"],
+    "note": "内 is read nèi and means “inside”. Example: 内容 (nèiróng) means “content”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=内",
+    "key": "内"
+   }
+  },
+  {
+   "id": "zh-u897f",
+   "glyph": "西",
+   "reading": "xī",
+   "example": {
+    "text": "东西",
+    "traditional": "東西",
+    "reading": "dōngxi"
+   },
+   "vi": {
+    "meaning": "tây",
+    "distractors": ["dân tộc", "chấm", "mặt trăng"],
+    "note": "西 đọc là xī, nghĩa là “tây”. Ví dụ: 东西 (dōngxi) nghĩa là “đồ vật”."
+   },
+   "en": {
+    "meaning": "west",
+    "distractors": ["ethnic group", "dot", "moon"],
+    "note": "西 is read xī and means “west”. Example: 东西 (dōngxi) means “thing”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=西",
+    "key": "西"
+   }
+  },
+  {
+   "id": "zh-u6ca1",
+   "glyph": "没",
+   "traditional": "沒",
+   "reading": "méi",
+   "example": {
+    "text": "没有",
+    "traditional": "沒有",
+    "reading": "méiyǒu"
+   },
+   "vi": {
+    "meaning": "không có",
+    "distractors": ["cùng nhau", "chỉ", "cũng"],
+    "note": "没 đọc là méi, nghĩa là “không có”. Ví dụ: 没有 (méiyǒu) nghĩa là “không có”."
+   },
+   "en": {
+    "meaning": "not have",
+    "distractors": ["together", "only", "also"],
+    "note": "没 is read méi and means “not have”. Example: 没有 (méiyǒu) means “to not have”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=没",
+    "key": "没"
+   }
+  },
+  {
+   "id": "zh-u6b64",
+   "glyph": "此",
+   "reading": "cǐ",
+   "example": {
+    "text": "因此",
+    "reading": "yīncǐ"
+   },
+   "vi": {
+    "meaning": "này",
+    "distractors": ["anh ấy", "mình", "như"],
+    "note": "此 đọc là cǐ, nghĩa là “này”. Ví dụ: 因此 (yīncǐ) nghĩa là “vì thế”."
+   },
+   "en": {
+    "meaning": "this",
+    "distractors": ["he", "self", "as if"],
+    "note": "此 is read cǐ and means “this”. Example: 因此 (yīncǐ) means “therefore”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=此",
+    "key": "此"
+   }
+  },
+  {
+   "id": "zh-u5c06",
+   "glyph": "将",
+   "traditional": "將",
+   "reading": "jiàng",
+   "example": {
+    "text": "将领",
+    "traditional": "將領",
+    "reading": "jiànglǐng"
+   },
+   "vi": {
+    "meaning": "tướng",
+    "distractors": ["trình tự", "ý nghĩa", "mặt trăng"],
+    "note": "将 đọc là jiàng, nghĩa là “tướng”. Ví dụ: 将领 (jiànglǐng) nghĩa là “tướng lĩnh”."
+   },
+   "en": {
+    "meaning": "general",
+    "distractors": ["procedure", "meaning", "moon"],
+    "note": "将 is read jiàng and means “general”. Example: 将领 (jiànglǐng) means “military commander”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=将",
+    "key": "将"
+   }
+  },
+  {
+   "id": "zh-u5458",
+   "glyph": "员",
+   "traditional": "員",
+   "reading": "yuán",
+   "example": {
+    "text": "人员",
+    "traditional": "人員",
+    "reading": "rényuán"
+   },
+   "vi": {
+    "meaning": "thành viên",
+    "distractors": ["hồ", "nam", "quyền lực"],
+    "note": "员 đọc là yuán, nghĩa là “thành viên”. Ví dụ: 人员 (rényuán) nghĩa là “nhân viên”."
+   },
+   "en": {
+    "meaning": "member",
+    "distractors": ["lake", "south", "power"],
+    "note": "员 is read yuán and means “member”. Example: 人员 (rényuán) means “personnel”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=员",
+    "key": "员"
+   }
+  },
+  {
+   "id": "zh-u540d",
+   "glyph": "名",
+   "reading": "míng",
+   "example": {
+    "text": "著名",
+    "reading": "zhùmíng"
+   },
+   "vi": {
+    "meaning": "tên",
+    "distractors": ["dáng vẻ", "quả", "sản phẩm"],
+    "note": "名 đọc là míng, nghĩa là “tên”. Ví dụ: 著名 (zhùmíng) nghĩa là “nổi tiếng”."
+   },
+   "en": {
+    "meaning": "name",
+    "distractors": ["appearance", "fruit", "product"],
+    "note": "名 is read míng and means “name”. Example: 著名 (zhùmíng) means “famous”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=名",
+    "key": "名"
+   }
+  },
+  {
+   "id": "zh-u624b",
+   "checked": true,
+   "glyph": "手",
+   "reading": "shǒu",
+   "example": {
+    "text": "洗手",
+    "reading": "xǐshǒu"
+   },
+   "vi": {
+    "meaning": "tay",
+    "distractors": ["chân", "đầu", "lưng"],
+    "note": "Trong cụm 洗手 (xǐshǒu), 洗 là “rửa”, còn 手 nghĩa là “tay”. 洗手 là rửa tay."
+   },
+   "en": {
+    "meaning": "hand",
+    "distractors": ["foot", "head", "back"],
+    "note": "In 洗手 (xǐshǒu), 洗 means “to wash” and 手 means “hand”. 洗手 is to wash one's hands."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=手",
+    "key": "手"
+   }
+  },
+  {
+   "id": "zh-u6700",
+   "glyph": "最",
+   "reading": "zuì",
+   "example": {
+    "text": "最后",
+    "traditional": "最後",
+    "reading": "zuìhòu"
+   },
+   "vi": {
+    "meaning": "nhất",
+    "distractors": ["lẫn nhau", "không có", "cũng"],
+    "note": "最 đọc là zuì, nghĩa là “nhất”. Ví dụ: 最后 (zuìhòu) nghĩa là “cuối cùng”."
+   },
+   "en": {
+    "meaning": "most",
+    "distractors": ["each other", "not have", "also"],
+    "note": "最 is read zuì and means “most”. Example: 最后 (zuìhòu) means “last”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=最",
+    "key": "最"
+   }
+  },
+  {
+   "id": "zh-u4e1c",
+   "glyph": "东",
+   "traditional": "東",
+   "reading": "dōng",
+   "example": {
+    "text": "东西",
+    "traditional": "東西",
+    "reading": "dōngxi"
+   },
+   "vi": {
+    "meaning": "đông",
+    "distractors": ["nam", "sông", "mặt"],
+    "note": "东 đọc là dōng, nghĩa là “đông”. Ví dụ: 东西 (dōngxi) nghĩa là “đồ vật”."
+   },
+   "en": {
+    "meaning": "east",
+    "distractors": ["south", "river", "face"],
+    "note": "东 is read dōng and means “east”. Example: 东西 (dōngxi) means “thing”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=东",
+    "key": "东"
+   }
+  },
+  {
+   "id": "zh-u5934",
+   "glyph": "头",
+   "traditional": "頭",
+   "reading": "tóu",
+   "example": {
+    "text": "寡头",
+    "traditional": "寡頭",
+    "reading": "guǎtóu"
+   },
+   "vi": {
+    "meaning": "đầu",
+    "distractors": ["thời kỳ", "gốc", "con trai"],
+    "note": "头 đọc là tóu, nghĩa là “đầu”. Ví dụ: 寡头 (guǎtóu) nghĩa là “đầu sỏ”."
+   },
+   "en": {
+    "meaning": "head",
+    "distractors": ["period", "root", "son"],
+    "note": "头 is read tóu and means “head”. Example: 寡头 (guǎtóu) means “oligarch”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=头",
+    "key": "头"
+   }
+  },
+  {
+   "id": "zh-u8005",
+   "glyph": "者",
+   "reading": "zhě",
+   "example": {
+    "text": "记者",
+    "traditional": "記者",
+    "reading": "jìzhě"
+   },
+   "vi": {
+    "meaning": "người",
+    "distractors": ["của nó", "vì", "anh ấy"],
+    "note": "者 đọc là zhě, nghĩa là “người”. Ví dụ: 记者 (jìzhě) nghĩa là “phóng viên”."
+   },
+   "en": {
+    "meaning": "one who",
+    "distractors": ["its", "because", "he"],
+    "note": "者 is read zhě and means “one who”. Example: 记者 (jìzhě) means “reporter”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=者",
+    "key": "者"
+   }
+  },
+  {
+   "id": "zh-u6708",
+   "glyph": "月",
+   "reading": "yuè",
+   "example": {
+    "text": "日月",
+    "reading": "rìyuè"
+   },
+   "vi": {
+    "meaning": "mặt trăng",
+    "distractors": ["sông", "thế giới", "tiếng"],
+    "note": "月 đọc là yuè, nghĩa là “mặt trăng”. Ví dụ: 日月 (rìyuè) nghĩa là “mặt trời mặt trăng”."
+   },
+   "en": {
+    "meaning": "moon",
+    "distractors": ["river", "world", "sound"],
+    "note": "月 is read yuè and means “moon”. Example: 日月 (rìyuè) means “sun and moon”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=月",
+    "key": "月"
+   }
+  },
+  {
+   "id": "zh-u95f4",
+   "glyph": "间",
+   "traditional": "間",
+   "reading": "jiān",
+   "example": {
+    "text": "时间",
+    "traditional": "時間",
+    "reading": "shíjiān"
+   },
+   "vi": {
+    "meaning": "giữa",
+    "distractors": ["mình", "bạn", "như"],
+    "note": "间 đọc là jiān, nghĩa là “giữa”. Ví dụ: 时间 (shíjiān) nghĩa là “thời gian”."
+   },
+   "en": {
+    "meaning": "between",
+    "distractors": ["self", "you", "as if"],
+    "note": "间 is read jiān and means “between”. Example: 时间 (shíjiān) means “time”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=间",
+    "key": "间"
+   }
+  },
+  {
+   "id": "zh-u65e0",
+   "glyph": "无",
+   "traditional": "無",
+   "reading": "wú",
+   "example": {
+    "text": "无法",
+    "traditional": "無法",
+    "reading": "wúfǎ"
+   },
+   "vi": {
+    "meaning": "không có",
+    "distractors": ["đến", "được", "động đậy"],
+    "note": "无 đọc là wú, nghĩa là “không có”. Ví dụ: 无法 (wúfǎ) nghĩa là “không thể”."
+   },
+   "en": {
+    "meaning": "not have",
+    "distractors": ["to arrive", "to obtain", "to move"],
+    "note": "无 is read wú and means “not have”. Example: 无法 (wúfǎ) means “unable to”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=无",
+    "key": "无"
+   }
+  },
+  {
+   "id": "zh-u5b89",
+   "glyph": "安",
+   "reading": "ān",
+   "example": {
+    "text": "安全",
+    "reading": "ānquán"
+   },
+   "vi": {
+    "meaning": "yên ổn",
+    "distractors": ["ngược lại", "ít", "nặng"],
+    "note": "安 đọc là ān, nghĩa là “yên ổn”. Ví dụ: 安全 (ānquán) nghĩa là “an toàn”."
+   },
+   "en": {
+    "meaning": "peaceful",
+    "distractors": ["opposite", "few", "heavy"],
+    "note": "安 is read ān and means “peaceful”. Example: 安全 (ānquán) means “safe”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=安",
+    "key": "安"
+   }
+  },
+  {
+   "id": "zh-u770b",
+   "glyph": "看",
+   "reading": "kàn",
+   "example": {
+    "text": "看到",
+    "reading": "kàndào"
+   },
+   "vi": {
+    "meaning": "nhìn",
+    "distractors": ["sinh ra", "chia", "đạt"],
+    "note": "看 đọc là kàn, nghĩa là “nhìn”. Ví dụ: 看到 (kàndào) nghĩa là “nhìn thấy”."
+   },
+   "en": {
+    "meaning": "to look at",
+    "distractors": ["to be born", "to divide", "to reach"],
+    "note": "看 is read kàn and means “to look at”. Example: 看到 (kàndào) means “to see”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=看",
+    "key": "看"
+   }
+  },
+  {
+   "id": "zh-u89c1",
+   "glyph": "见",
+   "traditional": "見",
+   "reading": "jiàn",
+   "example": {
+    "text": "意见",
+    "traditional": "意見",
+    "reading": "yìjiàn"
+   },
+   "vi": {
+    "meaning": "thấy",
+    "distractors": ["đến", "động đậy", "trải qua"],
+    "note": "见 đọc là jiàn, nghĩa là “thấy”. Ví dụ: 意见 (yìjiàn) nghĩa là “ý kiến”."
+   },
+   "en": {
+    "meaning": "to see",
+    "distractors": ["to come", "to move", "to pass through"],
+    "note": "见 is read jiàn and means “to see”. Example: 意见 (yìjiàn) means “opinion”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=见",
+    "key": "见"
+   }
+  },
+  {
+   "id": "zh-u5404",
+   "glyph": "各",
+   "reading": "gè",
+   "example": {
+    "text": "各种",
+    "traditional": "各種",
+    "reading": "gèzhǒng"
+   },
+   "vi": {
+    "meaning": "mỗi",
+    "distractors": ["kia", "bạn", "mấy"],
+    "note": "各 đọc là gè, nghĩa là “mỗi”. Ví dụ: 各种 (gèzhǒng) nghĩa là “các loại”."
+   },
+   "en": {
+    "meaning": "each",
+    "distractors": ["that", "you", "how many"],
+    "note": "各 is read gè and means “each”. Example: 各种 (gèzhǒng) means “all kinds of”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=各",
+    "key": "各"
+   }
+  },
+  {
+   "id": "zh-u57ce",
+   "glyph": "城",
+   "reading": "chéng",
+   "example": {
+    "text": "城市",
+    "reading": "chéngshì"
+   },
+   "vi": {
+    "meaning": "thành phố",
+    "distractors": ["đất", "ngoài", "số"],
+    "note": "城 đọc là chéng, nghĩa là “thành phố”. Ví dụ: 城市 (chéngshì) nghĩa là “thành phố”."
+   },
+   "en": {
+    "meaning": "city",
+    "distractors": ["ground", "outside", "number"],
+    "note": "城 is read chéng and means “city”. Example: 城市 (chéngshì) means “city”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=城",
+    "key": "城"
+   }
+  },
+  {
+   "id": "zh-u5341",
+   "glyph": "十",
+   "reading": "shí",
+   "example": {
+    "text": "十分",
+    "reading": "shífēn"
+   },
+   "vi": {
+    "meaning": "mười",
+    "distractors": ["một", "ba", "năm"],
+    "note": "十 đọc là shí, nghĩa là “mười”. Ví dụ: 十分 (shífēn) nghĩa là “rất”."
+   },
+   "en": {
+    "meaning": "ten",
+    "distractors": ["one", "three", "five"],
+    "note": "十 is read shí and means “ten”. Example: 十分 (shífēn) means “very”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=十",
+    "key": "十"
+   }
+  },
+  {
+   "id": "zh-u76f8",
+   "glyph": "相",
+   "reading": "xiāng",
+   "example": {
+    "text": "相关",
+    "traditional": "相關",
+    "reading": "xiāngguān"
+   },
+   "vi": {
+    "meaning": "lẫn nhau",
+    "distractors": ["như vậy", "quá", "hiện nay"],
+    "note": "相 đọc là xiāng, nghĩa là “lẫn nhau”. Ví dụ: 相关 (xiāngguān) nghĩa là “liên quan”."
+   },
+   "en": {
+    "meaning": "each other",
+    "distractors": ["so", "too", "now"],
+    "note": "相 is read xiāng and means “each other”. Example: 相关 (xiāngguān) means “related”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=相",
+    "key": "相"
+   }
+  },
+  {
+   "id": "zh-u4f46",
+   "glyph": "但",
+   "reading": "dàn",
+   "example": {
+    "text": "但是",
+    "reading": "dànshì"
+   },
+   "vi": {
+    "meaning": "nhưng",
+    "distractors": ["cô ấy", "lần", "của nó"],
+    "note": "但 đọc là dàn, nghĩa là “nhưng”. Ví dụ: 但是 (dànshì) nghĩa là “nhưng”."
+   },
+   "en": {
+    "meaning": "but",
+    "distractors": ["she", "time", "its"],
+    "note": "但 is read dàn and means “but”. Example: 但是 (dànshì) means “but”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=但",
+    "key": "但"
+   }
+  },
+  {
+   "id": "zh-u5df2",
+   "glyph": "已",
+   "reading": "yǐ",
+   "example": {
+    "text": "已经",
+    "traditional": "已經",
+    "reading": "yǐjīng"
+   },
+   "vi": {
+    "meaning": "đã",
+    "distractors": ["nhất", "lại", "chỉ"],
+    "note": "已 đọc là yǐ, nghĩa là “đã”. Ví dụ: 已经 (yǐjīng) nghĩa là “đã”."
+   },
+   "en": {
+    "meaning": "already",
+    "distractors": ["most", "again", "only"],
+    "note": "已 is read yǐ and means “already”. Example: 已经 (yǐjīng) means “already”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=已",
+    "key": "已"
+   }
+  },
+  {
+   "id": "zh-u4e9b",
+   "glyph": "些",
+   "reading": "xiē",
+   "example": {
+    "text": "这些",
+    "traditional": "這些",
+    "reading": "zhèxiē"
+   },
+   "vi": {
+    "meaning": "một số",
+    "distractors": ["và", "này", "từ"],
+    "note": "些 đọc là xiē, nghĩa là “một số”. Ví dụ: 这些 (zhèxiē) nghĩa là “những cái này”."
+   },
+   "en": {
+    "meaning": "some",
+    "distractors": ["and", "this", "from"],
+    "note": "些 is read xiē and means “some”. Example: 这些 (zhèxiē) means “these”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=些",
+    "key": "些"
+   }
+  },
+  {
+   "id": "zh-u6b63",
+   "glyph": "正",
+   "reading": "zhèng",
+   "example": {
+    "text": "真正",
+    "reading": "zhēnzhèng"
+   },
+   "vi": {
+    "meaning": "thẳng",
+    "distractors": ["võ", "ít", "tốt"],
+    "note": "正 đọc là zhèng, nghĩa là “thẳng”. Ví dụ: 真正 (zhēnzhèng) nghĩa là “thật sự”."
+   },
+   "en": {
+    "meaning": "straight",
+    "distractors": ["martial", "few", "good"],
+    "note": "正 is read zhèng and means “straight”. Example: 真正 (zhēnzhèng) means “real”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=正",
+    "key": "正"
+   }
+  },
+  {
+   "id": "zh-u53e3",
+   "checked": true,
+   "glyph": "口",
+   "reading": "kǒu",
+   "example": {
+    "text": "口红",
+    "traditional": "口紅",
+    "reading": "kǒuhóng"
+   },
+   "vi": {
+    "meaning": "miệng",
+    "distractors": ["mũi", "mắt", "tai"],
+    "note": "Trong từ 口红 (kǒuhóng), 口 nghĩa là “miệng”, còn 红 là “đỏ”. 口红 là son môi."
+   },
+   "en": {
+    "meaning": "mouth",
+    "distractors": ["nose", "eye", "ear"],
+    "note": "In 口红 (kǒuhóng), 口 means “mouth” and 红 means “red”. 口红 is lipstick."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=口",
+    "key": "口"
+   }
+  },
+  {
+   "id": "zh-u901a",
+   "glyph": "通",
+   "reading": "tōng",
+   "example": {
+    "text": "通过",
+    "traditional": "通過",
+    "reading": "tōngguò"
+   },
+   "vi": {
+    "meaning": "thông qua",
+    "distractors": ["học", "phát ra", "thấy"],
+    "note": "通 đọc là tōng, nghĩa là “thông qua”. Ví dụ: 通过 (tōngguò) nghĩa là “thông qua”."
+   },
+   "en": {
+    "meaning": "to go through",
+    "distractors": ["to study", "to send out", "to see"],
+    "note": "通 is read tōng and means “to go through”. Example: 通过 (tōngguò) means “to pass through”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=通",
+    "key": "通"
+   }
+  },
+  {
+   "id": "zh-u60f3",
+   "glyph": "想",
+   "reading": "xiǎng",
+   "example": {
+    "text": "思想",
+    "reading": "sīxiǎng"
+   },
+   "vi": {
+    "meaning": "nghĩ",
+    "distractors": ["dùng", "nói", "cho"],
+    "note": "想 đọc là xiǎng, nghĩa là “nghĩ”. Ví dụ: 思想 (sīxiǎng) nghĩa là “tư tưởng”."
+   },
+   "en": {
+    "meaning": "to think",
+    "distractors": ["to use", "to speak", "to give"],
+    "note": "想 is read xiǎng and means “to think”. Example: 思想 (sīxiǎng) means “thought”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=想",
+    "key": "想"
+   }
+  },
+  {
+   "id": "zh-u5ea6",
+   "glyph": "度",
+   "reading": "dù",
+   "example": {
+    "text": "制度",
+    "reading": "zhìdù"
+   },
+   "vi": {
+    "meaning": "độ",
+    "distractors": ["hồ", "sản phẩm", "ngoài"],
+    "note": "度 đọc là dù, nghĩa là “độ”. Ví dụ: 制度 (zhìdù) nghĩa là “chế độ”."
+   },
+   "en": {
+    "meaning": "degree",
+    "distractors": ["lake", "product", "outside"],
+    "note": "度 is read dù and means “degree”. Example: 制度 (zhìdù) means “system”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=度",
+    "key": "度"
+   }
+  },
+  {
+   "id": "zh-u52a0",
+   "glyph": "加",
+   "reading": "jiā",
+   "example": {
+    "text": "参加",
+    "traditional": "參加",
+    "reading": "cānjiā"
+   },
+   "vi": {
+    "meaning": "thêm",
+    "distractors": ["dùng", "biết", "nói"],
+    "note": "加 đọc là jiā, nghĩa là “thêm”. Ví dụ: 参加 (cānjiā) nghĩa là “tham gia”."
+   },
+   "en": {
+    "meaning": "to add",
+    "distractors": ["to use", "can", "to speak"],
+    "note": "加 is read jiā and means “to add”. Example: 参加 (cānjiā) means “to take part”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=加",
+    "key": "加"
+   }
+  },
+  {
+   "id": "zh-u7b2c",
+   "glyph": "第",
+   "reading": "dì",
+   "example": {
+    "text": "第一",
+    "reading": "dìyī"
+   },
+   "vi": {
+    "meaning": "tiền tố thứ tự",
+    "distractors": ["hậu tố số nhiều", "trợ từ sở hữu", "trợ từ hoàn thành"],
+    "note": "第 đọc là dì, nghĩa là “tiền tố thứ tự”. Ví dụ: 第一 (dìyī) nghĩa là “thứ nhất”."
+   },
+   "en": {
+    "meaning": "ordinal prefix",
+    "distractors": ["plural suffix", "possessive particle", "completed action particle"],
+    "note": "第 is read dì and means “ordinal prefix”. Example: 第一 (dìyī) means “first”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=第",
+    "key": "第"
+   }
+  },
+  {
+   "id": "zh-u5979",
+   "glyph": "她",
+   "reading": "tā",
+   "example": {
+    "text": "她们",
+    "traditional": "她們",
+    "reading": "tāmen"
+   },
+   "vi": {
+    "meaning": "cô ấy",
+    "distractors": ["kia", "và", "mình"],
+    "note": "她 đọc là tā, nghĩa là “cô ấy”. Ví dụ: 她们 (tāmen) nghĩa là “các cô ấy”."
+   },
+   "en": {
+    "meaning": "she",
+    "distractors": ["that", "and also", "self"],
+    "note": "她 is read tā and means “she”. Example: 她们 (tāmen) means “they”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=她",
+    "key": "她"
+   }
+  },
+  {
+   "id": "zh-u5408",
+   "glyph": "合",
+   "reading": "hé",
+   "example": {
+    "text": "合作",
+    "reading": "hézuò"
+   },
+   "vi": {
+    "meaning": "khép lại",
+    "distractors": ["đợi", "quay về", "biết"],
+    "note": "合 đọc là hé, nghĩa là “khép lại”. Ví dụ: 合作 (hézuò) nghĩa là “hợp tác”."
+   },
+   "en": {
+    "meaning": "to close",
+    "distractors": ["to wait", "to return", "to know"],
+    "note": "合 is read hé and means “to close”. Example: 合作 (hézuò) means “to cooperate”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=合",
+    "key": "合"
+   }
+  },
+  {
+   "id": "zh-u9662",
+   "glyph": "院",
+   "reading": "yuàn",
+   "example": {
+    "text": "学院",
+    "traditional": "學院",
+    "reading": "xuéyuàn"
+   },
+   "vi": {
+    "meaning": "sân",
+    "distractors": ["đá", "quả", "điện"],
+    "note": "院 đọc là yuàn, nghĩa là “sân”. Ví dụ: 学院 (xuéyuàn) nghĩa là “học viện”."
+   },
+   "en": {
+    "meaning": "courtyard",
+    "distractors": ["stone", "fruit", "electricity"],
+    "note": "院 is read yuàn and means “courtyard”. Example: 学院 (xuéyuàn) means “college”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=院",
+    "key": "院"
+   }
+  },
+  {
+   "id": "zh-u7269",
+   "glyph": "物",
+   "reading": "wù",
+   "example": {
+    "text": "人物",
+    "reading": "rénwù"
+   },
+   "vi": {
+    "meaning": "vật",
+    "distractors": ["tên", "nam", "tài nguyên"],
+    "note": "物 đọc là wù, nghĩa là “vật”. Ví dụ: 人物 (rénwù) nghĩa là “nhân vật”."
+   },
+   "en": {
+    "meaning": "thing",
+    "distractors": ["name", "south", "resources"],
+    "note": "物 is read wù and means “thing”. Example: 人物 (rénwù) means “figure”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=物",
+    "key": "物"
+   }
+  },
+  {
+   "id": "zh-u6027",
+   "glyph": "性",
+   "reading": "xìng",
+   "example": {
+    "text": "性质",
+    "traditional": "性質",
+    "reading": "xìngzhì"
+   },
+   "vi": {
+    "meaning": "tính chất",
+    "distractors": ["kỹ năng", "ngoài", "thành phố"],
+    "note": "性 đọc là xìng, nghĩa là “tính chất”. Ví dụ: 性质 (xìngzhì) nghĩa là “tính chất”."
+   },
+   "en": {
+    "meaning": "nature",
+    "distractors": ["skill", "outside", "city"],
+    "note": "性 is read xìng and means “nature”. Example: 性质 (xìngzhì) means “nature”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=性",
+    "key": "性"
+   }
+  },
+  {
+   "id": "zh-u6218",
+   "glyph": "战",
+   "traditional": "戰",
+   "reading": "zhàn",
+   "example": {
+    "text": "战争",
+    "traditional": "戰爭",
+    "reading": "zhànzhēng"
+   },
+   "vi": {
+    "meaning": "chiến tranh",
+    "distractors": ["người hán", "con trai", "công việc"],
+    "note": "战 đọc là zhàn, nghĩa là “chiến tranh”. Ví dụ: 战争 (zhànzhēng) nghĩa là “chiến tranh”."
+   },
+   "en": {
+    "meaning": "war",
+    "distractors": ["han chinese", "son", "affair"],
+    "note": "战 is read zhàn and means “war”. Example: 战争 (zhànzhēng) means “war”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=战",
+    "key": "战"
+   }
+  },
+  {
+   "id": "zh-u7531",
+   "glyph": "由",
+   "reading": "yóu",
+   "example": {
+    "text": "由于",
+    "traditional": "由於",
+    "reading": "yóuyú"
+   },
+   "vi": {
+    "meaning": "từ",
+    "distractors": ["mình", "giữa", "này"],
+    "note": "由 đọc là yóu, nghĩa là “từ”. Ví dụ: 由于 (yóuyú) nghĩa là “do”."
+   },
+   "en": {
+    "meaning": "from",
+    "distractors": ["self", "between", "this"],
+    "note": "由 is read yóu and means “from”. Example: 由于 (yóuyú) means “due to”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=由",
+    "key": "由"
+   }
+  },
+  {
+   "id": "zh-u4f4d",
+   "glyph": "位",
+   "reading": "wèi",
+   "example": {
+    "text": "单位",
+    "traditional": "單位",
+    "reading": "dānwèi"
+   },
+   "vi": {
+    "meaning": "vị trí",
+    "distractors": ["đá", "bên trong", "phủ"],
+    "note": "位 đọc là wèi, nghĩa là “vị trí”. Ví dụ: 单位 (dānwèi) nghĩa là “đơn vị”."
+   },
+   "en": {
+    "meaning": "position",
+    "distractors": ["stone", "inside", "government office"],
+    "note": "位 is read wèi and means “position”. Example: 单位 (dānwèi) means “unit”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=位",
+    "key": "位"
+   }
+  },
+  {
+   "id": "zh-u5e38",
+   "glyph": "常",
+   "reading": "cháng",
+   "example": {
+    "text": "非常",
+    "reading": "fēicháng"
+   },
+   "vi": {
+    "meaning": "thường",
+    "distractors": ["đừng", "cùng nhau", "hơn"],
+    "note": "常 đọc là cháng, nghĩa là “thường”. Ví dụ: 非常 (fēicháng) nghĩa là “rất”."
+   },
+   "en": {
+    "meaning": "often",
+    "distractors": ["do not", "together", "more"],
+    "note": "常 is read cháng and means “often”. Example: 非常 (fēicháng) means “very”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=常",
+    "key": "常"
+   }
+  },
+  {
+   "id": "zh-u70b9",
+   "glyph": "点",
+   "traditional": "點",
+   "reading": "diǎn",
+   "example": {
+    "text": "一点",
+    "traditional": "一點",
+    "reading": "yīdiǎn"
+   },
+   "vi": {
+    "meaning": "chấm",
+    "distractors": ["đội", "lời nói", "tình cảm"],
+    "note": "点 đọc là diǎn, nghĩa là “chấm”. Ví dụ: 一点 (yīdiǎn) nghĩa là “một chút”."
+   },
+   "en": {
+    "meaning": "dot",
+    "distractors": ["team", "speech", "feeling"],
+    "note": "点 is read diǎn and means “dot”. Example: 一点 (yīdiǎn) means “a little”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=点",
+    "key": "点"
+   }
+  },
+  {
+   "id": "zh-u6d77",
+   "glyph": "海",
+   "reading": "hǎi",
+   "example": {
+    "text": "海军",
+    "traditional": "海軍",
+    "reading": "hǎijūn"
+   },
+   "vi": {
+    "meaning": "biển",
+    "distractors": ["tình cảm", "chính nghĩa", "màu"],
+    "note": "海 đọc là hǎi, nghĩa là “biển”. Ví dụ: 海军 (hǎijūn) nghĩa là “hải quân”."
+   },
+   "en": {
+    "meaning": "sea",
+    "distractors": ["feeling", "justice", "color"],
+    "note": "海 is read hǎi and means “sea”. Example: 海军 (hǎijūn) means “navy”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=海",
+    "key": "海"
+   }
+  },
+  {
+   "id": "zh-u610f",
+   "glyph": "意",
+   "reading": "yì",
+   "example": {
+    "text": "意见",
+    "traditional": "意見",
+    "reading": "yìjiàn"
+   },
+   "vi": {
+    "meaning": "ý nghĩa",
+    "distractors": ["thành phố", "công việc", "giữa"],
+    "note": "意 đọc là yì, nghĩa là “ý nghĩa”. Ví dụ: 意见 (yìjiàn) nghĩa là “ý kiến”."
+   },
+   "en": {
+    "meaning": "meaning",
+    "distractors": ["city", "affair", "middle"],
+    "note": "意 is read yì and means “meaning”. Example: 意见 (yìjiàn) means “opinion”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=意",
+    "key": "意"
+   }
+  },
+  {
+   "id": "zh-u573a",
+   "glyph": "场",
+   "traditional": "場",
+   "reading": "chǎng",
+   "example": {
+    "text": "市场",
+    "traditional": "市場",
+    "reading": "shìchǎng"
+   },
+   "vi": {
+    "meaning": "bãi",
+    "distractors": ["thủ đô", "nền móng", "nhà"],
+    "note": "场 đọc là chǎng, nghĩa là “bãi”. Ví dụ: 市场 (shìchǎng) nghĩa là “thị trường”."
+   },
+   "en": {
+    "meaning": "open space",
+    "distractors": ["capital city", "foundation", "home"],
+    "note": "场 is read chǎng and means “open space”. Example: 市场 (shìchǎng) means “market”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=场",
+    "key": "场"
+   }
+  },
+  {
+   "id": "zh-u6b66",
+   "glyph": "武",
+   "reading": "wǔ",
+   "example": {
+    "text": "武器",
+    "reading": "wǔqì"
+   },
+   "vi": {
+    "meaning": "võ",
+    "distractors": ["đúng", "yên ổn", "đẹp"],
+    "note": "武 đọc là wǔ, nghĩa là “võ”. Ví dụ: 武器 (wǔqì) nghĩa là “vũ khí”."
+   },
+   "en": {
+    "meaning": "martial",
+    "distractors": ["correct", "peaceful", "beautiful"],
+    "note": "武 is read wǔ and means “martial”. Example: 武器 (wǔqì) means “weapon”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=武",
+    "key": "武"
+   }
+  },
+  {
+   "id": "zh-u4f7f",
+   "glyph": "使",
+   "reading": "shǐ",
+   "example": {
+    "text": "使用",
+    "reading": "shǐyòng"
+   },
+   "vi": {
+    "meaning": "khiến",
+    "distractors": ["trải qua", "xây dựng", "hỏi"],
+    "note": "使 đọc là shǐ, nghĩa là “khiến”. Ví dụ: 使用 (shǐyòng) nghĩa là “sử dụng”."
+   },
+   "en": {
+    "meaning": "to make",
+    "distractors": ["to pass through", "to build", "to ask"],
+    "note": "使 is read shǐ and means “to make”. Example: 使用 (shǐyòng) means “to use”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=使",
+    "key": "使"
+   }
+  },
+  {
+   "id": "zh-u6b21",
+   "glyph": "次",
+   "reading": "cì",
+   "example": {
+    "text": "一次",
+    "reading": "yīcì"
+   },
+   "vi": {
+    "meaning": "lần",
+    "distractors": ["anh ấy", "cô ấy", "của nó"],
+    "note": "次 đọc là cì, nghĩa là “lần”. Ví dụ: 一次 (yīcì) nghĩa là “một lần”."
+   },
+   "en": {
+    "meaning": "time",
+    "distractors": ["he", "she", "its"],
+    "note": "次 is read cì and means “time”. Example: 一次 (yīcì) means “once”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=次",
+    "key": "次"
+   }
+  },
+  {
+   "id": "zh-u4e8c",
+   "glyph": "二",
+   "reading": "èr",
+   "example": {
+    "text": "第二",
+    "reading": "dìèr"
+   },
+   "vi": {
+    "meaning": "hai",
+    "distractors": ["mười nghìn", "một", "ba"],
+    "note": "二 đọc là èr, nghĩa là “hai”. Ví dụ: 第二 (dìèr) nghĩa là “thứ hai”."
+   },
+   "en": {
+    "meaning": "two",
+    "distractors": ["ten thousand", "one", "three"],
+    "note": "二 is read èr and means “two”. Example: 第二 (dìèr) means “second”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=二",
+    "key": "二"
+   }
+  },
+  {
+   "id": "zh-u5411",
+   "glyph": "向",
+   "reading": "xiàng",
+   "example": {
+    "text": "方向",
+    "reading": "fāngxiàng"
+   },
+   "vi": {
+    "meaning": "hướng về",
+    "distractors": ["bạn", "tờ", "vì"],
+    "note": "向 đọc là xiàng, nghĩa là “hướng về”. Ví dụ: 方向 (fāngxiàng) nghĩa là “phương hướng”."
+   },
+   "en": {
+    "meaning": "towards",
+    "distractors": ["you", "sheet", "because"],
+    "note": "向 is read xiàng and means “towards”. Example: 方向 (fāngxiàng) means “direction”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=向",
+    "key": "向"
+   }
+  },
+  {
+   "id": "zh-u6cbb",
+   "glyph": "治",
+   "reading": "zhì",
+   "example": {
+    "text": "政治",
+    "reading": "zhèngzhì"
+   },
+   "vi": {
+    "meaning": "cai trị",
+    "distractors": ["sống", "làm", "biểu thị"],
+    "note": "治 đọc là zhì, nghĩa là “cai trị”. Ví dụ: 政治 (zhèngzhì) nghĩa là “chính trị”."
+   },
+   "en": {
+    "meaning": "to govern",
+    "distractors": ["to live", "to act as", "to show"],
+    "note": "治 is read zhì and means “to govern”. Example: 政治 (zhèngzhì) means “politics”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=治",
+    "key": "治"
+   }
+  },
+  {
+   "id": "zh-u56e0",
+   "glyph": "因",
+   "reading": "yīn",
+   "example": {
+    "text": "因为",
+    "traditional": "因為",
+    "reading": "yīnwèi"
+   },
+   "vi": {
+    "meaning": "vì",
+    "distractors": ["mấy", "người", "anh ấy"],
+    "note": "因 đọc là yīn, nghĩa là “vì”. Ví dụ: 因为 (yīnwèi) nghĩa là “bởi vì”."
+   },
+   "en": {
+    "meaning": "because",
+    "distractors": ["how many", "one who", "he"],
+    "note": "因 is read yīn and means “because”. Example: 因为 (yīnwèi) means “because”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=因",
+    "key": "因"
+   }
+  },
+  {
+   "id": "zh-u7acb",
+   "glyph": "立",
+   "reading": "lì",
+   "example": {
+    "text": "建立",
+    "reading": "jiànlì"
+   },
+   "vi": {
+    "meaning": "đứng",
+    "distractors": ["thay đổi", "đến", "đóng"],
+    "note": "立 đọc là lì, nghĩa là “đứng”. Ví dụ: 建立 (jiànlì) nghĩa là “thành lập”."
+   },
+   "en": {
+    "meaning": "to stand",
+    "distractors": ["to change", "to come", "to close"],
+    "note": "立 is read lì and means “to stand”. Example: 建立 (jiànlì) means “to establish”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=立",
+    "key": "立"
+   }
+  },
+  {
+   "id": "zh-u6570",
+   "glyph": "数",
+   "traditional": "數",
+   "reading": "shù",
+   "example": {
+    "text": "人数",
+    "traditional": "人數",
+    "reading": "rénshù"
+   },
+   "vi": {
+    "meaning": "số",
+    "distractors": ["lời nói", "quân đội", "thời gian"],
+    "note": "数 đọc là shù, nghĩa là “số”. Ví dụ: 人数 (rénshù) nghĩa là “số người”."
+   },
+   "en": {
+    "meaning": "number",
+    "distractors": ["speech", "army", "time"],
+    "note": "数 is read shù and means “number”. Example: 人数 (rénshù) means “number of people”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=数",
+    "key": "数"
+   }
+  },
+  {
+   "id": "zh-u6837",
+   "glyph": "样",
+   "traditional": "樣",
+   "reading": "yàng",
+   "example": {
+    "text": "这样",
+    "traditional": "這樣",
+    "reading": "zhèyàng"
+   },
+   "vi": {
+    "meaning": "dáng vẻ",
+    "distractors": ["tướng", "phủ", "đường"],
+    "note": "样 đọc là yàng, nghĩa là “dáng vẻ”. Ví dụ: 这样 (zhèyàng) nghĩa là “như thế này”."
+   },
+   "en": {
+    "meaning": "appearance",
+    "distractors": ["general", "government office", "road"],
+    "note": "样 is read yàng and means “appearance”. Example: 这样 (zhèyàng) means “like this”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=样",
+    "key": "样"
+   }
+  },
+  {
+   "id": "zh-u8eab",
+   "glyph": "身",
+   "reading": "shēn",
+   "example": {
+    "text": "身上",
+    "reading": "shēnshang"
+   },
+   "vi": {
+    "meaning": "thân thể",
+    "distractors": ["giữa", "mặt", "tay"],
+    "note": "身 đọc là shēn, nghĩa là “thân thể”. Ví dụ: 身上 (shēnshang) nghĩa là “trên người”."
+   },
+   "en": {
+    "meaning": "body",
+    "distractors": ["middle", "face", "hand"],
+    "note": "身 is read shēn and means “body”. Example: 身上 (shēnshang) means “on the body”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=身",
+    "key": "身"
+   }
+  },
+  {
+   "id": "zh-u60c5",
+   "glyph": "情",
+   "reading": "qíng",
+   "example": {
+    "text": "情况",
+    "traditional": "情況",
+    "reading": "qíngkuàng"
+   },
+   "vi": {
+    "meaning": "tình cảm",
+    "distractors": ["trong", "độ", "mặt"],
+    "note": "情 đọc là qíng, nghĩa là “tình cảm”. Ví dụ: 情况 (qíngkuàng) nghĩa là “tình hình”."
+   },
+   "en": {
+    "meaning": "feeling",
+    "distractors": ["inside", "degree", "face"],
+    "note": "情 is read qíng and means “feeling”. Example: 情况 (qíngkuàng) means “situation”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=情",
+    "key": "情"
+   }
+  },
+  {
+   "id": "zh-u5165",
+   "glyph": "入",
+   "reading": "rù",
+   "example": {
+    "text": "进入",
+    "traditional": "進入",
+    "reading": "jìnrù"
+   },
+   "vi": {
+    "meaning": "vào",
+    "distractors": ["dậy", "quản lý", "xây dựng"],
+    "note": "入 đọc là rù, nghĩa là “vào”. Ví dụ: 进入 (jìnrù) nghĩa là “đi vào”."
+   },
+   "en": {
+    "meaning": "to enter",
+    "distractors": ["to rise", "to manage", "to build"],
+    "note": "入 is read rù and means “to enter”. Example: 进入 (jìnrù) means “to enter”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=入",
+    "key": "入"
+   }
+  },
+  {
+   "id": "zh-u539f",
+   "glyph": "原",
+   "reading": "yuán",
+   "example": {
+    "text": "原来",
+    "traditional": "原來",
+    "reading": "yuánlái"
+   },
+   "vi": {
+    "meaning": "ban đầu",
+    "distractors": ["nặng", "tốt", "ngược lại"],
+    "note": "原 đọc là yuán, nghĩa là “ban đầu”. Ví dụ: 原来 (yuánlái) nghĩa là “hóa ra”."
+   },
+   "en": {
+    "meaning": "original",
+    "distractors": ["heavy", "good", "opposite"],
+    "note": "原 is read yuán and means “original”. Example: 原来 (yuánlái) means “originally”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=原",
+    "key": "原"
+   }
+  },
+  {
+   "id": "zh-u95ee",
+   "glyph": "问",
+   "traditional": "問",
+   "reading": "wèn",
+   "example": {
+    "text": "问题",
+    "traditional": "問題",
+    "reading": "wèntí"
+   },
+   "vi": {
+    "meaning": "hỏi",
+    "distractors": ["xử lý", "thấy", "động đậy"],
+    "note": "问 đọc là wèn, nghĩa là “hỏi”. Ví dụ: 问题 (wèntí) nghĩa là “câu hỏi”."
+   },
+   "en": {
+    "meaning": "to ask",
+    "distractors": ["to deal with", "to see", "to move"],
+    "note": "问 is read wèn and means “to ask”. Example: 问题 (wèntí) means “question”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=问",
+    "key": "问"
+   }
+  },
+  {
+   "id": "zh-u628a",
+   "glyph": "把",
+   "reading": "bǎ",
+   "example": {
+    "text": "把握",
+    "reading": "bǎwò"
+   },
+   "vi": {
+    "meaning": "cầm",
+    "distractors": ["quyết định", "nghĩ", "biết"],
+    "note": "把 đọc là bǎ, nghĩa là “cầm”. Ví dụ: 把握 (bǎwò) nghĩa là “nắm chắc”."
+   },
+   "en": {
+    "meaning": "to hold",
+    "distractors": ["to decide", "to think", "to know"],
+    "note": "把 is read bǎ and means “to hold”. Example: 把握 (bǎwò) means “to grasp”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=把",
+    "key": "把"
+   }
+  },
+  {
+   "id": "zh-u8def",
+   "glyph": "路",
+   "reading": "lù",
+   "example": {
+    "text": "铁路",
+    "traditional": "鐵路",
+    "reading": "tiělù"
+   },
+   "vi": {
+    "meaning": "đường",
+    "distractors": ["độ", "thành phố", "quả"],
+    "note": "路 đọc là lù, nghĩa là “đường”. Ví dụ: 铁路 (tiělù) nghĩa là “đường sắt”."
+   },
+   "en": {
+    "meaning": "road",
+    "distractors": ["degree", "city", "fruit"],
+    "note": "路 is read lù and means “road”. Example: 铁路 (tiělù) means “railway”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=路",
+    "key": "路"
+   }
+  },
+  {
+   "id": "zh-u88ab",
+   "glyph": "被",
+   "reading": "bèi",
+   "example": {
+    "text": "被迫",
+    "reading": "bèipò"
+   },
+   "vi": {
+    "meaning": "bị",
+    "distractors": ["cô ấy", "và", "tờ"],
+    "note": "被 đọc là bèi, nghĩa là “bị”. Ví dụ: 被迫 (bèipò) nghĩa là “bị ép buộc”."
+   },
+   "en": {
+    "meaning": "passive marker",
+    "distractors": ["she", "and", "sheet"],
+    "note": "被 is read bèi and means “passive marker”. Example: 被迫 (bèipò) means “to be forced”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=被",
+    "key": "被"
+   }
+  },
+  {
+   "id": "zh-u5e76",
+   "glyph": "并",
+   "traditional": "並",
+   "reading": "bìng",
+   "example": {
+    "text": "并且",
+    "traditional": "並且",
+    "reading": "bìngqiě"
+   },
+   "vi": {
+    "meaning": "và",
+    "distractors": ["lần", "một số", "tự mình"],
+    "note": "并 đọc là bìng, nghĩa là “và”. Ví dụ: 并且 (bìngqiě) nghĩa là “hơn nữa”."
+   },
+   "en": {
+    "meaning": "and also",
+    "distractors": ["time", "some", "self"],
+    "note": "并 is read bìng and means “and also”. Example: 并且 (bìngqiě) means “moreover”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=并",
+    "key": "并"
+   }
+  },
+  {
+   "id": "zh-u5229",
+   "glyph": "利",
+   "reading": "lì",
+   "example": {
+    "text": "利用",
+    "reading": "lìyòng"
+   },
+   "vi": {
+    "meaning": "lợi ích",
+    "distractors": ["vua", "mạng sống", "đá"],
+    "note": "利 đọc là lì, nghĩa là “lợi ích”. Ví dụ: 利用 (lìyòng) nghĩa là “lợi dụng”."
+   },
+   "en": {
+    "meaning": "benefit",
+    "distractors": ["king", "life", "stone"],
+    "note": "利 is read lì and means “benefit”. Example: 利用 (lìyòng) means “to make use of”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=利",
+    "key": "利"
+   }
+  },
+  {
+   "id": "zh-u77f3",
+   "glyph": "石",
+   "reading": "shí",
+   "example": {
+    "text": "石油",
+    "reading": "shíyóu"
+   },
+   "vi": {
+    "meaning": "đá",
+    "distractors": ["sông", "vua", "chủ"],
+    "note": "石 đọc là shí, nghĩa là “đá”. Ví dụ: 石油 (shíyóu) nghĩa là “dầu mỏ”."
+   },
+   "en": {
+    "meaning": "stone",
+    "distractors": ["river", "king", "owner"],
+    "note": "石 is read shí and means “stone”. Example: 石油 (shíyóu) means “petroleum”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=石",
+    "key": "石"
+   }
+  },
+  {
+   "id": "zh-u8001",
+   "glyph": "老",
+   "reading": "lǎo",
+   "example": {
+    "text": "老师",
+    "traditional": "老師",
+    "reading": "lǎoshī"
+   },
+   "vi": {
+    "meaning": "già",
+    "distractors": ["yên ổn", "công cộng", "tiện"],
+    "note": "老 đọc là lǎo, nghĩa là “già”. Ví dụ: 老师 (lǎoshī) nghĩa là “giáo viên”."
+   },
+   "en": {
+    "meaning": "old",
+    "distractors": ["peaceful", "public", "convenient"],
+    "note": "老 is read lǎo and means “old”. Example: 老师 (lǎoshī) means “teacher”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=老",
+    "key": "老"
+   }
+  },
+  {
+   "id": "zh-u6559",
+   "glyph": "教",
+   "reading": "jiào",
+   "example": {
+    "text": "教育",
+    "reading": "jiàoyù"
+   },
+   "vi": {
+    "meaning": "dạy",
+    "distractors": ["biết", "lớn lên", "đóng"],
+    "note": "教 đọc là jiào, nghĩa là “dạy”. Ví dụ: 教育 (jiàoyù) nghĩa là “giáo dục”."
+   },
+   "en": {
+    "meaning": "to teach",
+    "distractors": ["can", "to grow", "to close"],
+    "note": "教 is read jiào and means “to teach”. Example: 教育 (jiàoyù) means “education”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=教",
+    "key": "教"
+   }
+  },
+  {
+   "id": "zh-u4e07",
+   "glyph": "万",
+   "traditional": "萬",
+   "reading": "wàn",
+   "example": {
+    "text": "万岁",
+    "traditional": "萬歲",
+    "reading": "wànsuì"
+   },
+   "vi": {
+    "meaning": "mười nghìn",
+    "distractors": ["ba", "năm", "hai"],
+    "note": "万 đọc là wàn, nghĩa là “mười nghìn”. Ví dụ: 万岁 (wànsuì) nghĩa là “muôn năm”."
+   },
+   "en": {
+    "meaning": "ten thousand",
+    "distractors": ["three", "five", "two"],
+    "note": "万 is read wàn and means “ten thousand”. Example: 万岁 (wànsuì) means “long live”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=万",
+    "key": "万"
+   }
+  },
+  {
+   "id": "zh-u77e5",
+   "glyph": "知",
+   "reading": "zhī",
+   "example": {
+    "text": "知道",
+    "reading": "zhīdào"
+   },
+   "vi": {
+    "meaning": "biết",
+    "distractors": ["làm", "báo cáo", "lớn lên"],
+    "note": "知 đọc là zhī, nghĩa là “biết”. Ví dụ: 知道 (zhīdào) nghĩa là “biết”."
+   },
+   "en": {
+    "meaning": "to know",
+    "distractors": ["to act as", "to report", "to grow"],
+    "note": "知 is read zhī and means “to know”. Example: 知道 (zhīdào) means “to know”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=知",
+    "key": "知"
+   }
+  },
+  {
+   "id": "zh-u7ea7",
+   "glyph": "级",
+   "traditional": "級",
+   "reading": "jí",
+   "example": {
+    "text": "各级",
+    "traditional": "各級",
+    "reading": "gèjí"
+   },
+   "vi": {
+    "meaning": "cấp",
+    "distractors": ["nhà", "đội", "thầy"],
+    "note": "级 đọc là jí, nghĩa là “cấp”. Ví dụ: 各级 (gèjí) nghĩa là “các cấp”."
+   },
+   "en": {
+    "meaning": "level",
+    "distractors": ["home", "team", "teacher"],
+    "note": "级 is read jí and means “level”. Example: 各级 (gèjí) means “all levels”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=级",
+    "key": "级"
+   }
+  },
+  {
+   "id": "zh-u91cf",
+   "glyph": "量",
+   "reading": "liàng",
+   "example": {
+    "text": "大量",
+    "reading": "dàliàng"
+   },
+   "vi": {
+    "meaning": "lượng",
+    "distractors": ["nơi", "sông", "ngựa"],
+    "note": "量 đọc là liàng, nghĩa là “lượng”. Ví dụ: 大量 (dàliàng) nghĩa là “số lượng lớn”."
+   },
+   "en": {
+    "meaning": "quantity",
+    "distractors": ["place", "river", "horse"],
+    "note": "量 is read liàng and means “quantity”. Example: 大量 (dàliàng) means “large quantity”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=量",
+    "key": "量"
+   }
+  },
+  {
+   "id": "zh-u4efb",
+   "glyph": "任",
+   "reading": "rèn",
+   "example": {
+    "text": "任务",
+    "traditional": "任務",
+    "reading": "rènwu"
+   },
+   "vi": {
+    "meaning": "bổ nhiệm",
+    "distractors": ["đi", "đóng", "động đậy"],
+    "note": "任 đọc là rèn, nghĩa là “bổ nhiệm”. Ví dụ: 任务 (rènwu) nghĩa là “nhiệm vụ”."
+   },
+   "en": {
+    "meaning": "to appoint",
+    "distractors": ["to go", "to close", "to move"],
+    "note": "任 is read rèn and means “to appoint”. Example: 任务 (rènwu) means “task”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=任",
+    "key": "任"
+   }
+  },
+  {
+   "id": "zh-u6c5f",
+   "glyph": "江",
+   "reading": "jiāng",
+   "example": {
+    "text": "江湖",
+    "reading": "jiānghú"
+   },
+   "vi": {
+    "meaning": "sông",
+    "distractors": ["nút", "ngoài", "điện"],
+    "note": "江 đọc là jiāng, nghĩa là “sông”. Ví dụ: 江湖 (jiānghú) nghĩa là “giang hồ”."
+   },
+   "en": {
+    "meaning": "river",
+    "distractors": ["knot", "outside", "electricity"],
+    "note": "江 is read jiāng and means “river”. Example: 江湖 (jiānghú) means “rivers and lakes”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=江",
+    "key": "江"
+   }
+  },
+  {
+   "id": "zh-u53ca",
+   "glyph": "及",
+   "reading": "jí",
+   "example": {
+    "text": "以及",
+    "reading": "yǐjí"
+   },
+   "vi": {
+    "meaning": "và",
+    "distractors": ["hướng về", "vì", "nhưng"],
+    "note": "及 đọc là jí, nghĩa là “và”. Ví dụ: 以及 (yǐjí) nghĩa là “cũng như”."
+   },
+   "en": {
+    "meaning": "and",
+    "distractors": ["towards", "because", "but"],
+    "note": "及 is read jí and means “and”. Example: 以及 (yǐjí) means “as well as”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=及",
+    "key": "及"
+   }
+  },
+  {
+   "id": "zh-u5e94",
+   "glyph": "应",
+   "traditional": "應",
+   "reading": "yìng",
+   "example": {
+    "text": "应用",
+    "traditional": "應用",
+    "reading": "yìngyòng"
+   },
+   "vi": {
+    "meaning": "đáp lại",
+    "distractors": ["động đậy", "lớn lên", "nghĩ"],
+    "note": "应 đọc là yìng, nghĩa là “đáp lại”. Ví dụ: 应用 (yìngyòng) nghĩa là “ứng dụng”."
+   },
+   "en": {
+    "meaning": "to respond",
+    "distractors": ["to move", "to grow", "to think"],
+    "note": "应 is read yìng and means “to respond”. Example: 应用 (yìngyòng) means “to apply”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=应",
+    "key": "应"
+   }
+  },
+  {
+   "id": "zh-u7701",
+   "glyph": "省",
+   "reading": "shěng",
+   "example": {
+    "text": "全省",
+    "reading": "quánshěng"
+   },
+   "vi": {
+    "meaning": "tỉnh",
+    "distractors": ["quân đội", "ngành nghề", "đường"],
+    "note": "省 đọc là shěng, nghĩa là “tỉnh”. Ví dụ: 全省 (quánshěng) nghĩa là “toàn tỉnh”."
+   },
+   "en": {
+    "meaning": "province",
+    "distractors": ["army", "industry", "road"],
+    "note": "省 is read shěng and means “province”. Example: 全省 (quánshěng) means “whole province”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=省",
+    "key": "省"
+   }
+  },
+  {
+   "id": "zh-u8d44",
+   "glyph": "资",
+   "traditional": "資",
+   "reading": "zī",
+   "example": {
+    "text": "资源",
+    "traditional": "資源",
+    "reading": "zīyuán"
+   },
+   "vi": {
+    "meaning": "tài nguyên",
+    "distractors": ["dân tộc", "công việc", "phủ"],
+    "note": "资 đọc là zī, nghĩa là “tài nguyên”. Ví dụ: 资源 (zīyuán) nghĩa là “tài nguyên”."
+   },
+   "en": {
+    "meaning": "resources",
+    "distractors": ["ethnic group", "affair", "government office"],
+    "note": "资 is read zī and means “resources”. Example: 资源 (zīyuán) means “resources”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=资",
+    "key": "资"
+   }
+  },
+  {
+   "id": "zh-u59d4",
+   "glyph": "委",
+   "reading": "wěi",
+   "example": {
+    "text": "委员",
+    "traditional": "委員",
+    "reading": "wěiyuán"
+   },
+   "vi": {
+    "meaning": "ủy thác",
+    "distractors": ["phát ra", "đóng", "đợi"],
+    "note": "委 đọc là wěi, nghĩa là “ủy thác”. Ví dụ: 委员 (wěiyuán) nghĩa là “ủy viên”."
+   },
+   "en": {
+    "meaning": "to entrust",
+    "distractors": ["to send out", "to close", "to wait"],
+    "note": "委 is read wěi and means “to entrust”. Example: 委员 (wěiyuán) means “committee member”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=委",
+    "key": "委"
+   }
+  },
+  {
+   "id": "zh-u52a1",
+   "glyph": "务",
+   "traditional": "務",
+   "reading": "wù",
+   "example": {
+    "text": "任务",
+    "traditional": "任務",
+    "reading": "rènwu"
+   },
+   "vi": {
+    "meaning": "công việc",
+    "distractors": ["tay", "dân tộc", "nam"],
+    "note": "务 đọc là wù, nghĩa là “công việc”. Ví dụ: 任务 (rènwu) nghĩa là “nhiệm vụ”."
+   },
+   "en": {
+    "meaning": "affair",
+    "distractors": ["hand", "ethnic group", "south"],
+    "note": "务 is read wù and means “affair”. Example: 任务 (rènwu) means “task”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=务",
+    "key": "务"
+   }
+  },
+  {
+   "id": "zh-u5143",
+   "glyph": "元",
+   "reading": "yuán",
+   "example": {
+    "text": "公元",
+    "reading": "gōngyuán"
+   },
+   "vi": {
+    "meaning": "đồng nhân dân tệ",
+    "distractors": ["trợ từ văn ngôn", "hậu tố giảm nhẹ", "tiền tố thứ tự"],
+    "note": "元 đọc là yuán, nghĩa là “đồng nhân dân tệ”. Ví dụ: 公元 (gōngyuán) nghĩa là “công nguyên”."
+   },
+   "en": {
+    "meaning": "yuan",
+    "distractors": ["literary particle", "diminutive suffix", "ordinal prefix"],
+    "note": "元 is read yuán and means “yuan”. Example: 公元 (gōngyuán) means “common era”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=元",
+    "key": "元"
+   }
+  },
+  {
+   "id": "zh-u7f8e",
+   "glyph": "美",
+   "reading": "měi",
+   "example": {
+    "text": "美元",
+    "reading": "měiyuán"
+   },
+   "vi": {
+    "meaning": "đẹp",
+    "distractors": ["trong", "thẳng", "công cộng"],
+    "note": "美 đọc là měi, nghĩa là “đẹp”. Ví dụ: 美元 (měiyuán) nghĩa là “đô la mỹ”."
+   },
+   "en": {
+    "meaning": "beautiful",
+    "distractors": ["clear", "straight", "public"],
+    "note": "美 is read měi and means “beautiful”. Example: 美元 (měiyuán) means “us dollar”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=美",
+    "key": "美"
+   }
+  },
+  {
+   "id": "zh-u7279",
+   "glyph": "特",
+   "reading": "tè",
+   "example": {
+    "text": "特别",
+    "traditional": "特別",
+    "reading": "tèbié"
+   },
+   "vi": {
+    "meaning": "đặc biệt",
+    "distractors": ["thật", "to", "sáng"],
+    "note": "特 đọc là tè, nghĩa là “đặc biệt”. Ví dụ: 特别 (tèbié) nghĩa là “đặc biệt”."
+   },
+   "en": {
+    "meaning": "special",
+    "distractors": ["real", "big", "bright"],
+    "note": "特 is read tè and means “special”. Example: 特别 (tèbié) means “especially”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=特",
+    "key": "特"
+   }
+  },
+  {
+   "id": "zh-u671f",
+   "glyph": "期",
+   "reading": "qī",
+   "example": {
+    "text": "时期",
+    "traditional": "時期",
+    "reading": "shíqī"
+   },
+   "vi": {
+    "meaning": "thời kỳ",
+    "distractors": ["cơ thể", "kỹ năng", "dáng vẻ"],
+    "note": "期 đọc là qī, nghĩa là “thời kỳ”. Ví dụ: 时期 (shíqī) nghĩa là “thời kỳ”."
+   },
+   "en": {
+    "meaning": "period",
+    "distractors": ["body", "skill", "appearance"],
+    "note": "期 is read qī and means “period”. Example: 时期 (shíqī) means “period”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=期",
+    "key": "期"
+   }
+  },
+  {
+   "id": "zh-u4e16",
+   "glyph": "世",
+   "reading": "shì",
+   "example": {
+    "text": "世界",
+    "reading": "shìjiè"
+   },
+   "vi": {
+    "meaning": "thế giới",
+    "distractors": ["cơ thể", "sân", "chấm"],
+    "note": "世 đọc là shì, nghĩa là “thế giới”. Ví dụ: 世界 (shìjiè) nghĩa là “thế giới”."
+   },
+   "en": {
+    "meaning": "world",
+    "distractors": ["body", "courtyard", "dot"],
+    "note": "世 is read shì and means “world”. Example: 世界 (shìjiè) means “world”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=世",
+    "key": "世"
+   }
+  },
+  {
+   "id": "zh-u6e56",
+   "glyph": "湖",
+   "reading": "hú",
+   "example": {
+    "text": "湖泊",
+    "reading": "húpō"
+   },
+   "vi": {
+    "meaning": "hồ",
+    "distractors": ["sau", "ngày", "hình dạng"],
+    "note": "湖 đọc là hú, nghĩa là “hồ”. Ví dụ: 湖泊 (húpō) nghĩa là “hồ”."
+   },
+   "en": {
+    "meaning": "lake",
+    "distractors": ["behind", "day", "shape"],
+    "note": "湖 is read hú and means “lake”. Example: 湖泊 (húpō) means “lake”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=湖",
+    "key": "湖"
+   }
+  },
+  {
+   "id": "zh-u56de",
+   "glyph": "回",
+   "reading": "huí",
+   "example": {
+    "text": "回来",
+    "traditional": "回來",
+    "reading": "huílai"
+   },
+   "vi": {
+    "meaning": "quay về",
+    "distractors": ["nghĩ", "đến", "thay thế"],
+    "note": "回 đọc là huí, nghĩa là “quay về”. Ví dụ: 回来 (huílai) nghĩa là “trở về”."
+   },
+   "en": {
+    "meaning": "to return",
+    "distractors": ["to think", "to arrive", "to replace"],
+    "note": "回 is read huí and means “to return”. Example: 回来 (huílai) means “to come back”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=回",
+    "key": "回"
+   }
+  },
+  {
+   "id": "zh-u7cfb",
+   "glyph": "系",
+   "reading": "xì",
+   "example": {
+    "text": "系统",
+    "traditional": "系統",
+    "reading": "xìtǒng"
+   },
+   "vi": {
+    "meaning": "hệ thống",
+    "distractors": ["không khí", "năm", "vua"],
+    "note": "系 đọc là xì, nghĩa là “hệ thống”. Ví dụ: 系统 (xìtǒng) nghĩa là “hệ thống”."
+   },
+   "en": {
+    "meaning": "system",
+    "distractors": ["air", "year", "king"],
+    "note": "系 is read xì and means “system”. Example: 系统 (xìtǒng) means “system”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=系",
+    "key": "系"
+   }
+  },
+  {
+   "id": "zh-u6bd4",
+   "glyph": "比",
+   "reading": "bǐ",
+   "example": {
+    "text": "比较",
+    "traditional": "比較",
+    "reading": "bǐjiào"
+   },
+   "vi": {
+    "meaning": "so sánh",
+    "distractors": ["ủy thác", "làm", "sinh ra"],
+    "note": "比 đọc là bǐ, nghĩa là “so sánh”. Ví dụ: 比较 (bǐjiào) nghĩa là “tương đối”."
+   },
+   "en": {
+    "meaning": "to compare",
+    "distractors": ["to entrust", "to act as", "to be born"],
+    "note": "比 is read bǐ and means “to compare”. Example: 比较 (bǐjiào) means “relatively”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=比",
+    "key": "比"
+   }
+  },
+  {
+   "id": "zh-u6c14",
+   "glyph": "气",
+   "traditional": "氣",
+   "reading": "qì",
+   "example": {
+    "text": "气候",
+    "traditional": "氣候",
+    "reading": "qìhòu"
+   },
+   "vi": {
+    "meaning": "không khí",
+    "distractors": ["con người", "sản phẩm", "nơi"],
+    "note": "气 đọc là qì, nghĩa là “không khí”. Ví dụ: 气候 (qìhòu) nghĩa là “khí hậu”."
+   },
+   "en": {
+    "meaning": "air",
+    "distractors": ["person", "product", "place"],
+    "note": "气 is read qì and means “air”. Example: 气候 (qìhòu) means “climate”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=气",
+    "key": "气"
+   }
+  },
+  {
+   "id": "zh-u6c49",
+   "glyph": "汉",
+   "traditional": "漢",
+   "reading": "hàn",
+   "example": {
+    "text": "汉子",
+    "traditional": "漢子",
+    "reading": "hànzi"
+   },
+   "vi": {
+    "meaning": "người hán",
+    "distractors": ["cơ thể", "thành phố", "tình cảm"],
+    "note": "汉 đọc là hàn, nghĩa là “người hán”. Ví dụ: 汉子 (hànzi) nghĩa là “đàn ông”."
+   },
+   "en": {
+    "meaning": "han chinese",
+    "distractors": ["body", "city", "feeling"],
+    "note": "汉 is read hàn and means “han chinese”. Example: 汉子 (hànzi) means “man”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=汉",
+    "key": "汉"
+   }
+  },
+  {
+   "id": "zh-u603b",
+   "glyph": "总",
+   "traditional": "總",
+   "reading": "zǒng",
+   "example": {
+    "text": "总理",
+    "traditional": "總理",
+    "reading": "zǒnglǐ"
+   },
+   "vi": {
+    "meaning": "luôn luôn",
+    "distractors": ["hơn", "mới", "rất"],
+    "note": "总 đọc là zǒng, nghĩa là “luôn luôn”. Ví dụ: 总理 (zǒnglǐ) nghĩa là “thủ tướng”."
+   },
+   "en": {
+    "meaning": "always",
+    "distractors": ["more", "only then", "very"],
+    "note": "总 is read zǒng and means “always”. Example: 总理 (zǒnglǐ) means “prime minister”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=总",
+    "key": "总"
+   }
+  },
+  {
+   "id": "zh-u5c55",
+   "glyph": "展",
+   "reading": "zhǎn",
+   "example": {
+    "text": "发展",
+    "traditional": "發展",
+    "reading": "fāzhǎn"
+   },
+   "vi": {
+    "meaning": "mở rộng",
+    "distractors": ["được", "khiến", "thay thế"],
+    "note": "展 đọc là zhǎn, nghĩa là “mở rộng”. Ví dụ: 发展 (fāzhǎn) nghĩa là “phát triển”."
+   },
+   "en": {
+    "meaning": "to spread out",
+    "distractors": ["to obtain", "to make", "to replace"],
+    "note": "展 is read zhǎn and means “to spread out”. Example: 发展 (fāzhǎn) means “to develop”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=展",
+    "key": "展"
+   }
+  },
+  {
+   "id": "zh-u7535",
+   "glyph": "电",
+   "traditional": "電",
+   "reading": "diàn",
+   "example": {
+    "text": "电话",
+    "traditional": "電話",
+    "reading": "diànhuà"
+   },
+   "vi": {
+    "meaning": "điện",
+    "distractors": ["màu", "bãi", "tay"],
+    "note": "电 đọc là diàn, nghĩa là “điện”. Ví dụ: 电话 (diànhuà) nghĩa là “điện thoại”."
+   },
+   "en": {
+    "meaning": "electricity",
+    "distractors": ["color", "open space", "hand"],
+    "note": "电 is read diàn and means “electricity”. Example: 电话 (diànhuà) means “telephone”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=电",
+    "key": "电"
+   }
+  },
+  {
+   "id": "zh-u79d1",
+   "glyph": "科",
+   "reading": "kē",
+   "example": {
+    "text": "百科",
+    "reading": "bǎikē"
+   },
+   "vi": {
+    "meaning": "môn học",
+    "distractors": ["bãi", "nhân dân", "dân tộc"],
+    "note": "科 đọc là kē, nghĩa là “môn học”. Ví dụ: 百科 (bǎikē) nghĩa là “bách khoa”."
+   },
+   "en": {
+    "meaning": "branch of study",
+    "distractors": ["open space", "the people", "ethnic group"],
+    "note": "科 is read kē and means “branch of study”. Example: 百科 (bǎikē) means “encyclopedic”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=科",
+    "key": "科"
+   }
+  },
+  {
+   "id": "zh-u91d1",
+   "glyph": "金",
+   "reading": "jīn",
+   "example": {
+    "text": "资金",
+    "traditional": "資金",
+    "reading": "zījīn"
+   },
+   "vi": {
+    "meaning": "vàng",
+    "distractors": ["thầy", "điện", "dân tộc"],
+    "note": "金 đọc là jīn, nghĩa là “vàng”. Ví dụ: 资金 (zījīn) nghĩa là “vốn”."
+   },
+   "en": {
+    "meaning": "gold",
+    "distractors": ["teacher", "electricity", "ethnic group"],
+    "note": "金 is read jīn and means “gold”. Example: 资金 (zījīn) means “funds”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=金",
+    "key": "金"
+   }
+  },
+  {
+   "id": "zh-u5148",
+   "glyph": "先",
+   "reading": "xiān",
+   "example": {
+    "text": "先生",
+    "reading": "xiānsheng"
+   },
+   "vi": {
+    "meaning": "trước",
+    "distractors": ["hơn", "quá", "không"],
+    "note": "先 đọc là xiān, nghĩa là “trước”. Ví dụ: 先生 (xiānsheng) nghĩa là “ông”."
+   },
+   "en": {
+    "meaning": "first",
+    "distractors": ["more", "too", "not"],
+    "note": "先 is read xiān and means “first”. Example: 先生 (xiānsheng) means “mister”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=先",
+    "key": "先"
+   }
+  },
+  {
+   "id": "zh-u58f0",
+   "glyph": "声",
+   "traditional": "聲",
+   "reading": "shēng",
+   "example": {
+    "text": "一声",
+    "traditional": "一聲",
+    "reading": "yīshēng"
+   },
+   "vi": {
+    "meaning": "tiếng",
+    "distractors": ["dưới", "người hán", "tính chất"],
+    "note": "声 đọc là shēng, nghĩa là “tiếng”. Ví dụ: 一声 (yīshēng) nghĩa là “thanh một”."
+   },
+   "en": {
+    "meaning": "sound",
+    "distractors": ["down", "han chinese", "nature"],
+    "note": "声 is read shēng and means “sound”. Example: 一声 (yīshēng) means “first tone”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=声",
+    "key": "声"
+   }
+  },
+  {
+   "id": "zh-u63d0",
+   "glyph": "提",
+   "reading": "tí",
+   "example": {
+    "text": "提出",
+    "reading": "tíchū"
+   },
+   "vi": {
+    "meaning": "xách",
+    "distractors": ["dẫn dắt", "biến thành", "nói"],
+    "note": "提 đọc là tí, nghĩa là “xách”. Ví dụ: 提出 (tíchū) nghĩa là “đưa ra”."
+   },
+   "en": {
+    "meaning": "to lift",
+    "distractors": ["to lead", "to change into", "to speak"],
+    "note": "提 is read tí and means “to lift”. Example: 提出 (tíchū) means “to put forward”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=提",
+    "key": "提"
+   }
+  },
+  {
+   "id": "zh-u54c1",
+   "glyph": "品",
+   "reading": "pǐn",
+   "example": {
+    "text": "产品",
+    "traditional": "產品",
+    "reading": "chǎnpǐn"
+   },
+   "vi": {
+    "meaning": "sản phẩm",
+    "distractors": ["tiếng", "con trai", "quyền lực"],
+    "note": "品 đọc là pǐn, nghĩa là “sản phẩm”. Ví dụ: 产品 (chǎnpǐn) nghĩa là “sản phẩm”."
+   },
+   "en": {
+    "meaning": "product",
+    "distractors": ["sound", "son", "power"],
+    "note": "品 is read pǐn and means “product”. Example: 产品 (chǎnpǐn) means “product”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=品",
+    "key": "品"
+   }
+  },
+  {
+   "id": "zh-u8bbe",
+   "glyph": "设",
+   "traditional": "設",
+   "reading": "shè",
+   "example": {
+    "text": "建设",
+    "traditional": "建設",
+    "reading": "jiànshè"
+   },
+   "vi": {
+    "meaning": "thiết lập",
+    "distractors": ["bổ nhiệm", "tính", "làm"],
+    "note": "设 đọc là shè, nghĩa là “thiết lập”. Ví dụ: 建设 (jiànshè) nghĩa là “xây dựng”."
+   },
+   "en": {
+    "meaning": "to set up",
+    "distractors": ["to appoint", "to calculate", "to act as"],
+    "note": "设 is read shè and means “to set up”. Example: 建设 (jiànshè) means “to build”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=设",
+    "key": "设"
+   }
+  },
+  {
+   "id": "zh-u6216",
+   "glyph": "或",
+   "reading": "huò",
+   "example": {
+    "text": "或者",
+    "reading": "huòzhě"
+   },
+   "vi": {
+    "meaning": "hoặc",
+    "distractors": ["như", "nhưng", "và"],
+    "note": "或 đọc là huò, nghĩa là “hoặc”. Ví dụ: 或者 (huòzhě) nghĩa là “hoặc”."
+   },
+   "en": {
+    "meaning": "or",
+    "distractors": ["as if", "but", "and"],
+    "note": "或 is read huò and means “or”. Example: 或者 (huòzhě) means “or”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=或",
+    "key": "或"
+   }
+  },
+  {
+   "id": "zh-u4e49",
+   "glyph": "义",
+   "traditional": "義",
+   "reading": "yì",
+   "example": {
+    "text": "意义",
+    "traditional": "意義",
+    "reading": "yìyì"
+   },
+   "vi": {
+    "meaning": "chính nghĩa",
+    "distractors": ["hệ thống", "mặt", "tỉnh"],
+    "note": "义 đọc là yì, nghĩa là “chính nghĩa”. Ví dụ: 意义 (yìyì) nghĩa là “ý nghĩa”."
+   },
+   "en": {
+    "meaning": "justice",
+    "distractors": ["system", "face", "province"],
+    "note": "义 is read yì and means “justice”. Example: 意义 (yìyì) means “meaning”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=义",
+    "key": "义"
+   }
+  },
+  {
+   "id": "zh-u738b",
+   "glyph": "王",
+   "reading": "wáng",
+   "example": {
+    "text": "王朝",
+    "reading": "wángcháo"
+   },
+   "vi": {
+    "meaning": "vua",
+    "distractors": ["vàng", "đường", "thành phố"],
+    "note": "王 đọc là wáng, nghĩa là “vua”. Ví dụ: 王朝 (wángcháo) nghĩa là “triều đại”."
+   },
+   "en": {
+    "meaning": "king",
+    "distractors": ["gold", "road", "city"],
+    "note": "王 is read wáng and means “king”. Example: 王朝 (wángcháo) means “dynasty”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=王",
+    "key": "王"
+   }
+  },
+  {
+   "id": "zh-u793e",
+   "glyph": "社",
+   "reading": "shè",
+   "example": {
+    "text": "社会",
+    "traditional": "社會",
+    "reading": "shèhuì"
+   },
+   "vi": {
+    "meaning": "xã hội",
+    "distractors": ["trình tự", "thân thể", "cách"],
+    "note": "社 đọc là shè, nghĩa là “xã hội”. Ví dụ: 社会 (shèhuì) nghĩa là “xã hội”."
+   },
+   "en": {
+    "meaning": "society",
+    "distractors": ["procedure", "body", "method"],
+    "note": "社 is read shè and means “society”. Example: 社会 (shèhuì) means “society”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=社",
+    "key": "社"
+   }
+  },
+  {
+   "id": "zh-u5f88",
+   "glyph": "很",
+   "reading": "hěn",
+   "example": {
+    "text": "不很",
+    "reading": "bùhěn"
+   },
+   "vi": {
+    "meaning": "rất",
+    "distractors": ["chỉ", "không có", "lẫn nhau"],
+    "note": "很 đọc là hěn, nghĩa là “rất”. Ví dụ: 不很 (bùhěn) nghĩa là “không lắm”."
+   },
+   "en": {
+    "meaning": "very",
+    "distractors": ["only", "not have", "each other"],
+    "note": "很 is read hěn and means “very”. Example: 不很 (bùhěn) means “not very”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=很",
+    "key": "很"
+   }
+  },
+  {
+   "id": "zh-u7edf",
+   "glyph": "统",
+   "traditional": "統",
+   "reading": "tǒng",
+   "example": {
+    "text": "系统",
+    "traditional": "系統",
+    "reading": "xìtǒng"
+   },
+   "vi": {
+    "meaning": "thống nhất",
+    "distractors": ["động đậy", "mở rộng", "hỏi"],
+    "note": "统 đọc là tǒng, nghĩa là “thống nhất”. Ví dụ: 系统 (xìtǒng) nghĩa là “hệ thống”."
+   },
+   "en": {
+    "meaning": "to unite",
+    "distractors": ["to move", "to spread out", "to ask"],
+    "note": "统 is read tǒng and means “to unite”. Example: 系统 (xìtǒng) means “system”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=统",
+    "key": "统"
+   }
+  },
+  {
+   "id": "zh-u5904",
+   "glyph": "处",
+   "traditional": "處",
+   "reading": "chǔ",
+   "example": {
+    "text": "处理",
+    "traditional": "處理",
+    "reading": "chǔlǐ"
+   },
+   "vi": {
+    "meaning": "xử lý",
+    "distractors": ["biểu thị", "ra", "biến thành"],
+    "note": "处 đọc là chǔ, nghĩa là “xử lý”. Ví dụ: 处理 (chǔlǐ) nghĩa là “xử lý”."
+   },
+   "en": {
+    "meaning": "to deal with",
+    "distractors": ["to show", "to go out", "to change into"],
+    "note": "处 is read chǔ and means “to deal with”. Example: 处理 (chǔlǐ) means “to handle”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=处",
+    "key": "处"
+   }
+  },
+  {
+   "id": "zh-u56db",
+   "glyph": "四",
+   "reading": "sì",
+   "example": {
+    "text": "四大",
+    "reading": "sìdà"
+   },
+   "vi": {
+    "meaning": "bốn",
+    "distractors": ["hai", "mười nghìn", "ba"],
+    "note": "四 đọc là sì, nghĩa là “bốn”. Ví dụ: 四大 (sìdà) nghĩa là “tứ đại”."
+   },
+   "en": {
+    "meaning": "four",
+    "distractors": ["two", "ten thousand", "three"],
+    "note": "四 is read sì and means “four”. Example: 四大 (sìdà) means “four elements”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=四",
+    "key": "四"
+   }
+  },
+  {
+   "id": "zh-u9996",
+   "glyph": "首",
+   "reading": "shǒu",
+   "example": {
+    "text": "首先",
+    "reading": "shǒuxiān"
+   },
+   "vi": {
+    "meaning": "đầu",
+    "distractors": ["tên", "cơ thể", "điện"],
+    "note": "首 đọc là shǒu, nghĩa là “đầu”. Ví dụ: 首先 (shǒuxiān) nghĩa là “trước hết”."
+   },
+   "en": {
+    "meaning": "head",
+    "distractors": ["name", "body", "electricity"],
+    "note": "首 is read shǒu and means “head”. Example: 首先 (shǒuxiān) means “first of all”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=首",
+    "key": "首"
+   }
+  },
+  {
+   "id": "zh-u5171",
+   "glyph": "共",
+   "reading": "gòng",
+   "example": {
+    "text": "共同",
+    "reading": "gòngtóng"
+   },
+   "vi": {
+    "meaning": "cùng nhau",
+    "distractors": ["hiện nay", "chỉ", "không có"],
+    "note": "共 đọc là gòng, nghĩa là “cùng nhau”. Ví dụ: 共同 (gòngtóng) nghĩa là “chung”."
+   },
+   "en": {
+    "meaning": "together",
+    "distractors": ["now", "only", "not have"],
+    "note": "共 is read gòng and means “together”. Example: 共同 (gòngtóng) means “common”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=共",
+    "key": "共"
+   }
+  },
+  {
+   "id": "zh-u9a6c",
+   "checked": true,
+   "glyph": "马",
+   "traditional": "馬",
+   "reading": "mǎ",
+   "example": {
+    "text": "骑马",
+    "traditional": "騎馬",
+    "reading": "qímǎ"
+   },
+   "vi": {
+    "meaning": "ngựa",
+    "distractors": ["trâu", "dê", "hươu"],
+    "note": "Trong cụm 骑马 (qímǎ), 骑 là “cưỡi”, còn 马 nghĩa là “ngựa”. 骑马 là cưỡi ngựa."
+   },
+   "en": {
+    "meaning": "horse",
+    "distractors": ["buffalo", "goat", "deer"],
+    "note": "In 骑马 (qímǎ), 骑 means “to ride” and 马 means “horse”. 骑马 is to ride a horse."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=马",
+    "key": "马"
+   }
+  },
+  {
+   "id": "zh-u5f62",
+   "glyph": "形",
+   "reading": "xíng",
+   "example": {
+    "text": "形成",
+    "reading": "xíngchéng"
+   },
+   "vi": {
+    "meaning": "hình dạng",
+    "distractors": ["vàng", "thầy", "cơ thể"],
+    "note": "形 đọc là xíng, nghĩa là “hình dạng”. Ví dụ: 形成 (xíngchéng) nghĩa là “hình thành”."
+   },
+   "en": {
+    "meaning": "shape",
+    "distractors": ["gold", "teacher", "body"],
+    "note": "形 is read xíng and means “shape”. Example: 形成 (xíngchéng) means “to form”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=形",
+    "key": "形"
+   }
+  },
+  {
+   "id": "zh-u5df1",
+   "glyph": "己",
+   "reading": "jǐ",
+   "example": {
+    "text": "自己",
+    "reading": "zìjǐ"
+   },
+   "vi": {
+    "meaning": "mình",
+    "distractors": ["ở", "cô ấy", "hướng về"],
+    "note": "己 đọc là jǐ, nghĩa là “mình”. Ví dụ: 自己 (zìjǐ) nghĩa là “bản thân”."
+   },
+   "en": {
+    "meaning": "self",
+    "distractors": ["at", "she", "towards"],
+    "note": "己 is read jǐ and means “self”. Example: 自己 (zìjǐ) means “oneself”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=己",
+    "key": "己"
+   }
+  },
+  {
+   "id": "zh-u513f",
+   "glyph": "儿",
+   "traditional": "兒",
+   "reading": "r",
+   "example": {
+    "text": "这儿",
+    "traditional": "這兒",
+    "reading": "zhèr"
+   },
+   "vi": {
+    "meaning": "hậu tố giảm nhẹ",
+    "distractors": ["trợ từ hoàn thành", "lượng từ chung", "trợ từ văn ngôn"],
+    "note": "儿 đọc là r, nghĩa là “hậu tố giảm nhẹ”. Ví dụ: 这儿 (zhèr) nghĩa là “ở đây”."
+   },
+   "en": {
+    "meaning": "diminutive suffix",
+    "distractors": ["completed action particle", "general measure word", "literary particle"],
+    "note": "儿 is read r and means “diminutive suffix”. Example: 这儿 (zhèr) means “here”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=儿",
+    "key": "儿"
+   }
+  },
+  {
+   "id": "zh-u592a",
+   "glyph": "太",
+   "reading": "tài",
+   "example": {
+    "text": "太阳",
+    "traditional": "太陽",
+    "reading": "tàiyang"
+   },
+   "vi": {
+    "meaning": "quá",
+    "distractors": ["thường", "lại", "trước"],
+    "note": "太 đọc là tài, nghĩa là “quá”. Ví dụ: 太阳 (tàiyang) nghĩa là “mặt trời”."
+   },
+   "en": {
+    "meaning": "too",
+    "distractors": ["often", "again", "first"],
+    "note": "太 is read tài and means “too”. Example: 太阳 (tàiyang) means “sun”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=太",
+    "key": "太"
+   }
+  },
+  {
+   "id": "zh-u53f8",
+   "glyph": "司",
+   "reading": "sī",
+   "example": {
+    "text": "公司",
+    "reading": "gōngsī"
+   },
+   "vi": {
+    "meaning": "quản lý",
+    "distractors": ["đặt", "định", "sản xuất"],
+    "note": "司 đọc là sī, nghĩa là “quản lý”. Ví dụ: 公司 (gōngsī) nghĩa là “công ty”."
+   },
+   "en": {
+    "meaning": "to manage",
+    "distractors": ["to put", "to fix", "to produce"],
+    "note": "司 is read sī and means “to manage”. Example: 公司 (gōngsī) means “company”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=司",
+    "key": "司"
+   }
+  },
+  {
+   "id": "zh-u76ee",
+   "glyph": "目",
+   "reading": "mù",
+   "example": {
+    "text": "目前",
+    "reading": "mùqián"
+   },
+   "vi": {
+    "meaning": "mắt",
+    "distractors": ["tỉnh", "thủ đô", "trên"],
+    "note": "目 đọc là mù, nghĩa là “mắt”. Ví dụ: 目前 (mùqián) nghĩa là “hiện nay”."
+   },
+   "en": {
+    "meaning": "eye",
+    "distractors": ["province", "capital city", "up"],
+    "note": "目 is read mù and means “eye”. Example: 目前 (mùqián) means “currently”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=目",
+    "key": "目"
+   }
+  },
+  {
+   "id": "zh-u57fa",
+   "glyph": "基",
+   "reading": "jī",
+   "example": {
+    "text": "基本",
+    "reading": "jīběn"
+   },
+   "vi": {
+    "meaning": "nền móng",
+    "distractors": ["sách", "ngoài", "máy"],
+    "note": "基 đọc là jī, nghĩa là “nền móng”. Ví dụ: 基本 (jīběn) nghĩa là “cơ bản”."
+   },
+   "en": {
+    "meaning": "foundation",
+    "distractors": ["book", "outside", "machine"],
+    "note": "基 is read jī and means “foundation”. Example: 基本 (jīběn) means “basic”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=基",
+    "key": "基"
+   }
+  },
+  {
+   "id": "zh-u9886",
+   "glyph": "领",
+   "traditional": "領",
+   "reading": "lǐng",
+   "example": {
+    "text": "领导",
+    "traditional": "領導",
+    "reading": "lǐngdǎo"
+   },
+   "vi": {
+    "meaning": "dẫn dắt",
+    "distractors": ["khiến", "ủy thác", "quyết định"],
+    "note": "领 đọc là lǐng, nghĩa là “dẫn dắt”. Ví dụ: 领导 (lǐngdǎo) nghĩa là “lãnh đạo”."
+   },
+   "en": {
+    "meaning": "to lead",
+    "distractors": ["to make", "to entrust", "to decide"],
+    "note": "领 is read lǐng and means “to lead”. Example: 领导 (lǐngdǎo) means “leader”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=领",
+    "key": "领"
+   }
+  },
+  {
+   "id": "zh-u961f",
+   "glyph": "队",
+   "traditional": "隊",
+   "reading": "duì",
+   "example": {
+    "text": "部队",
+    "traditional": "部隊",
+    "reading": "bùduì"
+   },
+   "vi": {
+    "meaning": "đội",
+    "distractors": ["biển", "đá", "châu"],
+    "note": "队 đọc là duì, nghĩa là “đội”. Ví dụ: 部队 (bùduì) nghĩa là “bộ đội”."
+   },
+   "en": {
+    "meaning": "team",
+    "distractors": ["sea", "stone", "prefecture"],
+    "note": "队 is read duì and means “team”. Example: 部队 (bùduì) means “troops”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=队",
+    "key": "队"
+   }
+  },
+  {
+   "id": "zh-u76f4",
+   "glyph": "直",
+   "reading": "zhí",
+   "example": {
+    "text": "一直",
+    "reading": "yīzhí"
+   },
+   "vi": {
+    "meaning": "thẳng",
+    "distractors": ["cao", "ít", "già"],
+    "note": "直 đọc là zhí, nghĩa là “thẳng”. Ví dụ: 一直 (yīzhí) nghĩa là “liên tục”."
+   },
+   "en": {
+    "meaning": "straight",
+    "distractors": ["tall", "few", "old"],
+    "note": "直 is read zhí and means “straight”. Example: 一直 (yīzhí) means “continuously”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=直",
+    "key": "直"
+   }
+  },
+  {
+   "id": "zh-u8ba1",
+   "glyph": "计",
+   "traditional": "計",
+   "reading": "jì",
+   "example": {
+    "text": "计划",
+    "traditional": "計劃",
+    "reading": "jìhuà"
+   },
+   "vi": {
+    "meaning": "tính",
+    "distractors": ["lớn lên", "định", "chia"],
+    "note": "计 đọc là jì, nghĩa là “tính”. Ví dụ: 计划 (jìhuà) nghĩa là “kế hoạch”."
+   },
+   "en": {
+    "meaning": "to calculate",
+    "distractors": ["to grow", "to fix", "to divide"],
+    "note": "计 is read jì and means “to calculate”. Example: 计划 (jìhuà) means “plan”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=计",
+    "key": "计"
+   }
+  },
+  {
+   "id": "zh-u522b",
+   "glyph": "别",
+   "traditional": "別",
+   "reading": "bié",
+   "example": {
+    "text": "特别",
+    "traditional": "特別",
+    "reading": "tèbié"
+   },
+   "vi": {
+    "meaning": "đừng",
+    "distractors": ["hiện nay", "cũng", "hơn"],
+    "note": "别 đọc là bié, nghĩa là “đừng”. Ví dụ: 特别 (tèbié) nghĩa là “đặc biệt”."
+   },
+   "en": {
+    "meaning": "do not",
+    "distractors": ["now", "also", "more"],
+    "note": "别 is read bié and means “do not”. Example: 特别 (tèbié) means “especially”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=别",
+    "key": "别"
+   }
+  },
+  {
+   "id": "zh-u5973",
+   "glyph": "女",
+   "reading": "nǚ",
+   "example": {
+    "text": "女人",
+    "reading": "nǚren"
+   },
+   "vi": {
+    "meaning": "phụ nữ",
+    "distractors": ["chiến tranh", "nước", "hình dạng"],
+    "note": "女 đọc là nǚ, nghĩa là “phụ nữ”. Ví dụ: 女人 (nǚren) nghĩa là “phụ nữ”."
+   },
+   "en": {
+    "meaning": "woman",
+    "distractors": ["war", "water", "shape"],
+    "note": "女 is read nǚ and means “woman”. Example: 女人 (nǚren) means “woman”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=女",
+    "key": "女"
+   }
+  },
+  {
+   "id": "zh-u6743",
+   "glyph": "权",
+   "traditional": "權",
+   "reading": "quán",
+   "example": {
+    "text": "权力",
+    "traditional": "權力",
+    "reading": "quánlì"
+   },
+   "vi": {
+    "meaning": "quyền lực",
+    "distractors": ["nước", "cấp", "trên"],
+    "note": "权 đọc là quán, nghĩa là “quyền lực”. Ví dụ: 权力 (quánlì) nghĩa là “quyền lực”."
+   },
+   "en": {
+    "meaning": "power",
+    "distractors": ["country", "level", "up"],
+    "note": "权 is read quán and means “power”. Example: 权力 (quánlì) means “power”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=权",
+    "key": "权"
+   }
+  },
+  {
+   "id": "zh-u8bdd",
+   "glyph": "话",
+   "traditional": "話",
+   "reading": "huà",
+   "example": {
+    "text": "说话",
+    "traditional": "說話",
+    "reading": "shuōhuà"
+   },
+   "vi": {
+    "meaning": "lời nói",
+    "distractors": ["sản phẩm", "miệng", "ngành nghề"],
+    "note": "话 đọc là huà, nghĩa là “lời nói”. Ví dụ: 说话 (shuōhuà) nghĩa là “nói chuyện”."
+   },
+   "en": {
+    "meaning": "speech",
+    "distractors": ["product", "mouth", "industry"],
+    "note": "话 is read huà and means “speech”. Example: 说话 (shuōhuà) means “to speak”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=话",
+    "key": "话"
+   }
+  },
+  {
+   "id": "zh-u5c11",
+   "glyph": "少",
+   "reading": "shǎo",
+   "example": {
+    "text": "多少",
+    "reading": "duōshǎo"
+   },
+   "vi": {
+    "meaning": "ít",
+    "distractors": ["nhiều", "vuông", "thẳng"],
+    "note": "少 đọc là shǎo, nghĩa là “ít”. Ví dụ: 多少 (duōshǎo) nghĩa là “bao nhiêu”."
+   },
+   "en": {
+    "meaning": "few",
+    "distractors": ["many", "square", "straight"],
+    "note": "少 is read shǎo and means “few”. Example: 多少 (duōshǎo) means “how many”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=少",
+    "key": "少"
+   }
+  },
+  {
+   "id": "zh-u6d41",
+   "glyph": "流",
+   "reading": "liú",
+   "example": {
+    "text": "河流",
+    "reading": "héliú"
+   },
+   "vi": {
+    "meaning": "chảy",
+    "distractors": ["thay đổi", "làm", "biết"],
+    "note": "流 đọc là liú, nghĩa là “chảy”. Ví dụ: 河流 (héliú) nghĩa là “sông ngòi”."
+   },
+   "en": {
+    "meaning": "to flow",
+    "distractors": ["to change", "to act as", "to know"],
+    "note": "流 is read liú and means “to flow”. Example: 河流 (héliú) means “river”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=流",
+    "key": "流"
+   }
+  },
+  {
+   "id": "zh-u547d",
+   "glyph": "命",
+   "reading": "mìng",
+   "example": {
+    "text": "革命",
+    "reading": "gémìng"
+   },
+   "vi": {
+    "meaning": "mạng sống",
+    "distractors": ["tài nguyên", "bên trong", "thời gian"],
+    "note": "命 đọc là mìng, nghĩa là “mạng sống”. Ví dụ: 革命 (gémìng) nghĩa là “cách mạng”."
+   },
+   "en": {
+    "meaning": "life",
+    "distractors": ["resources", "inside", "time"],
+    "note": "命 is read mìng and means “life”. Example: 革命 (gémìng) means “revolution”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=命",
+    "key": "命"
+   }
+  },
+  {
+   "id": "zh-u81f3",
+   "glyph": "至",
+   "reading": "zhì",
+   "example": {
+    "text": "甚至",
+    "reading": "shènzhì"
+   },
+   "vi": {
+    "meaning": "đến",
+    "distractors": ["thêm", "có", "tính"],
+    "note": "至 đọc là zhì, nghĩa là “đến”. Ví dụ: 甚至 (shènzhì) nghĩa là “thậm chí”."
+   },
+   "en": {
+    "meaning": "to arrive",
+    "distractors": ["to add", "to have", "to calculate"],
+    "note": "至 is read zhì and means “to arrive”. Example: 甚至 (shènzhì) means “even”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=至",
+    "key": "至"
+   }
+  },
+  {
+   "id": "zh-u62a5",
+   "glyph": "报",
+   "traditional": "報",
+   "reading": "bào",
+   "example": {
+    "text": "报告",
+    "traditional": "報告",
+    "reading": "bàogào"
+   },
+   "vi": {
+    "meaning": "báo cáo",
+    "distractors": ["làm", "đến", "thay thế"],
+    "note": "报 đọc là bào, nghĩa là “báo cáo”. Ví dụ: 报告 (bàogào) nghĩa là “báo cáo”."
+   },
+   "en": {
+    "meaning": "to report",
+    "distractors": ["to do", "to arrive", "to replace"],
+    "note": "报 is read bào and means “to report”. Example: 报告 (bàogào) means “report”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=报",
+    "key": "报"
+   }
+  },
+  {
+   "id": "zh-u7c73",
+   "glyph": "米",
+   "reading": "mǐ",
+   "example": {
+    "text": "毫米",
+    "reading": "háomǐ"
+   },
+   "vi": {
+    "meaning": "gạo",
+    "distractors": ["nhân dân", "lợi ích", "thân thể"],
+    "note": "米 đọc là mǐ, nghĩa là “gạo”. Ví dụ: 毫米 (háomǐ) nghĩa là “milimét”."
+   },
+   "en": {
+    "meaning": "rice",
+    "distractors": ["the people", "benefit", "body"],
+    "note": "米 is read mǐ and means “rice”. Example: 毫米 (háomǐ) means “millimeter”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=米",
+    "key": "米"
+   }
+  },
+  {
+   "id": "zh-u7ed9",
+   "glyph": "给",
+   "traditional": "給",
+   "reading": "gěi",
+   "example": {
+    "text": "交给",
+    "traditional": "交給",
+    "reading": "jiāogěi"
+   },
+   "vi": {
+    "meaning": "cho",
+    "distractors": ["biến thành", "ủy thác", "dùng"],
+    "note": "给 đọc là gěi, nghĩa là “cho”. Ví dụ: 交给 (jiāogěi) nghĩa là “giao cho”."
+   },
+   "en": {
+    "meaning": "to give",
+    "distractors": ["to change into", "to entrust", "to use"],
+    "note": "给 is read gěi and means “to give”. Example: 交给 (jiāogěi) means “to hand over”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=给",
+    "key": "给"
+   }
+  },
+  {
+   "id": "zh-u6253",
+   "glyph": "打",
+   "reading": "dǎ",
+   "example": {
+    "text": "打击",
+    "traditional": "打擊",
+    "reading": "dǎjī"
+   },
+   "vi": {
+    "meaning": "đánh",
+    "distractors": ["quản lý", "đến", "đi"],
+    "note": "打 đọc là dǎ, nghĩa là “đánh”. Ví dụ: 打击 (dǎjī) nghĩa là “đánh”."
+   },
+   "en": {
+    "meaning": "to hit",
+    "distractors": ["to manage", "to arrive", "to go"],
+    "note": "打 is read dǎ and means “to hit”. Example: 打击 (dǎjī) means “to strike”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=打",
+    "key": "打"
+   }
+  },
+  {
+   "id": "zh-u53d8",
+   "glyph": "变",
+   "traditional": "變",
+   "reading": "biàn",
+   "example": {
+    "text": "变化",
+    "traditional": "變化",
+    "reading": "biànhuà"
+   },
+   "vi": {
+    "meaning": "thay đổi",
+    "distractors": ["cai trị", "đáp lại", "thiết lập"],
+    "note": "变 đọc là biàn, nghĩa là “thay đổi”. Ví dụ: 变化 (biànhuà) nghĩa là “sự thay đổi”."
+   },
+   "en": {
+    "meaning": "to change",
+    "distractors": ["to govern", "to respond", "to set up"],
+    "note": "变 is read biàn and means “to change”. Example: 变化 (biànhuà) means “change”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=变",
+    "key": "变"
+   }
+  },
+  {
+   "id": "zh-u679c",
+   "glyph": "果",
+   "reading": "guǒ",
+   "example": {
+    "text": "如果",
+    "reading": "rúguǒ"
+   },
+   "vi": {
+    "meaning": "quả",
+    "distractors": ["công việc", "bên trong", "cửa"],
+    "note": "果 đọc là guǒ, nghĩa là “quả”. Ví dụ: 如果 (rúguǒ) nghĩa là “nếu”."
+   },
+   "en": {
+    "meaning": "fruit",
+    "distractors": ["affair", "inside", "door"],
+    "note": "果 is read guǒ and means “fruit”. Example: 如果 (rúguǒ) means “if”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=果",
+    "key": "果"
+   }
+  },
+  {
+   "id": "zh-u4e66",
+   "checked": true,
+   "glyph": "书",
+   "traditional": "書",
+   "reading": "shū",
+   "example": {
+    "text": "书店",
+    "traditional": "書店",
+    "reading": "shūdiàn"
+   },
+   "vi": {
+    "meaning": "sách",
+    "distractors": ["bút", "bàn", "ghế"],
+    "note": "Trong từ 书店 (shūdiàn), 书 nghĩa là “sách”, còn 店 là “cửa hàng”. 书店 là hiệu sách."
+   },
+   "en": {
+    "meaning": "book",
+    "distractors": ["pen", "table", "chair"],
+    "note": "In 书店 (shūdiàn), 书 means “book” and 店 means “shop”. 书店 is a bookshop."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=书",
+    "key": "书"
+   }
+  },
+  {
+   "id": "zh-u6e05",
+   "glyph": "清",
+   "reading": "qīng",
+   "example": {
+    "text": "清楚",
+    "reading": "qīngchu"
+   },
+   "vi": {
+    "meaning": "trong",
+    "distractors": ["yên ổn", "toàn bộ", "thật"],
+    "note": "清 đọc là qīng, nghĩa là “trong”. Ví dụ: 清楚 (qīngchu) nghĩa là “rõ ràng”."
+   },
+   "en": {
+    "meaning": "clear",
+    "distractors": ["peaceful", "whole", "real"],
+    "note": "清 is read qīng and means “clear”. Example: 清楚 (qīngchu) means “clear”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=清",
+    "key": "清"
+   }
+  },
+  {
+   "id": "zh-u6d3b",
+   "glyph": "活",
+   "reading": "huó",
+   "example": {
+    "text": "生活",
+    "reading": "shēnghuó"
+   },
+   "vi": {
+    "meaning": "sống",
+    "distractors": ["bảo vệ", "không có", "mở rộng"],
+    "note": "活 đọc là huó, nghĩa là “sống”. Ví dụ: 生活 (shēnghuó) nghĩa là “cuộc sống”."
+   },
+   "en": {
+    "meaning": "to live",
+    "distractors": ["to protect", "not have", "to spread out"],
+    "note": "活 is read huó and means “to live”. Example: 生活 (shēnghuó) means “life”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=活",
+    "key": "活"
+   }
+  },
+  {
+   "id": "zh-u51e0",
+   "glyph": "几",
+   "traditional": "幾",
+   "reading": "jǐ",
+   "example": {
+    "text": "几个",
+    "traditional": "幾個",
+    "reading": "jǐge"
+   },
+   "vi": {
+    "meaning": "mấy",
+    "distractors": ["lần", "tự mình", "nhưng"],
+    "note": "几 đọc là jǐ, nghĩa là “mấy”. Ví dụ: 几个 (jǐge) nghĩa là “vài cái”."
+   },
+   "en": {
+    "meaning": "how many",
+    "distractors": ["time", "self", "but"],
+    "note": "几 is read jǐ and means “how many”. Example: 几个 (jǐge) means “a few”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=几",
+    "key": "几"
+   }
+  },
+  {
+   "id": "zh-u5dde",
+   "glyph": "州",
+   "reading": "zhōu",
+   "example": {
+    "text": "州长",
+    "traditional": "州長",
+    "reading": "zhōuzhǎng"
+   },
+   "vi": {
+    "meaning": "châu",
+    "distractors": ["giữa", "lượng", "tình cảm"],
+    "note": "州 đọc là zhōu, nghĩa là “châu”. Ví dụ: 州长 (zhōuzhǎng) nghĩa là “thống đốc”."
+   },
+   "en": {
+    "meaning": "prefecture",
+    "distractors": ["middle", "quantity", "feeling"],
+    "note": "州 is read zhōu and means “prefecture”. Example: 州长 (zhōuzhǎng) means “governor”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=州",
+    "key": "州"
+   }
+  },
+  {
+   "id": "zh-u534e",
+   "glyph": "华",
+   "traditional": "華",
+   "reading": "huá",
+   "example": {
+    "text": "光华",
+    "traditional": "光華",
+    "reading": "guānghuá"
+   },
+   "vi": {
+    "meaning": "lộng lẫy",
+    "distractors": ["đặc biệt", "toàn bộ", "sáng"],
+    "note": "华 đọc là huá, nghĩa là “lộng lẫy”. Ví dụ: 光华 (guānghuá) nghĩa là “ánh sáng rực rỡ”."
+   },
+   "en": {
+    "meaning": "splendid",
+    "distractors": ["special", "whole", "bright"],
+    "note": "华 is read huá and means “splendid”. Example: 光华 (guānghuá) means “brilliance”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=华",
+    "key": "华"
+   }
+  },
+  {
+   "id": "zh-u89e3",
+   "glyph": "解",
+   "reading": "jiě",
+   "example": {
+    "text": "解决",
+    "traditional": "解決",
+    "reading": "jiějué"
+   },
+   "vi": {
+    "meaning": "cởi",
+    "distractors": ["bảo vệ", "thấy", "xây dựng"],
+    "note": "解 đọc là jiě, nghĩa là “cởi”. Ví dụ: 解决 (jiějué) nghĩa là “giải quyết”."
+   },
+   "en": {
+    "meaning": "to untie",
+    "distractors": ["to protect", "to see", "to build"],
+    "note": "解 is read jiě and means “to untie”. Example: 解决 (jiějué) means “to solve”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=解",
+    "key": "解"
+   }
+  },
+  {
+   "id": "zh-u8bae",
+   "glyph": "议",
+   "traditional": "議",
+   "reading": "yì",
+   "example": {
+    "text": "会议",
+    "traditional": "會議",
+    "reading": "huìyì"
+   },
+   "vi": {
+    "meaning": "bàn bạc",
+    "distractors": ["khép lại", "thêm", "thống nhất"],
+    "note": "议 đọc là yì, nghĩa là “bàn bạc”. Ví dụ: 会议 (huìyì) nghĩa là “cuộc họp”."
+   },
+   "en": {
+    "meaning": "to discuss",
+    "distractors": ["to close", "to add", "to unite"],
+    "note": "议 is read yì and means “to discuss”. Example: 会议 (huìyì) means “meeting”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=议",
+    "key": "议"
+   }
+  },
+  {
+   "id": "zh-u66f4",
+   "glyph": "更",
+   "reading": "gèng",
+   "example": {
+    "text": "更加",
+    "reading": "gèngjiā"
+   },
+   "vi": {
+    "meaning": "hơn",
+    "distractors": ["cũng", "không có", "thường"],
+    "note": "更 đọc là gèng, nghĩa là “hơn”. Ví dụ: 更加 (gèngjiā) nghĩa là “càng thêm”."
+   },
+   "en": {
+    "meaning": "more",
+    "distractors": ["also", "not have", "often"],
+    "note": "更 is read gèng and means “more”. Example: 更加 (gèngjiā) means “even more”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=更",
+    "key": "更"
+   }
+  },
+  {
+   "id": "zh-u79f0",
+   "glyph": "称",
+   "traditional": "稱",
+   "reading": "chēng",
+   "example": {
+    "text": "称为",
+    "traditional": "稱為",
+    "reading": "chēngwéi"
+   },
+   "vi": {
+    "meaning": "gọi là",
+    "distractors": ["đặt", "giao", "thông qua"],
+    "note": "称 đọc là chēng, nghĩa là “gọi là”. Ví dụ: 称为 (chēngwéi) nghĩa là “được gọi là”."
+   },
+   "en": {
+    "meaning": "to call",
+    "distractors": ["to put", "to hand over", "to go through"],
+    "note": "称 is read chēng and means “to call”. Example: 称为 (chēngwéi) means “to be called”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=称",
+    "key": "称"
+   }
+  },
+  {
+   "id": "zh-u7a0b",
+   "glyph": "程",
+   "reading": "chéng",
+   "example": {
+    "text": "过程",
+    "traditional": "過程",
+    "reading": "guòchéng"
+   },
+   "vi": {
+    "meaning": "trình tự",
+    "distractors": ["máy", "thành phố", "tim"],
+    "note": "程 đọc là chéng, nghĩa là “trình tự”. Ví dụ: 过程 (guòchéng) nghĩa là “quá trình”."
+   },
+   "en": {
+    "meaning": "procedure",
+    "distractors": ["machine", "city", "heart"],
+    "note": "程 is read chéng and means “procedure”. Example: 过程 (guòchéng) means “process”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=程",
+    "key": "程"
+   }
+  },
+  {
+   "id": "zh-u4eca",
+   "glyph": "今",
+   "reading": "jīn",
+   "example": {
+    "text": "今天",
+    "reading": "jīntiān"
+   },
+   "vi": {
+    "meaning": "nay",
+    "distractors": ["bên trong", "màu", "đường"],
+    "note": "今 đọc là jīn, nghĩa là “nay”. Ví dụ: 今天 (jīntiān) nghĩa là “hôm nay”."
+   },
+   "en": {
+    "meaning": "now",
+    "distractors": ["inside", "color", "road"],
+    "note": "今 is read jīn and means “now”. Example: 今天 (jīntiān) means “today”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=今",
+    "key": "今"
+   }
+  },
+  {
+   "id": "zh-u51b3",
+   "glyph": "决",
+   "traditional": "決",
+   "reading": "jué",
+   "example": {
+    "text": "决定",
+    "traditional": "決定",
+    "reading": "juédìng"
+   },
+   "vi": {
+    "meaning": "quyết định",
+    "distractors": ["đạt", "sinh ra", "dẫn dắt"],
+    "note": "决 đọc là jué, nghĩa là “quyết định”. Ví dụ: 决定 (juédìng) nghĩa là “quyết định”."
+   },
+   "en": {
+    "meaning": "to decide",
+    "distractors": ["to reach", "to be born", "to lead"],
+    "note": "决 is read jué and means “to decide”. Example: 决定 (juédìng) means “to decide”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=决",
+    "key": "决"
+   }
+  },
+  {
+   "id": "zh-u5f20",
+   "glyph": "张",
+   "traditional": "張",
+   "reading": "zhāng",
+   "example": {
+    "text": "主张",
+    "traditional": "主張",
+    "reading": "zhǔzhāng"
+   },
+   "vi": {
+    "meaning": "tờ",
+    "distractors": ["tôi", "mà", "hướng về"],
+    "note": "张 đọc là zhāng, nghĩa là “tờ”. Ví dụ: 主张 (zhǔzhāng) nghĩa là “chủ trương”."
+   },
+   "en": {
+    "meaning": "sheet",
+    "distractors": ["i", "and yet", "towards"],
+    "note": "张 is read zhāng and means “sheet”. Example: 主张 (zhǔzhāng) means “to advocate”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=张",
+    "key": "张"
+   }
+  },
+  {
+   "id": "zh-u5bfc",
+   "glyph": "导",
+   "traditional": "導",
+   "reading": "dǎo",
+   "example": {
+    "text": "领导",
+    "traditional": "領導",
+    "reading": "lǐngdǎo"
+   },
+   "vi": {
+    "meaning": "dẫn",
+    "distractors": ["qua", "báo cáo", "khép lại"],
+    "note": "导 đọc là dǎo, nghĩa là “dẫn”. Ví dụ: 领导 (lǐngdǎo) nghĩa là “lãnh đạo”."
+   },
+   "en": {
+    "meaning": "to guide",
+    "distractors": ["to cross", "to report", "to close"],
+    "note": "导 is read dǎo and means “to guide”. Example: 领导 (lǐngdǎo) means “leader”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=导",
+    "key": "导"
+   }
+  },
+  {
+   "id": "zh-u672f",
+   "glyph": "术",
+   "traditional": "術",
+   "reading": "shù",
+   "example": {
+    "text": "技术",
+    "traditional": "技術",
+    "reading": "jìshù"
+   },
+   "vi": {
+    "meaning": "kỹ năng",
+    "distractors": ["gốc", "đầu", "ngày"],
+    "note": "术 đọc là shù, nghĩa là “kỹ năng”. Ví dụ: 技术 (jìshù) nghĩa là “kỹ thuật”."
+   },
+   "en": {
+    "meaning": "skill",
+    "distractors": ["root", "head", "day"],
+    "note": "术 is read shù and means “skill”. Example: 技术 (jìshù) means “technology”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=术",
+    "key": "术"
+   }
+  },
+  {
+   "id": "zh-u5e9c",
+   "glyph": "府",
+   "reading": "fǔ",
+   "example": {
+    "text": "政府",
+    "reading": "zhèngfǔ"
+   },
+   "vi": {
+    "meaning": "phủ",
+    "distractors": ["không khí", "nút", "đề"],
+    "note": "府 đọc là fǔ, nghĩa là “phủ”. Ví dụ: 政府 (zhèngfǔ) nghĩa là “chính phủ”."
+   },
+   "en": {
+    "meaning": "government office",
+    "distractors": ["air", "knot", "topic"],
+    "note": "府 is read fǔ and means “government office”. Example: 政府 (zhèngfǔ) means “government”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=府",
+    "key": "府"
+   }
+  },
+  {
+   "id": "zh-u624d",
+   "glyph": "才",
+   "reading": "cái",
+   "example": {
+    "text": "人才",
+    "reading": "réncái"
+   },
+   "vi": {
+    "meaning": "mới",
+    "distractors": ["hơn", "nhất", "không có"],
+    "note": "才 đọc là cái, nghĩa là “mới”. Ví dụ: 人才 (réncái) nghĩa là “nhân tài”."
+   },
+   "en": {
+    "meaning": "only then",
+    "distractors": ["more", "most", "not have"],
+    "note": "才 is read cái and means “only then”. Example: 人才 (réncái) means “talent”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=才",
+    "key": "才"
+   }
+  },
+  {
+   "id": "zh-u4fdd",
+   "glyph": "保",
+   "reading": "bǎo",
+   "example": {
+    "text": "保护",
+    "traditional": "保護",
+    "reading": "bǎohù"
+   },
+   "vi": {
+    "meaning": "bảo vệ",
+    "distractors": ["nói", "quyết định", "làm"],
+    "note": "保 đọc là bǎo, nghĩa là “bảo vệ”. Ví dụ: 保护 (bǎohù) nghĩa là “bảo vệ”."
+   },
+   "en": {
+    "meaning": "to protect",
+    "distractors": ["to speak", "to decide", "to act as"],
+    "note": "保 is read bǎo and means “to protect”. Example: 保护 (bǎohù) means “to protect”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=保",
+    "key": "保"
+   }
+  },
+  {
+   "id": "zh-u4ea4",
+   "glyph": "交",
+   "reading": "jiāo",
+   "example": {
+    "text": "交通",
+    "reading": "jiāotōng"
+   },
+   "vi": {
+    "meaning": "giao",
+    "distractors": ["mở", "cai trị", "xây dựng"],
+    "note": "交 đọc là jiāo, nghĩa là “giao”. Ví dụ: 交通 (jiāotōng) nghĩa là “giao thông”."
+   },
+   "en": {
+    "meaning": "to hand over",
+    "distractors": ["to open", "to govern", "to build"],
+    "note": "交 is read jiāo and means “to hand over”. Example: 交通 (jiāotōng) means “traffic”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=交",
+    "key": "交"
+   }
+  },
+  {
+   "id": "zh-u653e",
+   "glyph": "放",
+   "reading": "fàng",
+   "example": {
+    "text": "开放",
+    "traditional": "開放",
+    "reading": "kāifàng"
+   },
+   "vi": {
+    "meaning": "đặt",
+    "distractors": ["đạt", "có", "ủy thác"],
+    "note": "放 đọc là fàng, nghĩa là “đặt”. Ví dụ: 开放 (kāifàng) nghĩa là “mở cửa”."
+   },
+   "en": {
+    "meaning": "to put",
+    "distractors": ["to reach", "to have", "to entrust"],
+    "note": "放 is read fàng and means “to put”. Example: 开放 (kāifàng) means “to open”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=放",
+    "key": "放"
+   }
+  },
+  {
+   "id": "zh-u7ba1",
+   "glyph": "管",
+   "reading": "guǎn",
+   "example": {
+    "text": "管理",
+    "reading": "guǎnlǐ"
+   },
+   "vi": {
+    "meaning": "quản lý",
+    "distractors": ["thay thế", "cho", "tính"],
+    "note": "管 đọc là guǎn, nghĩa là “quản lý”. Ví dụ: 管理 (guǎnlǐ) nghĩa là “quản lý”."
+   },
+   "en": {
+    "meaning": "to manage",
+    "distractors": ["to replace", "to give", "to calculate"],
+    "note": "管 is read guǎn and means “to manage”. Example: 管理 (guǎnlǐ) means “to manage”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=管",
+    "key": "管"
+   }
+  },
+  {
+   "id": "zh-u7ed3",
+   "glyph": "结",
+   "traditional": "結",
+   "reading": "jié",
+   "example": {
+    "text": "结构",
+    "traditional": "結構",
+    "reading": "jiégòu"
+   },
+   "vi": {
+    "meaning": "nút",
+    "distractors": ["cấp", "biển", "khu vực"],
+    "note": "结 đọc là jié, nghĩa là “nút”. Ví dụ: 结构 (jiégòu) nghĩa là “cấu trúc”."
+   },
+   "en": {
+    "meaning": "knot",
+    "distractors": ["level", "sea", "district"],
+    "note": "结 is read jié and means “knot”. Example: 结构 (jiégòu) means “structure”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=结",
+    "key": "结"
+   }
+  },
+  {
+   "id": "zh-u5e08",
+   "glyph": "师",
+   "traditional": "師",
+   "reading": "shī",
+   "example": {
+    "text": "师父",
+    "traditional": "師父",
+    "reading": "shīfu"
+   },
+   "vi": {
+    "meaning": "thầy",
+    "distractors": ["quyền lực", "đá", "thời kỳ"],
+    "note": "师 đọc là shī, nghĩa là “thầy”. Ví dụ: 师父 (shīfu) nghĩa là “sư phụ”."
+   },
+   "en": {
+    "meaning": "teacher",
+    "distractors": ["power", "stone", "period"],
+    "note": "师 is read shī and means “teacher”. Example: 师父 (shīfu) means “master”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=师",
+    "key": "师"
+   }
+  },
+  {
+   "id": "zh-u4fbf",
+   "glyph": "便",
+   "reading": "biàn",
+   "example": {
+    "text": "便是",
+    "reading": "biànshì"
+   },
+   "vi": {
+    "meaning": "tiện",
+    "distractors": ["nhỏ", "phẳng", "đẹp"],
+    "note": "便 đọc là biàn, nghĩa là “tiện”. Ví dụ: 便是 (biànshì) nghĩa là “chính là”."
+   },
+   "en": {
+    "meaning": "convenient",
+    "distractors": ["small", "flat", "beautiful"],
+    "note": "便 is read biàn and means “convenient”. Example: 便是 (biànshì) means “is exactly”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=便",
+    "key": "便"
+   }
+  },
+  {
+   "id": "zh-u8d70",
+   "glyph": "走",
+   "reading": "zǒu",
+   "example": {
+    "text": "走向",
+    "reading": "zǒuxiàng"
+   },
+   "vi": {
+    "meaning": "đi bộ",
+    "distractors": ["có thể", "đánh", "chảy"],
+    "note": "走 đọc là zǒu, nghĩa là “đi bộ”. Ví dụ: 走向 (zǒuxiàng) nghĩa là “hướng đi”."
+   },
+   "en": {
+    "meaning": "to walk",
+    "distractors": ["can", "to hit", "to flow"],
+    "note": "走 is read zǒu and means “to walk”. Example: 走向 (zǒuxiàng) means “direction”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=走",
+    "key": "走"
+   }
+  },
+  {
+   "id": "zh-u8fbe",
+   "glyph": "达",
+   "traditional": "達",
+   "reading": "dá",
+   "example": {
+    "text": "达到",
+    "traditional": "達到",
+    "reading": "dádào"
+   },
+   "vi": {
+    "meaning": "đạt",
+    "distractors": ["đứng", "dạy", "đóng"],
+    "note": "达 đọc là dá, nghĩa là “đạt”. Ví dụ: 达到 (dádào) nghĩa là “đạt được”."
+   },
+   "en": {
+    "meaning": "to reach",
+    "distractors": ["to stand", "to teach", "to close"],
+    "note": "达 is read dá and means “to reach”. Example: 达到 (dádào) means “to achieve”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=达",
+    "key": "达"
+   }
+  },
+  {
+   "id": "zh-u65cf",
+   "glyph": "族",
+   "reading": "zú",
+   "example": {
+    "text": "民族",
+    "reading": "mínzú"
+   },
+   "vi": {
+    "meaning": "dân tộc",
+    "distractors": ["vật", "nhân dân", "tài nguyên"],
+    "note": "族 đọc là zú, nghĩa là “dân tộc”. Ví dụ: 民族 (mínzú) nghĩa là “dân tộc”."
+   },
+   "en": {
+    "meaning": "ethnic group",
+    "distractors": ["thing", "the people", "resources"],
+    "note": "族 is read zú and means “ethnic group”. Example: 民族 (mínzú) means “ethnic group”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=族",
+    "key": "族"
+   }
+  },
+  {
+   "id": "zh-u53cd",
+   "glyph": "反",
+   "reading": "fǎn",
+   "example": {
+    "text": "反对",
+    "traditional": "反對",
+    "reading": "fǎnduì"
+   },
+   "vi": {
+    "meaning": "ngược lại",
+    "distractors": ["công cộng", "ban đầu", "cao"],
+    "note": "反 đọc là fǎn, nghĩa là “ngược lại”. Ví dụ: 反对 (fǎnduì) nghĩa là “phản đối”."
+   },
+   "en": {
+    "meaning": "opposite",
+    "distractors": ["public", "original", "tall"],
+    "note": "反 is read fǎn and means “opposite”. Example: 反对 (fǎnduì) means “to oppose”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=反",
+    "key": "反"
+   }
+  },
+  {
+   "id": "zh-u518d",
+   "glyph": "再",
+   "reading": "zài",
+   "example": {
+    "text": "不再",
+    "reading": "bùzài"
+   },
+   "vi": {
+    "meaning": "lại",
+    "distractors": ["lẫn nhau", "không có", "cùng nhau"],
+    "note": "再 đọc là zài, nghĩa là “lại”. Ví dụ: 不再 (bùzài) nghĩa là “không còn”."
+   },
+   "en": {
+    "meaning": "again",
+    "distractors": ["each other", "not have", "together"],
+    "note": "再 is read zài and means “again”. Example: 不再 (bùzài) means “no longer”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=再",
+    "key": "再"
+   }
+  },
+  {
+   "id": "zh-u9898",
+   "glyph": "题",
+   "traditional": "題",
+   "reading": "tí",
+   "example": {
+    "text": "问题",
+    "traditional": "問題",
+    "reading": "wèntí"
+   },
+   "vi": {
+    "meaning": "đề",
+    "distractors": ["chủ", "con người", "đường"],
+    "note": "题 đọc là tí, nghĩa là “đề”. Ví dụ: 问题 (wèntí) nghĩa là “câu hỏi”."
+   },
+   "en": {
+    "meaning": "topic",
+    "distractors": ["owner", "person", "road"],
+    "note": "题 is read tí and means “topic”. Example: 问题 (wèntí) means “question”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=题",
+    "key": "题"
+   }
+  },
+  {
+   "id": "zh-u8272",
+   "glyph": "色",
+   "reading": "sè",
+   "example": {
+    "text": "特色",
+    "reading": "tèsè"
+   },
+   "vi": {
+    "meaning": "màu",
+    "distractors": ["lượng", "không khí", "cấp"],
+    "note": "色 đọc là sè, nghĩa là “màu”. Ví dụ: 特色 (tèsè) nghĩa là “đặc sắc”."
+   },
+   "en": {
+    "meaning": "color",
+    "distractors": ["quantity", "air", "level"],
+    "note": "色 is read sè and means “color”. Example: 特色 (tèsè) means “characteristic”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=色",
+    "key": "色"
+   }
+  },
+  {
+   "id": "zh-u4e94",
+   "glyph": "五",
+   "reading": "wǔ",
+   "example": {
+    "text": "十五",
+    "reading": "shíwǔ"
+   },
+   "vi": {
+    "meaning": "năm",
+    "distractors": ["hai", "một", "mười"],
+    "note": "五 đọc là wǔ, nghĩa là “năm”. Ví dụ: 十五 (shíwǔ) nghĩa là “mười lăm”."
+   },
+   "en": {
+    "meaning": "five",
+    "distractors": ["two", "one", "ten"],
+    "note": "五 is read wǔ and means “five”. Example: 十五 (shíwǔ) means “fifteen”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=五",
+    "key": "五"
+   }
+  }
+ ]
+}

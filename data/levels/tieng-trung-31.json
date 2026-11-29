@@ -1,0 +1,1468 @@
+{
+ "meta": {
+  "deck": "tieng-trung",
+  "level": 31,
+  "generated": true,
+  "lang": "zh-Hans",
+  "readingLabel": {
+   "vi": "Pinyin",
+   "en": "Pinyin"
+  },
+  "notice": {
+   "vi": "Thẻ tạo tự động từ CC-CEDICT; nghĩa rút gọn và bản dịch tiếng Việt do máy viết, chưa được hiệu đính.",
+   "en": "Generated automatically from CC-CEDICT; the short glosses and Vietnamese translations are machine-written and unreviewed."
+  },
+  "source": {
+   "name": "CC-CEDICT",
+   "publisher": "MDBG",
+   "release": "2026-11-29",
+   "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": "Characters, traditional forms, pinyin and example words come from CC-CEDICT © CC-CEDICT contributors, published by MDBG under CC BY-SA 4.0. Order and choice of reading and example use word frequencies from jieba (MIT).",
+  "changes": "Adaptations by Học mặt chữ: numbered pinyin converted to tone marks; one reading, one short English gloss and one example word selected per character; Vietnamese glosses machine-translated; wrong options drawn automatically from other cards. Cards marked checked are the hand-checked starter cards. This file is redistributed under CC BY-SA 4.0."
+ },
+ "cards": [
+  {
+   "id": "zh-u2b36f",
+   "glyph": "𫍯",
+   "traditional": "諴",
+   "reading": "xián",
+   "vi": {
+    "meaning": "chân thành",
+    "distractors": ["vanadi", "cổng trong", "phấn hồng"],
+    "note": "𫍯 đọc là xián, nghĩa là “chân thành”."
+   },
+   "en": {
+    "meaning": "sincerity",
+    "distractors": ["vanadium", "inner gate", "rouge"],
+    "note": "𫍯 is read xián and means “sincerity”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫍯",
+    "key": "𫍯"
+   }
+  },
+  {
+   "id": "zh-u2b372",
+   "glyph": "𫍲",
+   "traditional": "謏",
+   "reading": "sǒu",
+   "vi": {
+    "meaning": "xúi giục",
+    "distractors": ["cắn", "dừng", "tràn"],
+    "note": "𫍲 đọc là sǒu, nghĩa là “xúi giục”. Chữ này còn có âm đọc khác: xiǎo."
+   },
+   "en": {
+    "meaning": "to induce",
+    "distractors": ["to bite", "to stop", "to overflow"],
+    "note": "𫍲 is read sǒu and means “to induce”. It also has other readings: xiǎo."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫍲",
+    "key": "𫍲"
+   }
+  },
+  {
+   "id": "zh-u2b37d",
+   "glyph": "𫍽",
+   "traditional": "譞",
+   "reading": "xuān",
+   "vi": {
+    "meaning": "thông minh",
+    "distractors": ["đẹp", "đỏ sẫm", "bay lượn"],
+    "note": "𫍽 đọc là xuān, nghĩa là “thông minh”."
+   },
+   "en": {
+    "meaning": "clever",
+    "distractors": ["beautiful", "dark red", "soaring"],
+    "note": "𫍽 is read xuān and means “clever”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫍽",
+    "key": "𫍽"
+   }
+  },
+  {
+   "id": "zh-u2b404",
+   "glyph": "𫐄",
+   "traditional": "軏",
+   "reading": "yuè",
+   "vi": {
+    "meaning": "đòn ách",
+    "distractors": ["vành bánh xe", "phấn hồng", "tảng đá"],
+    "note": "𫐄 đọc là yuè, nghĩa là “đòn ách”."
+   },
+   "en": {
+    "meaning": "yoke crossbar",
+    "distractors": ["wheel rim", "rouge", "boulder"],
+    "note": "𫐄 is read yuè and means “yoke crossbar”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫐄",
+    "key": "𫐄"
+   }
+  },
+  {
+   "id": "zh-u2b410",
+   "glyph": "𫐐",
+   "traditional": "輗",
+   "reading": "ní",
+   "vi": {
+    "meaning": "chốt đòn ngang",
+    "distractors": ["răng mọc lúc già", "nền tế lễ", "mũi tên kim loại"],
+    "note": "𫐐 đọc là ní, nghĩa là “chốt đòn ngang”."
+   },
+   "en": {
+    "meaning": "crossbar clamp",
+    "distractors": ["old-age teeth", "sacrificial ground", "metal arrowhead"],
+    "note": "𫐐 is read ní and means “crossbar clamp”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫐐",
+    "key": "𫐐"
+   }
+  },
+  {
+   "id": "zh-u2b413",
+   "glyph": "𫐓",
+   "traditional": "輮",
+   "reading": "róu",
+   "vi": {
+    "meaning": "vành bánh xe",
+    "distractors": ["trống đồng", "cá bống đục", "dao thái cỏ"],
+    "note": "𫐓 đọc là róu, nghĩa là “vành bánh xe”."
+   },
+   "en": {
+    "meaning": "wheel rim",
+    "distractors": ["copper drum", "gudgeon", "fodder chopper"],
+    "note": "𫐓 is read róu and means “wheel rim”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫐓",
+    "key": "𫐓"
+   }
+  },
+  {
+   "id": "zh-u2b4e7",
+   "glyph": "𫓧",
+   "traditional": "鈇",
+   "reading": "fū",
+   "vi": {
+    "meaning": "dao thái cỏ",
+    "distractors": ["đám đông", "xe nhẹ", "trống đồng"],
+    "note": "𫓧 đọc là fū, nghĩa là “dao thái cỏ”."
+   },
+   "en": {
+    "meaning": "fodder chopper",
+    "distractors": ["large crowd", "light carriage", "copper drum"],
+    "note": "𫓧 is read fū and means “fodder chopper”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫓧",
+    "key": "𫓧"
+   }
+  },
+  {
+   "id": "zh-u2b4f9",
+   "glyph": "𫓹",
+   "traditional": "錤",
+   "reading": "jī",
+   "vi": {
+    "meaning": "cuốc",
+    "distractors": ["cháo đặc", "rutherfordi", "cầu vồng"],
+    "note": "𫓹 đọc là jī, nghĩa là “cuốc”."
+   },
+   "en": {
+    "meaning": "hoe",
+    "distractors": ["thick porridge", "rutherfordium", "rainbow"],
+    "note": "𫓹 is read jī and means “hoe”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫓹",
+    "key": "𫓹"
+   }
+  },
+  {
+   "id": "zh-u2b50d",
+   "glyph": "𫔍",
+   "traditional": "鐇",
+   "reading": "fán",
+   "vi": {
+    "meaning": "vanadi",
+    "distractors": ["rau bợ", "cầu vồng", "cuốc"],
+    "note": "𫔍 đọc là fán, nghĩa là “vanadi”."
+   },
+   "en": {
+    "meaning": "vanadium",
+    "distractors": ["water clover", "rainbow", "hoe"],
+    "note": "𫔍 is read fán and means “vanadium”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫔍",
+    "key": "𫔍"
+   }
+  },
+  {
+   "id": "zh-u2b536",
+   "glyph": "𫔶",
+   "traditional": "闑",
+   "reading": "niè",
+   "vi": {
+    "meaning": "thanh chắn giữa cửa",
+    "distractors": ["ngựa chân trắng", "chốt đòn ngang", "cá da trơn"],
+    "note": "𫔶 đọc là niè, nghĩa là “thanh chắn giữa cửa”."
+   },
+   "en": {
+    "meaning": "door divider",
+    "distractors": ["white-legged horse", "crossbar clamp", "catfish"],
+    "note": "𫔶 is read niè and means “door divider”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫔶",
+    "key": "𫔶"
+   }
+  },
+  {
+   "id": "zh-u2b5e7",
+   "glyph": "𫗧",
+   "traditional": "餗",
+   "reading": "sù",
+   "vi": {
+    "meaning": "nồi cơm",
+    "distractors": ["rau bợ", "nền tế lễ", "cổng trong"],
+    "note": "𫗧 đọc là sù, nghĩa là “nồi cơm”."
+   },
+   "en": {
+    "meaning": "pot of rice",
+    "distractors": ["water clover", "sacrificial ground", "inner gate"],
+    "note": "𫗧 is read sù and means “pot of rice”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫗧",
+    "key": "𫗧"
+   }
+  },
+  {
+   "id": "zh-u2b5f4",
+   "glyph": "𫗴",
+   "traditional": "饘",
+   "reading": "zhān",
+   "vi": {
+    "meaning": "cháo đặc",
+    "distractors": ["đám đông", "dao thái cỏ", "dụng cụ"],
+    "note": "𫗴 đọc là zhān, nghĩa là “cháo đặc”."
+   },
+   "en": {
+    "meaning": "thick porridge",
+    "distractors": ["large crowd", "fodder chopper", "utensil"],
+    "note": "𫗴 is read zhān and means “thick porridge”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫗴",
+    "key": "𫗴"
+   }
+  },
+  {
+   "id": "zh-u2b627",
+   "glyph": "𫘧",
+   "traditional": "騄",
+   "reading": "lù",
+   "vi": {
+    "meaning": "một loại ngựa",
+    "distractors": ["nồi cơm", "một loài cá", "ngẩng đầu"],
+    "note": "𫘧 đọc là lù, nghĩa là “một loại ngựa”."
+   },
+   "en": {
+    "meaning": "a kind of horse",
+    "distractors": ["pot of rice", "a kind of fish", "to raise one's head"],
+    "note": "𫘧 is read lù and means “a kind of horse”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫘧",
+    "key": "𫘧"
+   }
+  },
+  {
+   "id": "zh-u2b62a",
+   "glyph": "𫘪",
+   "traditional": "騵",
+   "reading": "yuán",
+   "vi": {
+    "meaning": "ngựa hồng",
+    "distractors": ["cuốc", "rutherfordi", "xẻng"],
+    "note": "𫘪 đọc là yuán, nghĩa là “ngựa hồng”."
+   },
+   "en": {
+    "meaning": "chestnut horse",
+    "distractors": ["hoe", "rutherfordium", "shovel"],
+    "note": "𫘪 is read yuán and means “chestnut horse”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫘪",
+    "key": "𫘪"
+   }
+  },
+  {
+   "id": "zh-u2b62c",
+   "glyph": "𫘬",
+   "traditional": "騱",
+   "reading": "xí",
+   "vi": {
+    "meaning": "ngựa chân trắng",
+    "distractors": ["mũi tên kim loại", "dây buộc tay áo", "răng mọc lúc già"],
+    "note": "𫘬 đọc là xí, nghĩa là “ngựa chân trắng”."
+   },
+   "en": {
+    "meaning": "white-legged horse",
+    "distractors": ["metal arrowhead", "sleeve cord", "old-age teeth"],
+    "note": "𫘬 is read xí and means “white-legged horse”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫘬",
+    "key": "𫘬"
+   }
+  },
+  {
+   "id": "zh-u2b695",
+   "glyph": "𫚕",
+   "traditional": "鰤",
+   "reading": "shī",
+   "vi": {
+    "meaning": "cá cam",
+    "distractors": ["đám đông", "cá tuế", "xẻng"],
+    "note": "𫚕 đọc là shī, nghĩa là “cá cam”."
+   },
+   "en": {
+    "meaning": "yellowtail",
+    "distractors": ["large crowd", "minnow", "shovel"],
+    "note": "𫚕 is read shī and means “yellowtail”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫚕",
+    "key": "𫚕"
+   }
+  },
+  {
+   "id": "zh-u2b696",
+   "glyph": "𫚖",
+   "traditional": "鮆",
+   "reading": "jì",
+   "vi": {
+    "meaning": "một loài cá",
+    "distractors": ["dáng đầu ung dung", "một loại ngựa", "cỏ nhuộm đỏ"],
+    "note": "𫚖 đọc là jì, nghĩa là “một loài cá”."
+   },
+   "en": {
+    "meaning": "a kind of fish",
+    "distractors": ["graceful head carriage", "a kind of horse", "red dye grass"],
+    "note": "𫚖 is read jì and means “a kind of fish”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫚖",
+    "key": "𫚖"
+   }
+  },
+  {
+   "id": "zh-u2b6ad",
+   "glyph": "𫚭",
+   "traditional": "鱲",
+   "reading": "liè",
+   "vi": {
+    "meaning": "cá tuế",
+    "distractors": ["liềm", "cổng trong", "acmit"],
+    "note": "𫚭 đọc là liè, nghĩa là “cá tuế”."
+   },
+   "en": {
+    "meaning": "minnow",
+    "distractors": ["sickle", "inner gate", "acmite"],
+    "note": "𫚭 is read liè and means “minnow”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫚭",
+    "key": "𫚭"
+   }
+  },
+  {
+   "id": "zh-u2b7a9",
+   "glyph": "𫞩",
+   "traditional": "璊",
+   "reading": "mén",
+   "vi": {
+    "meaning": "phấn hồng",
+    "distractors": ["trống đồng", "cá bống đục", "xe nhẹ"],
+    "note": "𫞩 đọc là mén, nghĩa là “phấn hồng”."
+   },
+   "en": {
+    "meaning": "rouge",
+    "distractors": ["copper drum", "gudgeon", "light carriage"],
+    "note": "𫞩 is read mén and means “rouge”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫞩",
+    "key": "𫞩"
+   }
+  },
+  {
+   "id": "zh-u2b7fc",
+   "glyph": "𫟼",
+   "traditional": "鐽",
+   "reading": "dá",
+   "vi": {
+    "meaning": "darmstadti",
+    "distractors": ["liềm", "rượu nặng", "phosphoni"],
+    "note": "𫟼 đọc là dá, nghĩa là “darmstadti”."
+   },
+   "en": {
+    "meaning": "darmstadtium",
+    "distractors": ["sickle", "strong wine", "phosphonium"],
+    "note": "𫟼 is read dá and means “darmstadtium”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫟼",
+    "key": "𫟼"
+   }
+  },
+  {
+   "id": "zh-u2b806",
+   "glyph": "𫠆",
+   "traditional": "頍",
+   "reading": "kuǐ",
+   "vi": {
+    "meaning": "ngẩng đầu",
+    "distractors": ["hâm nóng", "nhóm lửa", "một loài cá"],
+    "note": "𫠆 đọc là kuǐ, nghĩa là “ngẩng đầu”."
+   },
+   "en": {
+    "meaning": "to raise one's head",
+    "distractors": ["to warm up food", "to make a fire", "a kind of fish"],
+    "note": "𫠆 is read kuǐ and means “to raise one's head”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫠆",
+    "key": "𫠆"
+   }
+  },
+  {
+   "id": "zh-u2b81c",
+   "glyph": "𫠜",
+   "traditional": "齯",
+   "reading": "ní",
+   "vi": {
+    "meaning": "răng mọc lúc già",
+    "distractors": ["dao thái cỏ", "dáng đầu ung dung", "thanh chắn giữa cửa"],
+    "note": "𫠜 đọc là ní, nghĩa là “răng mọc lúc già”."
+   },
+   "en": {
+    "meaning": "old-age teeth",
+    "distractors": ["fodder chopper", "graceful head carriage", "door divider"],
+    "note": "𫠜 is read ní and means “old-age teeth”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫠜",
+    "key": "𫠜"
+   }
+  },
+  {
+   "id": "zh-u2b8b8",
+   "glyph": "𫢸",
+   "traditional": "僤",
+   "reading": "dàn",
+   "vi": {
+    "meaning": "nghiêm trọng",
+    "distractors": ["vạm vỡ", "đỏ sẫm", "sắc"],
+    "note": "𫢸 đọc là dàn, nghĩa là “nghiêm trọng”."
+   },
+   "en": {
+    "meaning": "severe",
+    "distractors": ["sturdy", "dark red", "sharp"],
+    "note": "𫢸 is read dàn and means “severe”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫢸",
+    "key": "𫢸"
+   }
+  },
+  {
+   "id": "zh-u2bb83",
+   "glyph": "𫮃",
+   "traditional": "墠",
+   "reading": "shàn",
+   "vi": {
+    "meaning": "nền tế lễ",
+    "distractors": ["đòn ách", "dụng cụ", "vành bánh xe"],
+    "note": "𫮃 đọc là shàn, nghĩa là “nền tế lễ”."
+   },
+   "en": {
+    "meaning": "sacrificial ground",
+    "distractors": ["yoke crossbar", "utensil", "wheel rim"],
+    "note": "𫮃 is read shàn and means “sacrificial ground”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫮃",
+    "key": "𫮃"
+   }
+  },
+  {
+   "id": "zh-u2bdf7",
+   "glyph": "𫷷",
+   "traditional": "廞",
+   "reading": "xīn",
+   "vi": {
+    "meaning": "sắp xếp",
+    "distractors": ["cắn", "khoe khoang", "dừng"],
+    "note": "𫷷 đọc là xīn, nghĩa là “sắp xếp”."
+   },
+   "en": {
+    "meaning": "to arrange",
+    "distractors": ["to bite", "to boast", "to stop"],
+    "note": "𫷷 is read xīn and means “to arrange”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫷷",
+    "key": "𫷷"
+   }
+  },
+  {
+   "id": "zh-u2be29",
+   "glyph": "𫸩",
+   "traditional": "彄",
+   "reading": "kōu",
+   "vi": {
+    "meaning": "khấc cung",
+    "distractors": ["cá da trơn", "cá bống đục", "đám đông"],
+    "note": "𫸩 đọc là kōu, nghĩa là “khấc cung”."
+   },
+   "en": {
+    "meaning": "bow nock",
+    "distractors": ["catfish", "gudgeon", "large crowd"],
+    "note": "𫸩 is read kōu and means “bow nock”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𫸩",
+    "key": "𫸩"
+   }
+  },
+  {
+   "id": "zh-u2c029",
+   "glyph": "𬀩",
+   "traditional": "暐",
+   "reading": "wěi",
+   "vi": {
+    "meaning": "nắng chói",
+    "distractors": ["dây", "rượu nặng", "nón tre"],
+    "note": "𬀩 đọc là wěi, nghĩa là “nắng chói”."
+   },
+   "en": {
+    "meaning": "bright sunshine",
+    "distractors": ["cord", "strong wine", "bamboo hat"],
+    "note": "𬀩 is read wěi and means “bright sunshine”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬀩",
+    "key": "𬀩"
+   }
+  },
+  {
+   "id": "zh-u2c02a",
+   "glyph": "𬀪",
+   "traditional": "晛",
+   "reading": "xiàn",
+   "vi": {
+    "meaning": "ló ra",
+    "distractors": ["cắn", "khoe khoang", "dừng"],
+    "note": "𬀪 đọc là xiàn, nghĩa là “ló ra”."
+   },
+   "en": {
+    "meaning": "to appear",
+    "distractors": ["to bite", "to boast", "to stop"],
+    "note": "𬀪 is read xiàn and means “to appear”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬀪",
+    "key": "𬀪"
+   }
+  },
+  {
+   "id": "zh-u2c1d5",
+   "glyph": "𬇕",
+   "traditional": "澫",
+   "reading": "màn",
+   "vi": {
+    "meaning": "tràn",
+    "distractors": ["sắp xếp", "cắn", "khoe khoang"],
+    "note": "𬇕 đọc là màn, nghĩa là “tràn”."
+   },
+   "en": {
+    "meaning": "to overflow",
+    "distractors": ["to arrange", "to bite", "to boast"],
+    "note": "𬇕 is read màn and means “to overflow”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬇕",
+    "key": "𬇕"
+   }
+  },
+  {
+   "id": "zh-u2c27c",
+   "glyph": "𬉼",
+   "traditional": "熰",
+   "reading": "ǒu",
+   "vi": {
+    "meaning": "khói dày",
+    "distractors": ["ngựa hồng", "vành bánh xe", "gương lấy lửa"],
+    "note": "𬉼 đọc là ǒu, nghĩa là “khói dày”. Chữ này còn có âm đọc khác: ōu."
+   },
+   "en": {
+    "meaning": "thick smoke",
+    "distractors": ["chestnut horse", "wheel rim", "burning mirror"],
+    "note": "𬉼 is read ǒu and means “thick smoke”. It also has other readings: ōu."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬉼",
+    "key": "𬉼"
+   }
+  },
+  {
+   "id": "zh-u2c288",
+   "glyph": "𬊈",
+   "traditional": "燖",
+   "reading": "xún",
+   "vi": {
+    "meaning": "hâm nóng",
+    "distractors": ["ngẩng đầu", "nhóm lửa", "một loại ngựa"],
+    "note": "𬊈 đọc là xún, nghĩa là “hâm nóng”."
+   },
+   "en": {
+    "meaning": "to warm up food",
+    "distractors": ["to raise one's head", "to make a fire", "a kind of horse"],
+    "note": "𬊈 is read xún and means “to warm up food”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬊈",
+    "key": "𬊈"
+   }
+  },
+  {
+   "id": "zh-u2c2a4",
+   "glyph": "𬊤",
+   "traditional": "燀",
+   "reading": "chǎn",
+   "vi": {
+    "meaning": "nhóm lửa",
+    "distractors": ["hâm nóng", "ngẩng đầu", "một loại ngựa"],
+    "note": "𬊤 đọc là chǎn, nghĩa là “nhóm lửa”."
+   },
+   "en": {
+    "meaning": "to make a fire",
+    "distractors": ["to warm up food", "to raise one's head", "a kind of horse"],
+    "note": "𬊤 is read chǎn and means “to make a fire”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬊤",
+    "key": "𬊤"
+   }
+  },
+  {
+   "id": "zh-u2c488",
+   "glyph": "𬒈",
+   "traditional": "礐",
+   "reading": "què",
+   "vi": {
+    "meaning": "tảng đá",
+    "distractors": ["ngựa hồng", "cháo đặc", "nền tế lễ"],
+    "note": "𬒈 đọc là què, nghĩa là “tảng đá”. Chữ này còn có âm đọc khác: hú."
+   },
+   "en": {
+    "meaning": "boulder",
+    "distractors": ["chestnut horse", "thick porridge", "sacrificial ground"],
+    "note": "𬒈 is read què and means “boulder”. It also has other readings: hú."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬒈",
+    "key": "𬒈"
+   }
+  },
+  {
+   "id": "zh-u2c542",
+   "glyph": "𬕂",
+   "traditional": "篢",
+   "reading": "gōng",
+   "vi": {
+    "meaning": "nón tre",
+    "distractors": ["vanadi", "chân thành", "darmstadti"],
+    "note": "𬕂 đọc là gōng, nghĩa là “nón tre”."
+   },
+   "en": {
+    "meaning": "bamboo hat",
+    "distractors": ["vanadium", "sincerity", "darmstadtium"],
+    "note": "𬕂 is read gōng and means “bamboo hat”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬕂",
+    "key": "𬕂"
+   }
+  },
+  {
+   "id": "zh-u2c613",
+   "glyph": "𬘓",
+   "traditional": "紃",
+   "reading": "xún",
+   "vi": {
+    "meaning": "dây lụa",
+    "distractors": ["ngựa chân trắng", "cổng trong", "dụng cụ"],
+    "note": "𬘓 đọc là xún, nghĩa là “dây lụa”."
+   },
+   "en": {
+    "meaning": "silk cord",
+    "distractors": ["white-legged horse", "inner gate", "utensil"],
+    "note": "𬘓 is read xún and means “silk cord”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬘓",
+    "key": "𬘓"
+   }
+  },
+  {
+   "id": "zh-u2c618",
+   "glyph": "𬘘",
+   "traditional": "紞",
+   "reading": "dǎn",
+   "vi": {
+    "meaning": "tua lụa",
+    "distractors": ["gương lấy lửa", "đám đông", "rau bợ"],
+    "note": "𬘘 đọc là dǎn, nghĩa là “tua lụa”."
+   },
+   "en": {
+    "meaning": "silk fringe",
+    "distractors": ["burning mirror", "large crowd", "water clover"],
+    "note": "𬘘 is read dǎn and means “silk fringe”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬘘",
+    "key": "𬘘"
+   }
+  },
+  {
+   "id": "zh-u2c62c",
+   "glyph": "𬘬",
+   "traditional": "綪",
+   "reading": "qiàn",
+   "vi": {
+    "meaning": "đỏ sẫm",
+    "distractors": ["nghiêm trọng", "dài", "bay lượn"],
+    "note": "𬘬 đọc là qiàn, nghĩa là “đỏ sẫm”."
+   },
+   "en": {
+    "meaning": "dark red",
+    "distractors": ["severe", "long", "soaring"],
+    "note": "𬘬 is read qiàn and means “dark red”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬘬",
+    "key": "𬘬"
+   }
+  },
+  {
+   "id": "zh-u2c62d",
+   "glyph": "𬘭",
+   "traditional": "綝",
+   "reading": "chēn",
+   "vi": {
+    "meaning": "dừng",
+    "distractors": ["khoe khoang", "ló ra", "cắn"],
+    "note": "𬘭 đọc là chēn, nghĩa là “dừng”."
+   },
+   "en": {
+    "meaning": "to stop",
+    "distractors": ["to boast", "to appear", "to bite"],
+    "note": "𬘭 is read chēn and means “to stop”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬘭",
+    "key": "𬘭"
+   }
+  },
+  {
+   "id": "zh-u2c642",
+   "glyph": "𬙂",
+   "traditional": "縯",
+   "reading": "yǐn",
+   "vi": {
+    "meaning": "dài",
+    "distractors": ["nghiêm trọng", "sắc", "vạm vỡ"],
+    "note": "𬙂 đọc là yǐn, nghĩa là “dài”."
+   },
+   "en": {
+    "meaning": "long",
+    "distractors": ["severe", "sharp", "sturdy"],
+    "note": "𬙂 is read yǐn and means “long”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬙂",
+    "key": "𬙂"
+   }
+  },
+  {
+   "id": "zh-u2c64a",
+   "glyph": "𬙊",
+   "traditional": "纆",
+   "reading": "mò",
+   "vi": {
+    "meaning": "dây",
+    "distractors": ["khói dày", "đám đông", "rượu nặng"],
+    "note": "𬙊 đọc là mò, nghĩa là “dây”."
+   },
+   "en": {
+    "meaning": "cord",
+    "distractors": ["thick smoke", "large crowd", "strong wine"],
+    "note": "𬙊 is read mò and means “cord”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬙊",
+    "key": "𬙊"
+   }
+  },
+  {
+   "id": "zh-u2c64b",
+   "glyph": "𬙋",
+   "traditional": "纕",
+   "reading": "xiāng",
+   "vi": {
+    "meaning": "dây buộc tay áo",
+    "distractors": ["vành bánh xe", "dao thái cỏ", "dáng đầu ung dung"],
+    "note": "𬙋 đọc là xiāng, nghĩa là “dây buộc tay áo”."
+   },
+   "en": {
+    "meaning": "sleeve cord",
+    "distractors": ["wheel rim", "fodder chopper", "graceful head carriage"],
+    "note": "𬙋 is read xiāng and means “sleeve cord”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬙋",
+    "key": "𬙋"
+   }
+  },
+  {
+   "id": "zh-u2c79f",
+   "glyph": "𬞟",
+   "traditional": "蘋",
+   "reading": "pín",
+   "vi": {
+    "meaning": "rau bợ",
+    "distractors": ["chốt đòn ngang", "dao thái cỏ", "cá tuế"],
+    "note": "𬞟 đọc là pín, nghĩa là “rau bợ”."
+   },
+   "en": {
+    "meaning": "water clover",
+    "distractors": ["crossbar clamp", "fodder chopper", "minnow"],
+    "note": "𬞟 is read pín and means “water clover”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬞟",
+    "key": "𬞟"
+   }
+  },
+  {
+   "id": "zh-u2c8d9",
+   "glyph": "𬣙",
+   "traditional": "訏",
+   "reading": "xū",
+   "vi": {
+    "meaning": "khoe khoang",
+    "distractors": ["sắp xếp", "xem xét", "dừng"],
+    "note": "𬣙 đọc là xū, nghĩa là “khoe khoang”."
+   },
+   "en": {
+    "meaning": "to boast",
+    "distractors": ["to arrange", "to examine", "to stop"],
+    "note": "𬣙 is read xū and means “to boast”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬣙",
+    "key": "𬣙"
+   }
+  },
+  {
+   "id": "zh-u2c90a",
+   "glyph": "𬤊",
+   "traditional": "諟",
+   "reading": "shì",
+   "vi": {
+    "meaning": "xem xét",
+    "distractors": ["tràn", "ló ra", "dừng"],
+    "note": "𬤊 đọc là shì, nghĩa là “xem xét”."
+   },
+   "en": {
+    "meaning": "to examine",
+    "distractors": ["to overflow", "to appear", "to stop"],
+    "note": "𬤊 is read shì and means “to examine”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬤊",
+    "key": "𬤊"
+   }
+  },
+  {
+   "id": "zh-u2ca02",
+   "glyph": "𬨂",
+   "traditional": "軝",
+   "reading": "qí",
+   "vi": {
+    "meaning": "đầu trục xe",
+    "distractors": ["dây buộc tay áo", "cá mòi cờ", "ngựa chân trắng"],
+    "note": "𬨂 đọc là qí, nghĩa là “đầu trục xe”."
+   },
+   "en": {
+    "meaning": "axle end",
+    "distractors": ["sleeve cord", "gizzard shad", "white-legged horse"],
+    "note": "𬨂 is read qí and means “axle end”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬨂",
+    "key": "𬨂"
+   }
+  },
+  {
+   "id": "zh-u2ca0e",
+   "glyph": "𬨎",
+   "traditional": "輶",
+   "reading": "yóu",
+   "vi": {
+    "meaning": "xe nhẹ",
+    "distractors": ["cháo đặc", "liềm", "tua lụa"],
+    "note": "𬨎 đọc là yóu, nghĩa là “xe nhẹ”."
+   },
+   "en": {
+    "meaning": "light carriage",
+    "distractors": ["thick porridge", "sickle", "silk fringe"],
+    "note": "𬨎 is read yóu and means “light carriage”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬨎",
+    "key": "𬨎"
+   }
+  },
+  {
+   "id": "zh-u2caa9",
+   "glyph": "𬪩",
+   "traditional": "醲",
+   "reading": "nóng",
+   "vi": {
+    "meaning": "rượu nặng",
+    "distractors": ["cổng trong", "cá da trơn", "tảng đá"],
+    "note": "𬪩 đọc là nóng, nghĩa là “rượu nặng”."
+   },
+   "en": {
+    "meaning": "strong wine",
+    "distractors": ["inner gate", "catfish", "boulder"],
+    "note": "𬪩 is read nóng and means “strong wine”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬪩",
+    "key": "𬪩"
+   }
+  },
+  {
+   "id": "zh-u2cb2d",
+   "glyph": "𬬭",
+   "traditional": "錀",
+   "reading": "lún",
+   "vi": {
+    "meaning": "roentgeni",
+    "distractors": ["darmstadti", "rượu nặng", "trống đồng"],
+    "note": "𬬭 đọc là lún, nghĩa là “roentgeni”."
+   },
+   "en": {
+    "meaning": "roentgenium",
+    "distractors": ["darmstadtium", "strong wine", "copper drum"],
+    "note": "𬬭 is read lún and means “roentgenium”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬬭",
+    "key": "𬬭"
+   }
+  },
+  {
+   "id": "zh-u2cb2e",
+   "glyph": "𬬮",
+   "traditional": "鋹",
+   "reading": "chǎng",
+   "vi": {
+    "meaning": "sắc",
+    "distractors": ["vạm vỡ", "nghiêm trọng", "đẹp"],
+    "note": "𬬮 đọc là chǎng, nghĩa là “sắc”."
+   },
+   "en": {
+    "meaning": "sharp",
+    "distractors": ["sturdy", "severe", "beautiful"],
+    "note": "𬬮 is read chǎng and means “sharp”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬬮",
+    "key": "𬬮"
+   }
+  },
+  {
+   "id": "zh-u2cb38",
+   "glyph": "𬬸",
+   "traditional": "鉥",
+   "reading": "shù",
+   "vi": {
+    "meaning": "acmit",
+    "distractors": ["nắng chói", "cá cam", "roentgeni"],
+    "note": "𬬸 đọc là shù, nghĩa là “acmit”."
+   },
+   "en": {
+    "meaning": "acmite",
+    "distractors": ["bright sunshine", "yellowtail", "roentgenium"],
+    "note": "𬬸 is read shù and means “acmite”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬬸",
+    "key": "𬬸"
+   }
+  },
+  {
+   "id": "zh-u2cb3b",
+   "glyph": "𬬻",
+   "traditional": "鑪",
+   "reading": "lú",
+   "vi": {
+    "meaning": "rutherfordi",
+    "distractors": ["xe nhẹ", "roentgeni", "khói dày"],
+    "note": "𬬻 đọc là lú, nghĩa là “rutherfordi”."
+   },
+   "en": {
+    "meaning": "rutherfordium",
+    "distractors": ["light carriage", "roentgenium", "thick smoke"],
+    "note": "𬬻 is read lú and means “rutherfordium”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬬻",
+    "key": "𬬻"
+   }
+  },
+  {
+   "id": "zh-u2cb3f",
+   "glyph": "𬬿",
+   "traditional": "鉊",
+   "reading": "zhāo",
+   "vi": {
+    "meaning": "liềm",
+    "distractors": ["phosphoni", "nón tre", "xẻng"],
+    "note": "𬬿 đọc là zhāo, nghĩa là “liềm”."
+   },
+   "en": {
+    "meaning": "sickle",
+    "distractors": ["phosphonium", "bamboo hat", "shovel"],
+    "note": "𬬿 is read zhāo and means “sickle”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬬿",
+    "key": "𬬿"
+   }
+  },
+  {
+   "id": "zh-u2cb4e",
+   "glyph": "𬭎",
+   "traditional": "鋐",
+   "reading": "hóng",
+   "vi": {
+    "meaning": "dụng cụ",
+    "distractors": ["chốt đòn ngang", "cá mòi cờ", "ngựa hồng"],
+    "note": "𬭎 đọc là hóng, nghĩa là “dụng cụ”."
+   },
+   "en": {
+    "meaning": "utensil",
+    "distractors": ["crossbar clamp", "gizzard shad", "chestnut horse"],
+    "note": "𬭎 is read hóng and means “utensil”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬭎",
+    "key": "𬭎"
+   }
+  },
+  {
+   "id": "zh-u2cb5a",
+   "glyph": "𬭚",
+   "traditional": "錞",
+   "reading": "chún",
+   "vi": {
+    "meaning": "trống đồng",
+    "distractors": ["cháo đặc", "rau bợ", "tảng đá"],
+    "note": "𬭚 đọc là chún, nghĩa là “trống đồng”."
+   },
+   "en": {
+    "meaning": "copper drum",
+    "distractors": ["thick porridge", "water clover", "boulder"],
+    "note": "𬭚 is read chún and means “copper drum”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬭚",
+    "key": "𬭚"
+   }
+  },
+  {
+   "id": "zh-u2cb64",
+   "glyph": "𬭤",
+   "traditional": "鍭",
+   "reading": "hóu",
+   "vi": {
+    "meaning": "mũi tên kim loại",
+    "distractors": ["gương lấy lửa", "cá mòi cờ", "răng mọc lúc già"],
+    "note": "𬭤 đọc là hóu, nghĩa là “mũi tên kim loại”."
+   },
+   "en": {
+    "meaning": "metal arrowhead",
+    "distractors": ["burning mirror", "gizzard shad", "old-age teeth"],
+    "note": "𬭤 is read hóu and means “metal arrowhead”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬭤",
+    "key": "𬭤"
+   }
+  },
+  {
+   "id": "zh-u2cb69",
+   "glyph": "𬭩",
+   "traditional": "鎓",
+   "reading": "wēng",
+   "vi": {
+    "meaning": "xẻng",
+    "distractors": ["cầu vồng", "chân thành", "nón tre"],
+    "note": "𬭩 đọc là wēng, nghĩa là “xẻng”."
+   },
+   "en": {
+    "meaning": "shovel",
+    "distractors": ["rainbow", "sincerity", "bamboo hat"],
+    "note": "𬭩 is read wēng and means “shovel”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬭩",
+    "key": "𬭩"
+   }
+  },
+  {
+   "id": "zh-u2cb78",
+   "glyph": "𬭸",
+   "traditional": "鏻",
+   "reading": "lín",
+   "vi": {
+    "meaning": "phosphoni",
+    "distractors": ["gà nước", "cuốc", "cầu vồng"],
+    "note": "𬭸 đọc là lín, nghĩa là “phosphoni”."
+   },
+   "en": {
+    "meaning": "phosphonium",
+    "distractors": ["moorhen", "hoe", "rainbow"],
+    "note": "𬭸 is read lín and means “phosphonium”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬭸",
+    "key": "𬭸"
+   }
+  },
+  {
+   "id": "zh-u2cb7c",
+   "glyph": "𬭼",
+   "traditional": "鐩",
+   "reading": "suì",
+   "vi": {
+    "meaning": "gương lấy lửa",
+    "distractors": ["dáng đầu ung dung", "mũi tên kim loại", "đầu trục xe"],
+    "note": "𬭼 đọc là suì, nghĩa là “gương lấy lửa”."
+   },
+   "en": {
+    "meaning": "burning mirror",
+    "distractors": ["graceful head carriage", "metal arrowhead", "axle end"],
+    "note": "𬭼 is read suì and means “burning mirror”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬭼",
+    "key": "𬭼"
+   }
+  },
+  {
+   "id": "zh-u2cbb1",
+   "glyph": "𬮱",
+   "traditional": "闉",
+   "reading": "yīn",
+   "vi": {
+    "meaning": "cổng trong",
+    "distractors": ["xe nhẹ", "nền tế lễ", "đòn ách"],
+    "note": "𬮱 đọc là yīn, nghĩa là “cổng trong”."
+   },
+   "en": {
+    "meaning": "inner gate",
+    "distractors": ["light carriage", "sacrificial ground", "yoke crossbar"],
+    "note": "𬮱 is read yīn and means “inner gate”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬮱",
+    "key": "𬮱"
+   }
+  },
+  {
+   "id": "zh-u2cbc0",
+   "glyph": "𬯀",
+   "traditional": "隮",
+   "reading": "jī",
+   "vi": {
+    "meaning": "cầu vồng",
+    "distractors": ["khấc cung", "trống đồng", "tảng đá"],
+    "note": "𬯀 đọc là jī, nghĩa là “cầu vồng”."
+   },
+   "en": {
+    "meaning": "rainbow",
+    "distractors": ["bow nock", "copper drum", "boulder"],
+    "note": "𬯀 is read jī and means “rainbow”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬯀",
+    "key": "𬯀"
+   }
+  },
+  {
+   "id": "zh-u2cc56",
+   "glyph": "𬱖",
+   "traditional": "頔",
+   "reading": "dí",
+   "vi": {
+    "meaning": "đẹp",
+    "distractors": ["đỏ sẫm", "dài", "thông minh"],
+    "note": "𬱖 đọc là dí, nghĩa là “đẹp”."
+   },
+   "en": {
+    "meaning": "beautiful",
+    "distractors": ["dark red", "long", "clever"],
+    "note": "𬱖 is read dí and means “beautiful”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬱖",
+    "key": "𬱖"
+   }
+  },
+  {
+   "id": "zh-u2cc5f",
+   "glyph": "𬱟",
+   "traditional": "頠",
+   "reading": "wěi",
+   "vi": {
+    "meaning": "dáng đầu ung dung",
+    "distractors": ["răng mọc lúc già", "ngựa chân trắng", "gương lấy lửa"],
+    "note": "𬱟 đọc là wěi, nghĩa là “dáng đầu ung dung”."
+   },
+   "en": {
+    "meaning": "graceful head carriage",
+    "distractors": ["old-age teeth", "white-legged horse", "burning mirror"],
+    "note": "𬱟 is read wěi and means “graceful head carriage”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬱟",
+    "key": "𬱟"
+   }
+  },
+  {
+   "id": "zh-u2ccf5",
+   "glyph": "𬳵",
+   "traditional": "駓",
+   "reading": "pī",
+   "vi": {
+    "meaning": "một loại ngựa",
+    "distractors": ["dáng đầu ung dung", "một loài cá", "tiếng xúc đất"],
+    "note": "𬳵 đọc là pī, nghĩa là “một loại ngựa”."
+   },
+   "en": {
+    "meaning": "a kind of horse",
+    "distractors": ["graceful head carriage", "a kind of fish", "sound of shoveling"],
+    "note": "𬳵 is read pī and means “a kind of horse”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬳵",
+    "key": "𬳵"
+   }
+  },
+  {
+   "id": "zh-u2ccf6",
+   "glyph": "𬳶",
+   "traditional": "駉",
+   "reading": "jiōng",
+   "vi": {
+    "meaning": "vạm vỡ",
+    "distractors": ["nghiêm trọng", "sắc", "đỏ sẫm"],
+    "note": "𬳶 đọc là jiōng, nghĩa là “vạm vỡ”."
+   },
+   "en": {
+    "meaning": "sturdy",
+    "distractors": ["severe", "sharp", "dark red"],
+    "note": "𬳶 is read jiōng and means “sturdy”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬳶",
+    "key": "𬳶"
+   }
+  },
+  {
+   "id": "zh-u2ccfd",
+   "glyph": "𬳽",
+   "traditional": "駪",
+   "reading": "shēn",
+   "vi": {
+    "meaning": "đám đông",
+    "distractors": ["khấc cung", "xe nhẹ", "gương lấy lửa"],
+    "note": "𬳽 đọc là shēn, nghĩa là “đám đông”."
+   },
+   "en": {
+    "meaning": "large crowd",
+    "distractors": ["bow nock", "light carriage", "burning mirror"],
+    "note": "𬳽 is read shēn and means “large crowd”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬳽",
+    "key": "𬳽"
+   }
+  },
+  {
+   "id": "zh-u2cd8b",
+   "glyph": "𬶋",
+   "traditional": "鮈",
+   "reading": "jū",
+   "vi": {
+    "meaning": "cá bống đục",
+    "distractors": ["chốt đòn ngang", "rượu nặng", "gương lấy lửa"],
+    "note": "𬶋 đọc là jū, nghĩa là “cá bống đục”."
+   },
+   "en": {
+    "meaning": "gudgeon",
+    "distractors": ["crossbar clamp", "strong wine", "burning mirror"],
+    "note": "𬶋 is read jū and means “gudgeon”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬶋",
+    "key": "𬶋"
+   }
+  },
+  {
+   "id": "zh-u2cd8d",
+   "glyph": "𬶍",
+   "traditional": "鮀",
+   "reading": "tuó",
+   "vi": {
+    "meaning": "cá da trơn",
+    "distractors": ["tua lụa", "cầu vồng", "nền tế lễ"],
+    "note": "𬶍 đọc là tuó, nghĩa là “cá da trơn”."
+   },
+   "en": {
+    "meaning": "catfish",
+    "distractors": ["silk fringe", "rainbow", "sacrificial ground"],
+    "note": "𬶍 is read tuó and means “catfish”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬶍",
+    "key": "𬶍"
+   }
+  },
+  {
+   "id": "zh-u2cd8f",
+   "glyph": "𬶏",
+   "traditional": "鮠",
+   "reading": "wéi",
+   "vi": {
+    "meaning": "một loài cá cháy",
+    "distractors": ["một loại ngựa", "dáng đầu ung dung", "mui xe bằng da"],
+    "note": "𬶏 đọc là wéi, nghĩa là “một loài cá cháy”."
+   },
+   "en": {
+    "meaning": "a kind of shad",
+    "distractors": ["a kind of horse", "graceful head carriage", "leather cart top"],
+    "note": "𬶏 is read wéi and means “a kind of shad”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬶏",
+    "key": "𬶏"
+   }
+  },
+  {
+   "id": "zh-u2cdad",
+   "glyph": "𬶭",
+   "traditional": "鰶",
+   "reading": "jì",
+   "vi": {
+    "meaning": "cá mòi cờ",
+    "distractors": ["dáng đầu ung dung", "thanh chắn giữa cửa", "nền tế lễ"],
+    "note": "𬶭 đọc là jì, nghĩa là “cá mòi cờ”."
+   },
+   "en": {
+    "meaning": "gizzard shad",
+    "distractors": ["graceful head carriage", "door divider", "sacrificial ground"],
+    "note": "𬶭 is read jì and means “gizzard shad”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬶭",
+    "key": "𬶭"
+   }
+  },
+  {
+   "id": "zh-u2ce23",
+   "glyph": "𬸣",
+   "traditional": "鶱",
+   "reading": "xiān",
+   "vi": {
+    "meaning": "bay lượn",
+    "distractors": ["nghiêm trọng", "vạm vỡ", "đẹp"],
+    "note": "𬸣 đọc là xiān, nghĩa là “bay lượn”."
+   },
+   "en": {
+    "meaning": "soaring",
+    "distractors": ["severe", "sturdy", "beautiful"],
+    "note": "𬸣 is read xiān and means “soaring”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬸣",
+    "key": "𬸣"
+   }
+  },
+  {
+   "id": "zh-u2ce2a",
+   "glyph": "𬸪",
+   "traditional": "鷭",
+   "reading": "fán",
+   "vi": {
+    "meaning": "gà nước",
+    "distractors": ["liềm", "vanadi", "cá cam"],
+    "note": "𬸪 đọc là fán, nghĩa là “gà nước”."
+   },
+   "en": {
+    "meaning": "moorhen",
+    "distractors": ["sickle", "vanadium", "yellowtail"],
+    "note": "𬸪 is read fán and means “moorhen”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬸪",
+    "key": "𬸪"
+   }
+  },
+  {
+   "id": "zh-u2ce88",
+   "glyph": "𬺈",
+   "traditional": "齮",
+   "reading": "yǐ",
+   "vi": {
+    "meaning": "cắn",
+    "distractors": ["tràn", "xúi giục", "khoe khoang"],
+    "note": "𬺈 đọc là yǐ, nghĩa là “cắn”."
+   },
+   "en": {
+    "meaning": "to bite",
+    "distractors": ["to overflow", "to induce", "to boast"],
+    "note": "𬺈 is read yǐ and means “to bite”."
+   },
+   "source": {
+    "url": "https://www.mdbg.net/chinese/dictionary?wdqb=𬺈",
+    "key": "𬺈"
+   }
+  }
+ ]
+}

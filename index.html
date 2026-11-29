@@ -19,6 +19,13 @@
           <button type="button" data-deck="tieng-trung" aria-pressed="true">Tiếng Trung</button>
           <button type="button" data-deck="chu-nom" aria-pressed="false">Chữ Nôm</button>
         </div>
+        <div class="pill small langs" role="group" aria-label="Chọn ngôn ngữ" data-i18n-label="chooseLang">
+          <button type="button" data-lang-choice="vi" aria-pressed="true" lang="vi" title="Tiếng Việt">VN</button>
+          <button type="button" data-lang-choice="en" aria-pressed="false" lang="en" title="English">EN</button>
+        </div>
+      </div>
+      <div class="bar">
+        <select id="level" class="level" aria-label="Chọn cấp độ" data-i18n-label="chooseLevel" hidden></select>
         <p class="progress" id="progress">Câu 1/10</p>
       </div>
       <div class="bar bar-settings">
@@ -26,10 +33,6 @@
           <button type="button" data-script="simp" aria-pressed="true">Giản thể</button>
           <button type="button" data-script="trad" aria-pressed="false">Phồn thể</button>
           <button type="button" data-script="both" aria-pressed="false">Cả hai</button>
-        </div>
-        <div class="pill small langs" role="group" aria-label="Chọn ngôn ngữ" data-i18n-label="chooseLang">
-          <button type="button" data-lang-choice="vi" aria-pressed="true" lang="vi" title="Tiếng Việt">VN</button>
-          <button type="button" data-lang-choice="en" aria-pressed="false" lang="en" title="English">EN</button>
         </div>
       </div>
     </header>
@@ -50,39 +53,55 @@
 
     <div data-lang="vi" lang="vi">
     <section>
-      <h3>Bộ Tiếng Trung</h3>
+      <h3>Bộ Tiếng Trung (khởi đầu)</h3>
       <p>Chữ giản thể, chữ phồn thể và pinyin lấy từ <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener noreferrer">CC-CEDICT</a> (bản phát hành ngày 29/11/2026), © những người đóng góp cho CC-CEDICT, do MDBG phát hành theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</p>
-      <p>Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; nghĩa tiếng Việt và tiếng Anh, các đáp án gây nhiễu và lời giải thích là bản dịch và biên soạn dựa trên định nghĩa tiếng Anh của CC-CEDICT. Bộ thẻ <a href="data/tieng-trung.json">data/tieng-trung.json</a> được phát hành lại theo CC BY-SA 4.0.</p>
+      <p>Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; nghĩa tiếng Việt và tiếng Anh, các đáp án gây nhiễu và lời giải thích là bản dịch và biên soạn dựa trên định nghĩa tiếng Anh của CC-CEDICT. Bộ thẻ khởi đầu <a href="data/tieng-trung.json">data/tieng-trung.json</a> được phát hành lại theo CC BY-SA 4.0.</p>
     </section>
 
     <section>
-      <h3>Bộ Chữ Nôm</h3>
+      <h3>Bộ Chữ Nôm (khởi đầu)</h3>
       <p>Mặt chữ và âm Nôm của từng thẻ được đối chiếu với công cụ <a href="https://www.nomfoundation.org/nom-tools/Nom-Lookup-Tool?uiLang=vn" target="_blank" rel="noopener noreferrer">Tra cứu chữ Nôm</a> của Hội Bảo tồn Di sản chữ Nôm (<a href="https://www.nomfoundation.org/" target="_blank" rel="noopener noreferrer">www.nomfoundation.org</a>).</p>
       <p>Tài liệu trên trang của Hội © The Vietnamese Nôm Preservation Foundation, giữ mọi quyền; theo <a href="https://www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=en" target="_blank" rel="noopener noreferrer">điều khoản sử dụng</a> của Hội, chỉ được dùng phi thương mại, kèm ghi chú bản quyền và liên kết về trang của Hội. Nghĩa, đáp án gây nhiễu, ví dụ và lời giải thích trong <a href="data/chu-nom.json">data/chu-nom.json</a> do Học mặt chữ tự biên soạn; ví dụ là cụm từ quốc ngữ hiện đại, không phải trích dẫn văn bản cổ.</p>
     </section>
 
     <section>
+      <h3>Các cấp tạo tự động</h3>
+      <p>Ngoài 20 chữ khởi đầu đã kiểm từng thẻ, các cấp đánh số được tạo tự động và chưa được hiệu đính; lời giải thích của mỗi thẻ có ghi rõ điều này.</p>
+      <p><strong>Tiếng Trung:</strong> mọi chữ đơn có định nghĩa trong CC-CEDICT (CC BY-SA 4.0). Âm đọc, từ ví dụ và thứ tự cấp được chọn theo tần suất từ của <a href="https://github.com/fxsjy/jieba" target="_blank" rel="noopener noreferrer">jieba</a> (MIT). Nghĩa rút gọn và bản dịch tiếng Việt do máy viết; các đáp án gây nhiễu được rút tự động từ những thẻ khác.</p>
+      <p><strong>Chữ Nôm:</strong> cặp chữ – từ và nghĩa tiếng Anh lấy từ <a href="https://en.wiktionary.org/" target="_blank" rel="noopener noreferrer">Wiktionary tiếng Anh</a> © những người đóng góp cho Wiktionary (CC BY-SA 4.0), đọc qua bản trích của <a href="https://kaikki.org/dictionary/Vietnamese/" target="_blank" rel="noopener noreferrer">Kaikki.org</a>. Chỉ giữ những chữ mà âm đọc đó cũng có trong cơ sở dữ liệu <a href="https://www.unicode.org/reports/tr38/" target="_blank" rel="noopener noreferrer">Unihan</a> của Unicode (kVietnamese, Unicode License v3). Thứ tự theo tần suất từ của <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener noreferrer">FrequencyWords</a> (CC BY-SA 4.0). Các cấp này không dùng dữ liệu của Hội Bảo tồn Di sản chữ Nôm.</p>
+      <p>Các tệp trong <code>data/levels/</code> được phát hành lại theo CC BY-SA 4.0.</p>
+    </section>
+
+    <section>
       <h3>Phông chữ</h3>
-      <p>Chữ tiếng Trung: Noto Serif SC, © Adobe, giấy phép <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Chữ Nôm: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, giấy phép <a href="fonts/LICENSE-NomNaTong.txt">MIT</a>. Trang chỉ kèm phần phông đủ cho các chữ trong hai bộ thẻ.</p>
+      <p>Chữ tiếng Trung: Noto Serif SC, © Adobe, giấy phép <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Chữ Nôm: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, giấy phép <a href="fonts/LICENSE-NomNaTong.txt">MIT</a>. Mỗi cấp chỉ kèm phần phông đủ cho các chữ của cấp đó.</p>
     </section>
     </div>
 
     <div data-lang="en" lang="en">
     <section>
-      <h3>Mandarin deck</h3>
+      <h3>Mandarin deck (starter)</h3>
       <p>Simplified and traditional forms and pinyin come from <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener noreferrer">CC-CEDICT</a> (release of 29 November 2026), © CC-CEDICT contributors, published by MDBG under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</p>
       <p>Adaptations by Học mặt chữ: numbered pinyin is converted to tone marks; the Vietnamese and English meanings, the wrong options and the notes are translated and written from CC-CEDICT's English definitions. The deck <a href="data/tieng-trung.json">data/tieng-trung.json</a> is redistributed under CC BY-SA 4.0.</p>
     </section>
 
     <section>
-      <h3>Chữ Nôm deck</h3>
+      <h3>Chữ Nôm deck (starter)</h3>
       <p>Each card's glyph and Nôm reading was checked against the <a href="https://www.nomfoundation.org/nom-tools/Nom-Lookup-Tool?uiLang=en" target="_blank" rel="noopener noreferrer">Nôm Lookup Tool</a> of the Vietnamese Nôm Preservation Foundation (<a href="https://www.nomfoundation.org/" target="_blank" rel="noopener noreferrer">www.nomfoundation.org</a>).</p>
       <p>Materials on the Foundation's site are © The Vietnamese Nôm Preservation Foundation, all rights reserved; under its <a href="https://www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=en" target="_blank" rel="noopener noreferrer">terms of use</a> they may be used non-commercially with a copyright notice and a link back to the Foundation. The meanings, wrong options, examples and notes in <a href="data/chu-nom.json">data/chu-nom.json</a> are original to Học mặt chữ; examples are modern quốc ngữ phrases, not quotations from historical texts.</p>
     </section>
 
     <section>
+      <h3>Generated levels</h3>
+      <p>Apart from the 20 starter characters, which were checked card by card, the numbered levels are generated automatically and unreviewed; each card's note says so.</p>
+      <p><strong>Mandarin:</strong> every single-character entry with a definition in CC-CEDICT (CC BY-SA 4.0). The reading, example word and level order are chosen with word frequencies from <a href="https://github.com/fxsjy/jieba" target="_blank" rel="noopener noreferrer">jieba</a> (MIT). The short glosses and Vietnamese translations are machine-written; wrong options are drawn automatically from other cards.</p>
+      <p><strong>Chữ Nôm:</strong> glyph–word pairs and English glosses come from <a href="https://en.wiktionary.org/" target="_blank" rel="noopener noreferrer">English Wiktionary</a> © Wiktionary contributors (CC BY-SA 4.0), read through the <a href="https://kaikki.org/dictionary/Vietnamese/" target="_blank" rel="noopener noreferrer">Kaikki.org</a> extract. A character is kept only when that reading is also listed in Unicode's <a href="https://www.unicode.org/reports/tr38/" target="_blank" rel="noopener noreferrer">Unihan</a> database (kVietnamese, Unicode License v3). Order uses word frequencies from <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noopener noreferrer">FrequencyWords</a> (CC BY-SA 4.0). These levels do not use the Nôm Foundation's data.</p>
+      <p>The files in <code>data/levels/</code> are redistributed under CC BY-SA 4.0.</p>
+    </section>
+
+    <section>
       <h3>Fonts</h3>
-      <p>Chinese characters: Noto Serif SC, © Adobe, <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Nôm characters: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, <a href="fonts/LICENSE-NomNaTong.txt">MIT</a> license. The page ships only the part of each font needed for the two decks.</p>
+      <p>Chinese characters: Noto Serif SC, © Adobe, <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Nôm characters: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, <a href="fonts/LICENSE-NomNaTong.txt">MIT</a> license. Each level ships only the part of the font its characters need.</p>
     </section>
     </div>
 

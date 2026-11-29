@@ -14,7 +14,9 @@ const play = (round, wrongAt = []) => {
   });
 };
 
-for (const file of ["../data/tieng-trung.json", "../data/chu-nom.json"]) {
+const index = JSON.parse(readFileSync(fileURLToPath(new URL("../data/index.json", import.meta.url)), "utf8"));
+const files = index.decks.flatMap((d) => d.levels.map((l) => `../${l.file}`));
+for (const file of files) {
   const cards = load(file);
   const byId = new Map(cards.map((c) => [c.id, c]));
   const seen = new Set();
@@ -79,4 +81,4 @@ for (const file of ["../data/tieng-trung.json", "../data/chu-nom.json"]) {
   const b = pickCards(cards, s, ROUND_SIZE).map((c) => c.id);
   if (cards.length >= 2 * ROUND_SIZE) assert.equal(new Set([...a, ...b]).size, 2 * ROUND_SIZE);
 }
-console.log("OK: quiz logic");
+console.log(`OK: quiz logic on ${files.length} level files`);

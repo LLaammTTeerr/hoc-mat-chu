@@ -1,13 +1,19 @@
 # Học mặt chữ
 
 A single-page character quiz for Vietnamese-speaking beginners: see one character, pick its
-meaning from four options, then learn how to read it. Two decks: **Tiếng Trung**
-(modern Mandarin, 20 cards) and **Chữ Nôm** (20 cards).
+meaning from four options, then learn how to read it. Two decks, **Tiếng Trung** (modern
+Mandarin) and **Chữ Nôm**, each with:
 
-Two switchers sit under the deck selector: **VN / EN** changes the interface, options and notes
-between Vietnamese (default) and English; **Giản thể / Phồn thể / Cả hai** shows the Mandarin
-deck in simplified (default), traditional, or both scripts. Both choices are remembered in
-`localStorage` and can be changed mid-question without losing progress.
+- a **starter level** of 20 cards, written and checked by hand against the sources;
+- **generated levels** of up to 300 cards (9,070 Mandarin characters in 31 levels,
+  1,186 Nôm characters in 4 levels), built by the scripts in `tools/gen/` and
+  **not reviewed card by card**. Every generated card says so in its note.
+
+Controls under the deck selector: **VN / EN** switches the interface, options and notes between
+Vietnamese (default) and English; the **level** menu picks a level, whose data and font load on
+demand; **Giản thể / Phồn thể / Cả hai** shows the Mandarin deck in simplified (default),
+traditional, or both scripts. Choices are remembered in `localStorage` and can be changed
+mid-question without losing progress.
 
 Plain HTML, CSS and JavaScript modules; no build step, no network needed once served.
 
@@ -36,9 +42,11 @@ set in the repository's Pages settings; DNS is a `CNAME` record `hannom` →
 | `js/quiz.js` | Round logic (shuffle once, grade by option ID, retry) — no DOM |
 | `js/app.js` | Rendering and events |
 | `js/i18n.js` | Interface strings (Vietnamese, English) |
-| `data/tieng-trung.json`, `data/chu-nom.json` | The two decks |
-| `fonts/` | Font subsets covering every deck character, licenses, `coverage.json` |
+| `data/tieng-trung.json`, `data/chu-nom.json` | The two hand-checked starter levels |
+| `data/index.json`, `data/levels/` | Level list and the generated levels |
+| `fonts/`, `fonts/levels/` | One font subset per level, licenses, `coverage.json` |
 | `tools/` | Validation, logic tests, source re-verification, font rebuild |
+| `tools/gen/` | Generators for the numbered levels |
 
 ## Editing a deck
 
@@ -66,17 +74,52 @@ python3 tools/verify_sources.py --cedict path/to/cedict_1_0_ts_utf-8_mdbg.txt --
 
 If a card adds a new Han character, rebuild the font subsets (see `tools/build_fonts.py`).
 
+## Generated levels
+
+The numbered levels are rebuilt from downloaded sources (none are kept in the repository):
+
+```bash
+python3 tools/gen/zh_candidates.py --cedict cedict.txt --jieba dict.txt --out tools/gen/work/zh-candidates.jsonl
+```
+
+```bash
+python3 tools/gen/nom_candidates.py --kaikki kaikki.org-dictionary-Vietnamese.jsonl --unihan Unihan_Readings.txt --freq vi_50k.txt --font NomNaTong-Regular.ttf --out tools/gen/work/nom-candidates.jsonl
+```
+
+```bash
+python3 tools/gen/build_levels.py
+```
+
+Then rebuild the fonts with `tools/build_fonts.py` and run the checks above.
+
+- **Mandarin.** One card per single-character CC-CEDICT headword that has a real definition
+  and is covered by Noto Serif SC. The reading and example word are the ones the most frequent
+  CC-CEDICT words use (frequencies from jieba's `dict.txt`), and characters are ordered by
+  frequency. The short English gloss and its Vietnamese translation were written by a language
+  model from the CC-CEDICT definitions (`tools/gen/TRANSLATE.md` is the brief,
+  `tools/gen/zh-glosses.jsonl` the result) and are unreviewed. Characters whose only sense is
+  vulgar are left out.
+- **Chữ Nôm.** One card per character that English Wiktionary gives as the chữ Nôm form of a
+  one-syllable word, kept only when Unicode's Unihan database (`kVietnamese`) lists the same
+  reading for that character. In Vietnamese the learner picks the word the character writes;
+  in English, its gloss. Ordered by word frequency (FrequencyWords `vi_50k`).
+- **Wrong options** are drawn from other cards of the same level with a seeded shuffle. An
+  option is rejected if its gloss appears in the target's definitions, shares a content word
+  with the answer, or is another known reading of the glyph. This filters obvious overlaps but
+  cannot guarantee that no wrong option is a near-synonym.
+
 ## Sources and reuse terms
 
-**Tiếng Trung deck.** Simplified and traditional forms and pinyin come from
+**Tiếng Trung, all levels.** Simplified and traditional forms and pinyin come from
 [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) (release 2026-11-29),
 © CC-CEDICT contributors, published by MDBG under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adaptations: numbered pinyin
 converted to tone marks; Vietnamese and English meanings, distractors and notes translated and written for
-this project from the English definitions. `data/tieng-trung.json` is redistributed under
-CC BY-SA 4.0.
+this project from the English definitions (by hand for the starter level, by machine for the
+generated levels). `data/tieng-trung.json` and `data/levels/tieng-trung-*.json` are
+redistributed under CC BY-SA 4.0. Ordering uses jieba word frequencies (MIT).
 
-**Chữ Nôm deck.** Each glyph–reading pair was checked against the
+**Chữ Nôm, starter level.** Each glyph–reading pair was checked against the
 [Nôm Lookup Tool](https://www.nomfoundation.org/nom-tools/Nom-Lookup-Tool?uiLang=vn) of the
 Vietnamese Nôm Preservation Foundation (www.nomfoundation.org); every card links to the
 Foundation's entry page for its character. Materials on the Foundation's site are
@@ -85,5 +128,13 @@ Foundation's entry page for its character. Materials on the Foundation's site ar
 non-commercial use with copyright notice and a link back. Meanings, distractors, examples and
 notes are original to this project; examples are modern quốc ngữ phrases, not historical
 quotations.
+
+**Chữ Nôm, generated levels.** Glyph–word pairs and English glosses come from
+[English Wiktionary](https://en.wiktionary.org/) © Wiktionary contributors, CC BY-SA 4.0, read
+through the [Kaikki.org](https://kaikki.org/dictionary/Vietnamese/) extract; readings are
+cross-checked against the Unicode Unihan database (`kVietnamese`, Unicode License v3); order
+uses [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0). These
+levels do not use the Nôm Foundation's data. `data/levels/chu-nom-*.json` are redistributed
+under CC BY-SA 4.0.
 
 **Fonts.** See `fonts/README.md` (Noto Serif SC, SIL OFL 1.1; Nom Na Tong, MIT).

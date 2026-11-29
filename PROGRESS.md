@@ -12,10 +12,20 @@
   text and traditional example forms added to the decks, fonts rebuilt, checks and browser
   pass re-run.
 
+- Deck expansion: 9,070 generated Mandarin cards in 31 levels (all CC-CEDICT single characters
+  with a definition and font coverage; 55 dropped for failed gloss checks, 12 as vulgar, 2 for
+  lack of fair wrong options, 49 for no glyph in Noto Serif SC) and 1,186 generated Chữ Nôm
+  cards in 4 levels (Wiktionary via Kaikki, confirmed by Unihan kVietnamese). Level selector,
+  `data/index.json`, on-demand level data and per-level fonts. Validator, logic tests and
+  browser pass re-run on all 37 level files.
+
 ## Running
 - Nothing.
 
 ## Next
-- Pushed to github.com/LLaammTTeerr/hoc-mat-chu; `main` deploys to GitHub Pages on every push
-  (custom domain hannom.lamter.cc). Later changes: work on a branch, then merge to `main` to deploy.
-- Optional: more cards per deck (verified alternates: 𩯀 tóc, 㙁 muối, 𩚵 cơm, 𩄲 mây; 风, 云, 鸡, 猪, 海, 河, 石, 耳).
+- Branch `feat/hoc-mat-chu` holds the expansion; `main` (deployed at https://hannom.lamter.cc,
+  HTTPS enforced) is still the 20+20 version until the branch is merged.
+- Source downloads (CC-CEDICT, jieba dict, Unihan, Kaikki, vi_50k, fonts) were in the session
+  scratchpad and are not in the repo; README lists where to get them.
+- Possible follow-ups: review the machine-written glosses level by level; add Wiktionary-only
+  Nôm readings (about 2,800 more pairs, single-source).

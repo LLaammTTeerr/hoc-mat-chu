@@ -1,0 +1,306 @@
+{
+ "decks": [
+  {
+   "id": "tieng-trung",
+   "levels": [
+    {
+     "id": "starter",
+     "file": "data/tieng-trung.json",
+     "font": "fonts/hmc-zh.woff2",
+     "count": 20
+    },
+    {
+     "id": "01",
+     "file": "data/levels/tieng-trung-01.json",
+     "font": "fonts/levels/tieng-trung-01.woff2",
+     "count": 300,
+     "from": 1,
+     "to": 300
+    },
+    {
+     "id": "02",
+     "file": "data/levels/tieng-trung-02.json",
+     "font": "fonts/levels/tieng-trung-02.woff2",
+     "count": 300,
+     "from": 301,
+     "to": 600
+    },
+    {
+     "id": "03",
+     "file": "data/levels/tieng-trung-03.json",
+     "font": "fonts/levels/tieng-trung-03.woff2",
+     "count": 298,
+     "from": 601,
+     "to": 898
+    },
+    {
+     "id": "04",
+     "file": "data/levels/tieng-trung-04.json",
+     "font": "fonts/levels/tieng-trung-04.woff2",
+     "count": 300,
+     "from": 899,
+     "to": 1198
+    },
+    {
+     "id": "05",
+     "file": "data/levels/tieng-trung-05.json",
+     "font": "fonts/levels/tieng-trung-05.woff2",
+     "count": 300,
+     "from": 1199,
+     "to": 1498
+    },
+    {
+     "id": "06",
+     "file": "data/levels/tieng-trung-06.json",
+     "font": "fonts/levels/tieng-trung-06.woff2",
+     "count": 300,
+     "from": 1499,
+     "to": 1798
+    },
+    {
+     "id": "07",
+     "file": "data/levels/tieng-trung-07.json",
+     "font": "fonts/levels/tieng-trung-07.woff2",
+     "count": 300,
+     "from": 1799,
+     "to": 2098
+    },
+    {
+     "id": "08",
+     "file": "data/levels/tieng-trung-08.json",
+     "font": "fonts/levels/tieng-trung-08.woff2",
+     "count": 300,
+     "from": 2099,
+     "to": 2398
+    },
+    {
+     "id": "09",
+     "file": "data/levels/tieng-trung-09.json",
+     "font": "fonts/levels/tieng-trung-09.woff2",
+     "count": 300,
+     "from": 2399,
+     "to": 2698
+    },
+    {
+     "id": "10",
+     "file": "data/levels/tieng-trung-10.json",
+     "font": "fonts/levels/tieng-trung-10.woff2",
+     "count": 300,
+     "from": 2699,
+     "to": 2998
+    },
+    {
+     "id": "11",
+     "file": "data/levels/tieng-trung-11.json",
+     "font": "fonts/levels/tieng-trung-11.woff2",
+     "count": 300,
+     "from": 2999,
+     "to": 3298
+    },
+    {
+     "id": "12",
+     "file": "data/levels/tieng-trung-12.json",
+     "font": "fonts/levels/tieng-trung-12.woff2",
+     "count": 300,
+     "from": 3299,
+     "to": 3598
+    },
+    {
+     "id": "13",
+     "file": "data/levels/tieng-trung-13.json",
+     "font": "fonts/levels/tieng-trung-13.woff2",
+     "count": 300,
+     "from": 3599,
+     "to": 3898
+    },
+    {
+     "id": "14",
+     "file": "data/levels/tieng-trung-14.json",
+     "font": "fonts/levels/tieng-trung-14.woff2",
+     "count": 300,
+     "from": 3899,
+     "to": 4198
+    },
+    {
+     "id": "15",
+     "file": "data/levels/tieng-trung-15.json",
+     "font": "fonts/levels/tieng-trung-15.woff2",
+     "count": 300,
+     "from": 4199,
+     "to": 4498
+    },
+    {
+     "id": "16",
+     "file": "data/levels/tieng-trung-16.json",
+     "font": "fonts/levels/tieng-trung-16.woff2",
+     "count": 300,
+     "from": 4499,
+     "to": 4798
+    },
+    {
+     "id": "17",
+     "file": "data/levels/tieng-trung-17.json",
+     "font": "fonts/levels/tieng-trung-17.woff2",
+     "count": 300,
+     "from": 4799,
+     "to": 5098
+    },
+    {
+     "id": "18",
+     "file": "data/levels/tieng-trung-18.json",
+     "font": "fonts/levels/tieng-trung-18.woff2",
+     "count": 300,
+     "from": 5099,
+     "to": 5398
+    },
+    {
+     "id": "19",
+     "file": "data/levels/tieng-trung-19.json",
+     "font": "fonts/levels/tieng-trung-19.woff2",
+     "count": 300,
+     "from": 5399,
+     "to": 5698
+    },
+    {
+     "id": "20",
+     "file": "data/levels/tieng-trung-20.json",
+     "font": "fonts/levels/tieng-trung-20.woff2",
+     "count": 300,
+     "from": 5699,
+     "to": 5998
+    },
+    {
+     "id": "21",
+     "file": "data/levels/tieng-trung-21.json",
+     "font": "fonts/levels/tieng-trung-21.woff2",
+     "count": 300,
+     "from": 5999,
+     "to": 6298
+    },
+    {
+     "id": "22",
+     "file": "data/levels/tieng-trung-22.json",
+     "font": "fonts/levels/tieng-trung-22.woff2",
+     "count": 300,
+     "from": 6299,
+     "to": 6598
+    },
+    {
+     "id": "23",
+     "file": "data/levels/tieng-trung-23.json",
+     "font": "fonts/levels/tieng-trung-23.woff2",
+     "count": 300,
+     "from": 6599,
+     "to": 6898
+    },
+    {
+     "id": "24",
+     "file": "data/levels/tieng-trung-24.json",
+     "font": "fonts/levels/tieng-trung-24.woff2",
+     "count": 300,
+     "from": 6899,
+     "to": 7198
+    },
+    {
+     "id": "25",
+     "file": "data/levels/tieng-trung-25.json",
+     "font": "fonts/levels/tieng-trung-25.woff2",
+     "count": 300,
+     "from": 7199,
+     "to": 7498
+    },
+    {
+     "id": "26",
+     "file": "data/levels/tieng-trung-26.json",
+     "font": "fonts/levels/tieng-trung-26.woff2",
+     "count": 300,
+     "from": 7499,
+     "to": 7798
+    },
+    {
+     "id": "27",
+     "file": "data/levels/tieng-trung-27.json",
+     "font": "fonts/levels/tieng-trung-27.woff2",
+     "count": 300,
+     "from": 7799,
+     "to": 8098
+    },
+    {
+     "id": "28",
+     "file": "data/levels/tieng-trung-28.json",
+     "font": "fonts/levels/tieng-trung-28.woff2",
+     "count": 300,
+     "from": 8099,
+     "to": 8398
+    },
+    {
+     "id": "29",
+     "file": "data/levels/tieng-trung-29.json",
+     "font": "fonts/levels/tieng-trung-29.woff2",
+     "count": 300,
+     "from": 8399,
+     "to": 8698
+    },
+    {
+     "id": "30",
+     "file": "data/levels/tieng-trung-30.json",
+     "font": "fonts/levels/tieng-trung-30.woff2",
+     "count": 300,
+     "from": 8699,
+     "to": 8998
+    },
+    {
+     "id": "31",
+     "file": "data/levels/tieng-trung-31.json",
+     "font": "fonts/levels/tieng-trung-31.woff2",
+     "count": 72,
+     "from": 8999,
+     "to": 9070
+    }
+   ]
+  },
+  {
+   "id": "chu-nom",
+   "levels": [
+    {
+     "id": "starter",
+     "file": "data/chu-nom.json",
+     "font": "fonts/hmc-nom.woff2",
+     "count": 20
+    },
+    {
+     "id": "01",
+     "file": "data/levels/chu-nom-01.json",
+     "font": "fonts/levels/chu-nom-01.woff2",
+     "count": 300,
+     "from": 1,
+     "to": 300
+    },
+    {
+     "id": "02",
+     "file": "data/levels/chu-nom-02.json",
+     "font": "fonts/levels/chu-nom-02.woff2",
+     "count": 300,
+     "from": 301,
+     "to": 600
+    },
+    {
+     "id": "03",
+     "file": "data/levels/chu-nom-03.json",
+     "font": "fonts/levels/chu-nom-03.woff2",
+     "count": 300,
+     "from": 601,
+     "to": 900
+    },
+    {
+     "id": "04",
+     "file": "data/levels/chu-nom-04.json",
+     "font": "fonts/levels/chu-nom-04.woff2",
+     "count": 286,
+     "from": 901,
+     "to": 1186
+    }
+   ]
+  }
+ ]
+}

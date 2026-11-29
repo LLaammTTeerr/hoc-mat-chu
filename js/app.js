@@ -1,11 +1,9 @@
 import { ROUND_SIZE, optionsFor, answerId, pickCards, prepareRound, answer, advance, score, missed } from "./quiz.js";
 import { STR, LANGS, SCRIPTS } from "./i18n.js";
 
-const DECKS = [
-  { id: "tieng-trung", file: "../data/tieng-trung.json" },
-  { id: "chu-nom", file: "../data/chu-nom.json" },
-];
+const SITE = new URL("../", import.meta.url);
 const SCRIPT_DECK = "tieng-trung";
+const STARTER = "starter";
 
 const app = document.getElementById("app");
 const progressEl = document.getElementById("progress");
@@ -14,14 +12,22 @@ const deckButtons = Array.from(document.querySelectorAll("button[data-deck]"));
 const scriptGroup = document.getElementById("scripts");
 const scriptButtons = Array.from(document.querySelectorAll("[data-script]"));
 const langButtons = Array.from(document.querySelectorAll("[data-lang-choice]"));
+const levelSelect = document.getElementById("level");
 const sourcesDialog = document.getElementById("sources");
 
-/** Per-deck session state: { meta, cards, byId, options, seen, round } */
+/**
+ * index:  data/index.json (decks and their levels)
+ * level:  chosen level id per deck
+ * decks:  loaded levels, keyed "<deck>/<level>": { meta, cards, byId, options, seen, round, fontFamily }
+ */
 const state = {
   current: "tieng-trung",
   lang: pref("hmc.lang", LANGS),
   script: pref("hmc.script", SCRIPTS),
+  index: null,
+  level: {},
   decks: {},
+  loading: null,
 };
 
 const HAN_RUN = /(\p{Script=Han}+)/u;
@@ -76,8 +82,17 @@ function han(text, lang, cls = "han") {
   return h("span", { class: cls, lang }, text);
 }
 
+function key(deckId = state.current) {
+  return `${deckId}/${state.level[deckId] || STARTER}`;
+}
+
 function deck() {
-  return state.decks[state.current];
+  return state.decks[key()];
+}
+
+function levels(deckId = state.current) {
+  const entry = state.index && state.index.decks.find((d) => d.id === deckId);
+  return entry ? entry.levels : [];
 }
 
 function S() {
@@ -113,9 +128,11 @@ function glyphForms(d, card) {
 function tradMap(card) {
   const map = new Map();
   if (card.traditional) map.set(card.glyph, card.traditional);
-  const simp = Array.from(card.example.text);
-  const trad = Array.from(card.example.traditional || card.example.text);
-  simp.forEach((ch, i) => map.set(ch, trad[i]));
+  if (card.example) {
+    const simp = Array.from(card.example.text);
+    const trad = Array.from(card.example.traditional || card.example.text);
+    simp.forEach((ch, i) => map.set(ch, trad[i]));
+  }
   return map;
 }
 
@@ -172,12 +189,31 @@ function renderChrome() {
   }
   for (const b of langButtons) b.setAttribute("aria-pressed", String(b.dataset.langChoice === state.lang));
   scriptGroup.hidden = !usesScripts();
+
+  const chosen = state.level[state.current] || STARTER;
+  levelSelect.replaceChildren(
+    ...levels().map((lv) => {
+      const label = lv.id === STARTER ? s.levelStarter(lv.count) : s.level(Number(lv.id), lv.from, lv.to);
+      return h("option", { value: lv.id, selected: lv.id === chosen }, label);
+    })
+  );
+  levelSelect.value = chosen;
+  levelSelect.hidden = levels().length < 2;
+
+  // Generated levels bring their own font subset; starter levels use the one declared in CSS.
+  const d = deck();
+  if (d && d.fontFamily) document.documentElement.style.setProperty("--han-font", `"${d.fontFamily}"`);
+  else document.documentElement.style.removeProperty("--han-font");
 }
 
 function render({ focus } = {}) {
   renderChrome();
   const d = deck();
-  if (!d) return;
+  if (!d) {
+    progressEl.textContent = "";
+    app.replaceChildren(h("section", { class: "card", "aria-busy": "true" }, h("p", { class: "loading" }, S().loading)));
+    return;
+  }
   const view = d.round.done ? resultsView(d) : questionView(d);
   app.replaceChildren(view);
   if (focus) {
@@ -235,7 +271,7 @@ function questionView(d) {
     { class: "card", "aria-labelledby": "prompt" },
     round.kind === "retry" ? h("p", { class: "round-tag" }, s.retryTag) : null,
     h("div", { class: forms.length > 1 ? "glyph-area is-pair" : "glyph-area" }, glyphs),
-    h("h2", { id: "prompt", class: "prompt", tabindex: "-1" }, s.prompt),
+    h("h2", { id: "prompt", class: "prompt", tabindex: "-1" }, (d.meta.prompt && d.meta.prompt[state.lang]) || s.prompt),
     h("div", { class: "options", role: "group", "aria-labelledby": "prompt" }, options),
     given ? feedbackView(d, card, given, round.index === total - 1) : null
   );
@@ -274,6 +310,7 @@ function feedbackView(d, card, given, isLast) {
       h("dl", { class: "facts" }, facts)
     ),
     h("p", { class: "note" }, rich(d, card, t.note)),
+    d.meta.notice && !card.checked ? h("p", { class: "notice" }, d.meta.notice[state.lang]) : null,
     h(
       "p",
       { class: "lookup" },
@@ -374,10 +411,38 @@ function fresh() {
   window.scrollTo({ top: 0 });
 }
 
-function switchDeck(id) {
-  if (id === state.current || !state.decks[id]) return;
-  state.current = id;
+async function show(deckId, levelId) {
+  const want = `${deckId}/${levelId}`;
+  state.current = deckId;
+  state.level[deckId] = levelId;
+  savePref(`hmc.level.${deckId}`, levelId);
+  if (!state.decks[want]) {
+    state.loading = want;
+    render();
+    try {
+      await loadLevel(deckId, levelId);
+    } catch (err) {
+      console.error(err);
+      if (state.loading === want && levelId !== STARTER) {
+        announce(S().loadError);
+        return show(deckId, STARTER);
+      }
+      throw err;
+    }
+    if (state.loading !== want) return; // the learner moved on while this was loading
+  }
+  state.loading = null;
   render();
+}
+
+function switchDeck(id) {
+  if (id === state.current) return;
+  show(id, state.level[id] || STARTER);
+}
+
+function setLevel(levelId) {
+  if (levelId === (state.level[state.current] || STARTER)) return;
+  show(state.current, levelId);
 }
 
 function setScript(script) {
@@ -394,11 +459,13 @@ function setLang(lang) {
   render();
 }
 
-async function loadDeck({ id, file }) {
-  const res = await fetch(new URL(file, import.meta.url));
-  if (!res.ok) throw new Error(`${id}: HTTP ${res.status}`);
+async function loadLevel(deckId, levelId) {
+  const entry = levels(deckId).find((lv) => lv.id === levelId);
+  if (!entry) throw new Error(`unknown level ${deckId}/${levelId}`);
+  const res = await fetch(new URL(entry.file, SITE));
+  if (!res.ok) throw new Error(`${entry.file}: HTTP ${res.status}`);
   const data = await res.json();
-  const d = { meta: data.meta, cards: data.cards, byId: new Map(), options: new Map(), seen: new Set(), round: null };
+  const d = { meta: data.meta, cards: data.cards, byId: new Map(), options: new Map(), seen: new Set(), round: null, fontFamily: null };
   for (const card of data.cards) {
     d.byId.set(card.id, card);
     for (const lang of LANGS) {
@@ -408,19 +475,35 @@ async function loadDeck({ id, file }) {
       }
     }
   }
+  if (levelId !== STARTER) {
+    // A missing font must not block the quiz: the starter font and system fonts remain as fallbacks.
+    try {
+      const family = `HMC ${deckId} ${levelId}`;
+      const face = new FontFace(family, `url("${new URL(entry.font, SITE).href}") format("woff2")`, { display: "block" });
+      await face.load();
+      document.fonts.add(face);
+      d.fontFamily = family;
+    } catch (err) {
+      console.error(err);
+    }
+  }
   newRound(d);
-  state.decks[id] = d;
+  state.decks[`${deckId}/${levelId}`] = d;
 }
 
 async function init() {
   for (const b of deckButtons) b.addEventListener("click", () => switchDeck(b.dataset.deck));
   for (const b of scriptButtons) b.addEventListener("click", () => setScript(b.dataset.script));
   for (const b of langButtons) b.addEventListener("click", () => setLang(b.dataset.langChoice));
+  levelSelect.addEventListener("change", () => setLevel(levelSelect.value));
   document.getElementById("open-sources").addEventListener("click", () => sourcesDialog.showModal());
   renderChrome();
   try {
-    await Promise.all(DECKS.map(loadDeck));
-    render();
+    const res = await fetch(new URL("data/index.json", SITE));
+    if (!res.ok) throw new Error(`index: HTTP ${res.status}`);
+    state.index = await res.json();
+    for (const d of state.index.decks) state.level[d.id] = pref(`hmc.level.${d.id}`, d.levels.map((lv) => lv.id));
+    await show(state.current, state.level[state.current]);
   } catch (err) {
     console.error(err);
     progressEl.textContent = "";

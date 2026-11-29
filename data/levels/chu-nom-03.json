@@ -1,0 +1,5729 @@
+{
+ "meta": {
+  "deck": "chu-nom",
+  "level": 3,
+  "generated": true,
+  "lang": "vi-Hani",
+  "readingLabel": {
+   "vi": "Âm Nôm",
+   "en": "Nôm reading"
+  },
+  "prompt": {
+   "vi": "Chữ này ghi từ nào?"
+  },
+  "notice": {
+   "vi": "Thẻ tạo tự động từ Wiktionary, đối chiếu âm đọc với dữ liệu Unihan của Unicode; chưa được hiệu đính.",
+   "en": "Generated automatically from Wiktionary, with readings cross-checked against Unicode's Unihan data; unreviewed."
+  },
+  "source": {
+   "name": "English Wiktionary (via the Kaikki.org extract)",
+   "url": "https://kaikki.org/dictionary/Vietnamese/",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": "Glyph–word pairs and English glosses come from English Wiktionary © Wiktionary contributors (CC BY-SA 4.0), read through the Kaikki.org machine-readable extract. Each reading is also listed for its character in the Unicode Unihan database (kVietnamese; Unicode License v3). Order uses word frequencies from FrequencyWords (CC BY-SA 4.0).",
+  "changes": "Adaptations by Học mặt chữ: one word and one shortened gloss selected per character; notes written from templates; wrong options drawn automatically from other cards. This file is redistributed under CC BY-SA 4.0."
+ },
+ "cards": [
+  {
+   "id": "nom-u27f48",
+   "glyph": "𧽈",
+   "reading": "dấy",
+   "vi": {
+    "meaning": "dấy",
+    "distractors": ["tậu", "tuôn", "chảy"],
+    "note": "Chữ này ghi từ “dấy”, tiếng Anh là “to raise”. Chữ còn có âm đọc khác: dậy."
+   },
+   "en": {
+    "meaning": "to raise",
+    "distractors": ["to buy", "spurt", "to flow"],
+    "note": "This character writes the Vietnamese word “dấy”, meaning “to raise”. It also has other readings: dậy."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧽈#Vietnamese",
+    "key": "𧽈"
+   }
+  },
+  {
+   "id": "nom-u894a",
+   "glyph": "襊",
+   "reading": "túi",
+   "vi": {
+    "meaning": "túi",
+    "distractors": ["bã", "sẻ", "sữa"],
+    "note": "Chữ này ghi từ “túi”, tiếng Anh là “bag”. Chữ còn có âm đọc khác: toát."
+   },
+   "en": {
+    "meaning": "bag",
+    "distractors": ["residue", "sparrow", "milk"],
+    "note": "This character writes the Vietnamese word “túi”, meaning “bag”. It also has other readings: toát."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/襊#Vietnamese",
+    "key": "襊"
+   }
+  },
+  {
+   "id": "nom-u264ca",
+   "glyph": "𦓊",
+   "reading": "cỗi",
+   "vi": {
+    "meaning": "cỗi",
+    "distractors": ["cà", "ghềnh", "giêng"],
+    "note": "Chữ này ghi từ “cỗi”, tiếng Anh là “stunted by old age”."
+   },
+   "en": {
+    "meaning": "stunted by old age",
+    "distractors": ["including the eggplant", "used in gập ghềnh", "short for tháng giêng"],
+    "note": "This character writes the Vietnamese word “cỗi”, meaning “stunted by old age”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦓊#Vietnamese",
+    "key": "𦓊"
+   }
+  },
+  {
+   "id": "nom-u62de",
+   "glyph": "拞",
+   "reading": "khêu",
+   "vi": {
+    "meaning": "khêu",
+    "distractors": ["mân", "tậu", "mắc"],
+    "note": "Chữ này ghi từ “khêu”, tiếng Anh là “to extract”. Chữ còn có âm đọc khác: khua."
+   },
+   "en": {
+    "meaning": "to extract",
+    "distractors": ["to caress", "to buy", "to hang"],
+    "note": "This character writes the Vietnamese word “khêu”, meaning “to extract”. It also has other readings: khua."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/拞#Vietnamese",
+    "key": "拞"
+   }
+  },
+  {
+   "id": "nom-u213e7",
+   "glyph": "𡏧",
+   "reading": "bụi",
+   "vi": {
+    "meaning": "bụi",
+    "distractors": ["muối", "gió", "ngàn"],
+    "note": "Chữ này ghi từ “bụi”, tiếng Anh là “dust”. Chữ còn có âm đọc khác: vùi."
+   },
+   "en": {
+    "meaning": "dust",
+    "distractors": ["salt", "wind", "the woods"],
+    "note": "This character writes the Vietnamese word “bụi”, meaning “dust”. It also has other readings: vùi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡏧#Vietnamese",
+    "key": "𡏧"
+   }
+  },
+  {
+   "id": "nom-u2666b",
+   "glyph": "𦙫",
+   "reading": "giêng",
+   "vi": {
+    "meaning": "giêng",
+    "distractors": ["cỗi", "mòi", "đồn"],
+    "note": "Chữ này ghi từ “giêng”, tiếng Anh là “short for tháng giêng”."
+   },
+   "en": {
+    "meaning": "short for tháng giêng",
+    "distractors": ["stunted by old age", "used in cá mòi", "to spread a rumor"],
+    "note": "This character writes the Vietnamese word “giêng”, meaning “short for tháng giêng”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦙫#Vietnamese",
+    "key": "𦙫"
+   }
+  },
+  {
+   "id": "nom-u21150",
+   "glyph": "𡅐",
+   "reading": "lành",
+   "vi": {
+    "meaning": "lành",
+    "distractors": ["thắm", "rộng", "đói"],
+    "note": "Chữ này ghi từ “lành”, tiếng Anh là “good”. Chữ còn có âm đọc khác: lẫyillustriousseelẫylừng."
+   },
+   "en": {
+    "meaning": "good",
+    "distractors": ["dark", "spacious", "hungry"],
+    "note": "This character writes the Vietnamese word “lành”, meaning “good”. It also has other readings: lẫyillustriousseelẫylừng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡅐#Vietnamese",
+    "key": "𡅐"
+   }
+  },
+  {
+   "id": "nom-u51b7",
+   "glyph": "冷",
+   "reading": "lạnh",
+   "vi": {
+    "meaning": "lạnh",
+    "distractors": ["thắm", "cứng", "khoẻ"],
+    "note": "Chữ này ghi từ “lạnh”, tiếng Anh là “cold”. Chữ còn có âm đọc khác: lành, lánh, lãnh, lênh."
+   },
+   "en": {
+    "meaning": "cold",
+    "distractors": ["dark", "hard", "strong"],
+    "note": "This character writes the Vietnamese word “lạnh”, meaning “cold”. It also has other readings: lành, lánh, lãnh, lênh."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/冷#Vietnamese",
+    "key": "冷"
+   }
+  },
+  {
+   "id": "nom-u29bc0",
+   "glyph": "𩯀",
+   "reading": "tóc",
+   "vi": {
+    "meaning": "tóc",
+    "distractors": ["chữ", "giấy", "muối"],
+    "note": "Chữ này ghi từ “tóc”, tiếng Anh là “headhair”."
+   },
+   "en": {
+    "meaning": "headhair",
+    "distractors": ["letter", "paper", "salt"],
+    "note": "This character writes the Vietnamese word “tóc”, meaning “headhair”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩯀#Vietnamese",
+    "key": "𩯀"
+   }
+  },
+  {
+   "id": "nom-u2475e",
+   "glyph": "𤝞",
+   "reading": "chuột",
+   "vi": {
+    "meaning": "chuột",
+    "distractors": ["mun", "mé", "thẻ"],
+    "note": "Chữ này ghi từ “chuột”, tiếng Anh là “rat”."
+   },
+   "en": {
+    "meaning": "rat",
+    "distractors": ["ebony", "side", "tag"],
+    "note": "This character writes the Vietnamese word “chuột”, meaning “rat”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤝞#Vietnamese",
+    "key": "𤝞"
+   }
+  },
+  {
+   "id": "nom-u7e76",
+   "glyph": "繶",
+   "reading": "giấy",
+   "vi": {
+    "meaning": "giấy",
+    "distractors": ["mũi", "lát", "đáy"],
+    "note": "Chữ này ghi từ “giấy”, tiếng Anh là “paper”."
+   },
+   "en": {
+    "meaning": "paper",
+    "distractors": ["nose", "moment", "bottom"],
+    "note": "This character writes the Vietnamese word “giấy”, meaning “paper”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/繶#Vietnamese",
+    "key": "繶"
+   }
+  },
+  {
+   "id": "nom-u25fd7",
+   "glyph": "𥿗",
+   "reading": "giấy",
+   "vi": {
+    "meaning": "giấy",
+    "distractors": ["rừng", "lưỡi", "sáo"],
+    "note": "Chữ này ghi từ “giấy”, tiếng Anh là “paper”. Chữ còn có âm đọc khác: chỉ."
+   },
+   "en": {
+    "meaning": "paper",
+    "distractors": ["forest", "tongue", "bamboo flute"],
+    "note": "This character writes the Vietnamese word “giấy”, meaning “paper”. It also has other readings: chỉ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥿗#Vietnamese",
+    "key": "𥿗"
+   }
+  },
+  {
+   "id": "nom-u211f8",
+   "glyph": "𡇸",
+   "reading": "quây",
+   "vi": {
+    "meaning": "quây",
+    "distractors": ["tủi", "lấp", "chở"],
+    "note": "Chữ này ghi từ “quây”, tiếng Anh là “to enclose”."
+   },
+   "en": {
+    "meaning": "to enclose",
+    "distractors": ["to deplore", "to fill up", "to transport"],
+    "note": "This character writes the Vietnamese word “quây”, meaning “to enclose”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡇸#Vietnamese",
+    "key": "𡇸"
+   }
+  },
+  {
+   "id": "nom-u296dc",
+   "glyph": "𩛜",
+   "reading": "đói",
+   "vi": {
+    "meaning": "đói",
+    "distractors": ["chặt", "ấm", "béo"],
+    "note": "Chữ này ghi từ “đói”, tiếng Anh là “hungry”."
+   },
+   "en": {
+    "meaning": "hungry",
+    "distractors": ["to cut", "warm", "fat"],
+    "note": "This character writes the Vietnamese word “đói”, meaning “hungry”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩛜#Vietnamese",
+    "key": "𩛜"
+   }
+  },
+  {
+   "id": "nom-u297e1",
+   "glyph": "𩟡",
+   "reading": "đói",
+   "vi": {
+    "meaning": "đói",
+    "distractors": ["rộng", "mát", "mù"],
+    "note": "Chữ này ghi từ “đói”, tiếng Anh là “hungry”."
+   },
+   "en": {
+    "meaning": "hungry",
+    "distractors": ["spacious", "cool", "blinding"],
+    "note": "This character writes the Vietnamese word “đói”, meaning “hungry”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩟡#Vietnamese",
+    "key": "𩟡"
+   }
+  },
+  {
+   "id": "nom-u691a",
+   "glyph": "椚",
+   "reading": "mun",
+   "vi": {
+    "meaning": "mun",
+    "distractors": ["nghệ", "mũ", "bẫy"],
+    "note": "Chữ này ghi từ “mun”, tiếng Anh là “ebony”. Chữ còn có âm đọc khác: muồng, mùn."
+   },
+   "en": {
+    "meaning": "ebony",
+    "distractors": ["turmeric", "hat", "trap"],
+    "note": "This character writes the Vietnamese word “mun”, meaning “ebony”. It also has other readings: muồng, mùn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/椚#Vietnamese",
+    "key": "椚"
+   }
+  },
+  {
+   "id": "nom-u814b",
+   "glyph": "腋",
+   "reading": "nách",
+   "vi": {
+    "meaning": "nách",
+    "distractors": ["nết", "mỏ", "sắt"],
+    "note": "Chữ này ghi từ “nách”, tiếng Anh là “armpit”. Chữ còn có âm đọc khác: dạ, dịch, nịch."
+   },
+   "en": {
+    "meaning": "armpit",
+    "distractors": ["habit", "beak", "iron"],
+    "note": "This character writes the Vietnamese word “nách”, meaning “armpit”. It also has other readings: dạ, dịch, nịch."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/腋#Vietnamese",
+    "key": "腋"
+   }
+  },
+  {
+   "id": "nom-u2665c",
+   "glyph": "𦙜",
+   "reading": "nách",
+   "vi": {
+    "meaning": "nách",
+    "distractors": ["cát", "dặm", "nêm"],
+    "note": "Chữ này ghi từ “nách”, tiếng Anh là “armpit”."
+   },
+   "en": {
+    "meaning": "armpit",
+    "distractors": ["sand", "mile", "wedge"],
+    "note": "This character writes the Vietnamese word “nách”, meaning “armpit”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦙜#Vietnamese",
+    "key": "𦙜"
+   }
+  },
+  {
+   "id": "nom-u6a14",
+   "glyph": "樔",
+   "reading": "sào",
+   "vi": {
+    "meaning": "sào",
+    "distractors": ["cặp", "góc", "sởi"],
+    "note": "Chữ này ghi từ “sào”, tiếng Anh là “pole”. Chữ còn có âm đọc khác: rào."
+   },
+   "en": {
+    "meaning": "pole",
+    "distractors": ["schoolbag", "corner", "measles"],
+    "note": "This character writes the Vietnamese word “sào”, meaning “pole”. It also has other readings: rào."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/樔#Vietnamese",
+    "key": "樔"
+   }
+  },
+  {
+   "id": "nom-u23ec6",
+   "glyph": "𣻆",
+   "reading": "tuôn",
+   "vi": {
+    "meaning": "tuôn",
+    "distractors": ["vả", "nối", "xé"],
+    "note": "Chữ này ghi từ “tuôn”, tiếng Anh là “spurt”."
+   },
+   "en": {
+    "meaning": "spurt",
+    "distractors": ["besides", "to join", "to tear"],
+    "note": "This character writes the Vietnamese word “tuôn”, meaning “spurt”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣻆#Vietnamese",
+    "key": "𣻆"
+   }
+  },
+  {
+   "id": "nom-u7e80",
+   "glyph": "纀",
+   "reading": "buộc",
+   "vi": {
+    "meaning": "buộc",
+    "distractors": ["mắc", "xé", "mân"],
+    "note": "Chữ này ghi từ “buộc”, tiếng Anh là “to tie”. Chữ còn có âm đọc khác: bọc, vóc."
+   },
+   "en": {
+    "meaning": "to tie",
+    "distractors": ["to hang", "to tear", "to caress"],
+    "note": "This character writes the Vietnamese word “buộc”, meaning “to tie”. It also has other readings: bọc, vóc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/纀#Vietnamese",
+    "key": "纀"
+   }
+  },
+  {
+   "id": "nom-u7d46",
+   "glyph": "絆",
+   "reading": "bận",
+   "vi": {
+    "meaning": "bận",
+    "distractors": ["áng", "thớt", "hổ"],
+    "note": "Chữ này ghi từ “bận”, tiếng Anh là “time”. Chữ còn có âm đọc khác: bắn, bợn."
+   },
+   "en": {
+    "meaning": "time",
+    "distractors": ["father", "chopping board", "ashamed"],
+    "note": "This character writes the Vietnamese word “bận”, meaning “time”. It also has other readings: bắn, bợn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/絆#Vietnamese",
+    "key": "絆"
+   }
+  },
+  {
+   "id": "nom-u23cd4",
+   "glyph": "𣳔",
+   "reading": "dòng",
+   "vi": {
+    "meaning": "dòng",
+    "distractors": ["chữ", "ngàn", "chài"],
+    "note": "Chữ này ghi từ “dòng”, tiếng Anh là “current”. Chữ còn có âm đọc khác: ròng."
+   },
+   "en": {
+    "meaning": "current",
+    "distractors": ["writing system", "the woods", "cast net"],
+    "note": "This character writes the Vietnamese word “dòng”, meaning “current”. It also has other readings: ròng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣳔#Vietnamese",
+    "key": "𣳔"
+   }
+  },
+  {
+   "id": "nom-u7e38",
+   "glyph": "縸",
+   "reading": "mắc",
+   "vi": {
+    "meaning": "mắc",
+    "distractors": ["vẽ", "chở", "thở"],
+    "note": "Chữ này ghi từ “mắc”, tiếng Anh là “to hang”. Chữ còn có âm đọc khác: mộ."
+   },
+   "en": {
+    "meaning": "to hang",
+    "distractors": ["to draw", "to transport", "to breathe out"],
+    "note": "This character writes the Vietnamese word “mắc”, meaning “to hang”. It also has other readings: mộ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/縸#Vietnamese",
+    "key": "縸"
+   }
+  },
+  {
+   "id": "nom-u3674",
+   "glyph": "㙴",
+   "reading": "thềm",
+   "vi": {
+    "meaning": "thềm",
+    "distractors": ["trộm", "vạc", "lưỡi"],
+    "note": "Chữ này ghi từ “thềm”, tiếng Anh là “veranda”. Chữ còn có âm đọc khác: thiềm, thờm."
+   },
+   "en": {
+    "meaning": "veranda",
+    "distractors": ["thief", "cauldron", "tongue"],
+    "note": "This character writes the Vietnamese word “thềm”, meaning “veranda”. It also has other readings: thiềm, thờm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/㙴#Vietnamese",
+    "key": "㙴"
+   }
+  },
+  {
+   "id": "nom-u5295",
+   "glyph": "劕",
+   "reading": "chặt",
+   "vi": {
+    "meaning": "chặt",
+    "distractors": ["rộng", "vững", "ngại"],
+    "note": "Chữ này ghi từ “chặt”, tiếng Anh là “to cut”. Chữ còn có âm đọc khác: xắt."
+   },
+   "en": {
+    "meaning": "to cut",
+    "distractors": ["spacious", "stable", "worried"],
+    "note": "This character writes the Vietnamese word “chặt”, meaning “to cut”. It also has other readings: xắt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/劕#Vietnamese",
+    "key": "劕"
+   }
+  },
+  {
+   "id": "nom-u8591",
+   "glyph": "薑",
+   "reading": "gừng",
+   "vi": {
+    "meaning": "gừng",
+    "distractors": ["sởi", "mun", "chõ"],
+    "note": "Chữ này ghi từ “gừng”, tiếng Anh là “ginger”. Chữ còn có âm đọc khác: cưng, cương, gầng, khương."
+   },
+   "en": {
+    "meaning": "ginger",
+    "distractors": ["measles", "ebony", "steam boiler"],
+    "note": "This character writes the Vietnamese word “gừng”, meaning “ginger”. It also has other readings: cưng, cương, gầng, khương."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/薑#Vietnamese",
+    "key": "薑"
+   }
+  },
+  {
+   "id": "nom-u5480",
+   "glyph": "咀",
+   "reading": "thở",
+   "vi": {
+    "meaning": "thở",
+    "distractors": ["tắm", "nối", "trói"],
+    "note": "Chữ này ghi từ “thở”, tiếng Anh là “to breathe out”. Chữ còn có âm đọc khác: thả."
+   },
+   "en": {
+    "meaning": "to breathe out",
+    "distractors": ["to bathe", "to join", "to tie"],
+    "note": "This character writes the Vietnamese word “thở”, meaning “to breathe out”. It also has other readings: thả."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/咀#Vietnamese",
+    "key": "咀"
+   }
+  },
+  {
+   "id": "nom-u21982",
+   "glyph": "𡦂",
+   "reading": "chữ",
+   "vi": {
+    "meaning": "chữ",
+    "distractors": ["óc", "sáo", "phen"],
+    "note": "Chữ này ghi từ “chữ”, tiếng Anh là “letter”. Chữ còn có âm đọc khác: giữ."
+   },
+   "en": {
+    "meaning": "letter",
+    "distractors": ["brain", "bamboo flute", "time"],
+    "note": "This character writes the Vietnamese word “chữ”, meaning “letter”. It also has other readings: giữ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡦂#Vietnamese",
+    "key": "𡦂"
+   }
+  },
+  {
+   "id": "nom-u21a38",
+   "glyph": "𡨸",
+   "reading": "chữ",
+   "vi": {
+    "meaning": "chữ",
+    "distractors": ["miệng", "cứt", "ruột"],
+    "note": "Chữ này ghi từ “chữ”, tiếng Anh là “writing system”. Chữ còn có âm đọc khác: giữ."
+   },
+   "en": {
+    "meaning": "writing system",
+    "distractors": ["mouth", "excrement", "intestines"],
+    "note": "This character writes the Vietnamese word “chữ”, meaning “writing system”. It also has other readings: giữ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡨸#Vietnamese",
+    "key": "𡨸"
+   }
+  },
+  {
+   "id": "nom-u59c5",
+   "glyph": "姅",
+   "reading": "nửa",
+   "vi": {
+    "meaning": "nửa",
+    "distractors": ["én", "lưỡi", "liềm"],
+    "note": "Chữ này ghi từ “nửa”, tiếng Anh là “half”. Chữ còn có âm đọc khác: nỡ."
+   },
+   "en": {
+    "meaning": "half",
+    "distractors": ["swallow", "tongue", "sickle"],
+    "note": "This character writes the Vietnamese word “nửa”, meaning “half”. It also has other readings: nỡ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/姅#Vietnamese",
+    "key": "姅"
+   }
+  },
+  {
+   "id": "nom-u216e4",
+   "glyph": "𡛤",
+   "reading": "nửa",
+   "vi": {
+    "meaning": "nửa",
+    "distractors": ["lược", "vóc", "nêm"],
+    "note": "Chữ này ghi từ “nửa”, tiếng Anh là “half”."
+   },
+   "en": {
+    "meaning": "half",
+    "distractors": ["comb", "brocade", "wedge"],
+    "note": "This character writes the Vietnamese word “nửa”, meaning “half”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡛤#Vietnamese",
+    "key": "𡛤"
+   }
+  },
+  {
+   "id": "nom-u5b55",
+   "glyph": "孕",
+   "reading": "dựng",
+   "vi": {
+    "meaning": "dựng",
+    "distractors": ["nấu", "mân", "thèm"],
+    "note": "Chữ này ghi từ “dựng”, tiếng Anh là “to erect”. Chữ còn có âm đọc khác: dằng, dửng, rặng."
+   },
+   "en": {
+    "meaning": "to erect",
+    "distractors": ["to cook", "to caress", "to want"],
+    "note": "This character writes the Vietnamese word “dựng”, meaning “to erect”. It also has other readings: dằng, dửng, rặng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/孕#Vietnamese",
+    "key": "孕"
+   }
+  },
+  {
+   "id": "nom-u25a6f",
+   "glyph": "𥩯",
+   "reading": "dựng",
+   "vi": {
+    "meaning": "dựng",
+    "distractors": ["vẽ", "gỡ", "tắt"],
+    "note": "Chữ này ghi từ “dựng”, tiếng Anh là “to erect”. Chữ còn có âm đọc khác: dừng."
+   },
+   "en": {
+    "meaning": "to erect",
+    "distractors": ["to draw", "to disengage", "to be out"],
+    "note": "This character writes the Vietnamese word “dựng”, meaning “to erect”. It also has other readings: dừng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥩯#Vietnamese",
+    "key": "𥩯"
+   }
+  },
+  {
+   "id": "nom-u20c44",
+   "glyph": "𠱄",
+   "reading": "miệng",
+   "vi": {
+    "meaning": "miệng",
+    "distractors": ["sởi", "nửa", "màn"],
+    "note": "Chữ này ghi từ “miệng”, tiếng Anh là “mouth”."
+   },
+   "en": {
+    "meaning": "mouth",
+    "distractors": ["measles", "half", "mosquito net"],
+    "note": "This character writes the Vietnamese word “miệng”, meaning “mouth”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠱄#Vietnamese",
+    "key": "𠱄"
+   }
+  },
+  {
+   "id": "nom-u8e38",
+   "glyph": "踸",
+   "reading": "chậm",
+   "vi": {
+    "meaning": "chậm",
+    "distractors": ["thắm", "đói", "chặt"],
+    "note": "Chữ này ghi từ “chậm”, tiếng Anh là “slow”. Chữ còn có âm đọc khác: giẫm, giậm."
+   },
+   "en": {
+    "meaning": "slow",
+    "distractors": ["dark", "hungry", "to cut"],
+    "note": "This character writes the Vietnamese word “chậm”, meaning “slow”. It also has other readings: giẫm, giậm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/踸#Vietnamese",
+    "key": "踸"
+   }
+  },
+  {
+   "id": "nom-u22bd9",
+   "glyph": "𢯙",
+   "reading": "chẻ",
+   "vi": {
+    "meaning": "chẻ",
+    "distractors": ["vả", "sửa", "cưới"],
+    "note": "Chữ này ghi từ “chẻ”, tiếng Anh là “to split”. Chữ còn có âm đọc khác: tria, trơ."
+   },
+   "en": {
+    "meaning": "to split",
+    "distractors": ["besides", "to repair", "to marry"],
+    "note": "This character writes the Vietnamese word “chẻ”, meaning “to split”. It also has other readings: tria, trơ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢯙#Vietnamese",
+    "key": "𢯙"
+   }
+  },
+  {
+   "id": "nom-u23599",
+   "glyph": "𣖙",
+   "reading": "mía",
+   "vi": {
+    "meaning": "mía",
+    "distractors": ["dặm", "nửa", "chuột"],
+    "note": "Chữ này ghi từ “mía”, tiếng Anh là “sugar cane”."
+   },
+   "en": {
+    "meaning": "sugar cane",
+    "distractors": ["mile", "half", "rat"],
+    "note": "This character writes the Vietnamese word “mía”, meaning “sugar cane”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣖙#Vietnamese",
+    "key": "𣖙"
+   }
+  },
+  {
+   "id": "nom-u296a7",
+   "glyph": "𩚧",
+   "reading": "quà",
+   "vi": {
+    "meaning": "quà",
+    "distractors": ["phen", "dầu", "cùm"],
+    "note": "Chữ này ghi từ “quà”, tiếng Anh là “present”."
+   },
+   "en": {
+    "meaning": "present",
+    "distractors": ["time", "oil", "fetters"],
+    "note": "This character writes the Vietnamese word “quà”, meaning “present”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩚧#Vietnamese",
+    "key": "𩚧"
+   }
+  },
+  {
+   "id": "nom-u297c2",
+   "glyph": "𩟂",
+   "reading": "quà",
+   "vi": {
+    "meaning": "quà",
+    "distractors": ["màn", "giường", "sứa"],
+    "note": "Chữ này ghi từ “quà”, tiếng Anh là “present”."
+   },
+   "en": {
+    "meaning": "present",
+    "distractors": ["mosquito net", "bed", "jellyfish"],
+    "note": "This character writes the Vietnamese word “quà”, meaning “present”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩟂#Vietnamese",
+    "key": "𩟂"
+   }
+  },
+  {
+   "id": "nom-u21f39",
+   "glyph": "𡼹",
+   "reading": "rừng",
+   "vi": {
+    "meaning": "rừng",
+    "distractors": ["mía", "mun", "tóc"],
+    "note": "Chữ này ghi từ “rừng”, tiếng Anh là “forest”."
+   },
+   "en": {
+    "meaning": "forest",
+    "distractors": ["sugar cane", "ebony", "headhair"],
+    "note": "This character writes the Vietnamese word “rừng”, meaning “forest”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡼹#Vietnamese",
+    "key": "𡼹"
+   }
+  },
+  {
+   "id": "nom-u2613e",
+   "glyph": "𦄾",
+   "reading": "vóc",
+   "vi": {
+    "meaning": "vóc",
+    "distractors": ["bùn", "chài", "lợn"],
+    "note": "Chữ này ghi từ “vóc”, tiếng Anh là “brocade”. Chữ còn có âm đọc khác: buộc, bọc."
+   },
+   "en": {
+    "meaning": "brocade",
+    "distractors": ["mud", "cast net", "pig"],
+    "note": "This character writes the Vietnamese word “vóc”, meaning “brocade”. It also has other readings: buộc, bọc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦄾#Vietnamese",
+    "key": "𦄾"
+   }
+  },
+  {
+   "id": "nom-u77e3",
+   "glyph": "矣",
+   "reading": "hỉ",
+   "vi": {
+    "meaning": "hỉ",
+    "distractors": ["tốc", "tắt", "thở"],
+    "note": "Chữ này ghi từ “hỉ”, tiếng Anh là “to blow one's nose”. Chữ còn có âm đọc khác: hãy, hỡi."
+   },
+   "en": {
+    "meaning": "to blow one's nose",
+    "distractors": ["to be raised up", "to be out", "to breathe out"],
+    "note": "This character writes the Vietnamese word “hỉ”, meaning “to blow one's nose”. It also has other readings: hãy, hỡi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/矣#Vietnamese",
+    "key": "矣"
+   }
+  },
+  {
+   "id": "nom-u21b3c",
+   "glyph": "𡬼",
+   "reading": "gang",
+   "vi": {
+    "meaning": "gang",
+    "distractors": ["chõ", "nửa", "sứa"],
+    "note": "Chữ này ghi từ “gang”, tiếng Anh là “handspan”."
+   },
+   "en": {
+    "meaning": "handspan",
+    "distractors": ["steam boiler", "half", "jellyfish"],
+    "note": "This character writes the Vietnamese word “gang”, meaning “handspan”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡬼#Vietnamese",
+    "key": "𡬼"
+   }
+  },
+  {
+   "id": "nom-u70aa",
+   "glyph": "炪",
+   "reading": "đốt",
+   "vi": {
+    "meaning": "đốt",
+    "distractors": ["vỡ", "cãi", "ươm"],
+    "note": "Chữ này ghi từ “đốt”, tiếng Anh là “to set fire to”."
+   },
+   "en": {
+    "meaning": "to set fire to",
+    "distractors": ["to break into pieces", "to answer back", "to germinate silk"],
+    "note": "This character writes the Vietnamese word “đốt”, meaning “to set fire to”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/炪#Vietnamese",
+    "key": "炪"
+   }
+  },
+  {
+   "id": "nom-u76d2",
+   "glyph": "盒",
+   "reading": "hộp",
+   "vi": {
+    "meaning": "hộp",
+    "distractors": ["nền", "dòng", "mía"],
+    "note": "Chữ này ghi từ “hộp”, tiếng Anh là “box”. Chữ còn có âm đọc khác: hạp."
+   },
+   "en": {
+    "meaning": "box",
+    "distractors": ["foundation", "current", "sugar cane"],
+    "note": "This character writes the Vietnamese word “hộp”, meaning “box”. It also has other readings: hạp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/盒#Vietnamese",
+    "key": "盒"
+   }
+  },
+  {
+   "id": "nom-u701d",
+   "glyph": "瀝",
+   "reading": "lạch",
+   "vi": {
+    "meaning": "lạch",
+    "distractors": ["sứa", "thẻ", "cờ"],
+    "note": "Chữ này ghi từ “lạch”, tiếng Anh là “channel”. Chữ còn có âm đọc khác: lệch, rách, sạch."
+   },
+   "en": {
+    "meaning": "channel",
+    "distractors": ["jellyfish", "tag", "flag"],
+    "note": "This character writes the Vietnamese word “lạch”, meaning “channel”. It also has other readings: lệch, rách, sạch."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/瀝#Vietnamese",
+    "key": "瀝"
+   }
+  },
+  {
+   "id": "nom-u27e80",
+   "glyph": "𧺀",
+   "reading": "thắm",
+   "vi": {
+    "meaning": "thắm",
+    "distractors": ["liệt", "ngại", "rộng"],
+    "note": "Chữ này ghi từ “thắm”, tiếng Anh là “dark”. Chữ còn có âm đọc khác: thỏm."
+   },
+   "en": {
+    "meaning": "dark",
+    "distractors": ["paralyzed", "worried", "spacious"],
+    "note": "This character writes the Vietnamese word “thắm”, meaning “dark”. It also has other readings: thỏm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧺀#Vietnamese",
+    "key": "𧺀"
+   }
+  },
+  {
+   "id": "nom-u9673",
+   "glyph": "陳",
+   "reading": "trần",
+   "vi": {
+    "meaning": "trần",
+    "distractors": ["cứt", "nách", "óc"],
+    "note": "Chữ này ghi từ “trần”, tiếng Anh là “bare”. Chữ còn có âm đọc khác: chờn, gìn, rần, trằn."
+   },
+   "en": {
+    "meaning": "bare",
+    "distractors": ["excrement", "armpit", "brain"],
+    "note": "This character writes the Vietnamese word “trần”, meaning “bare”. It also has other readings: chờn, gìn, rần, trằn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/陳#Vietnamese",
+    "key": "陳"
+   }
+  },
+  {
+   "id": "nom-u5b50",
+   "glyph": "子",
+   "reading": "tí",
+   "vi": {
+    "meaning": "tí",
+    "distractors": ["ghềnh", "thảo", "bát"],
+    "note": "Chữ này ghi từ “tí”, tiếng Anh là “a little bit”. Chữ còn có âm đọc khác: tử."
+   },
+   "en": {
+    "meaning": "a little bit",
+    "distractors": ["used in gập ghềnh", "to be pious", "type of bowl"],
+    "note": "This character writes the Vietnamese word “tí”, meaning “a little bit”. It also has other readings: tử."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/子#Vietnamese",
+    "key": "子"
+   }
+  },
+  {
+   "id": "nom-u2b739",
+   "glyph": "𫜹",
+   "reading": "kẹ",
+   "vi": {
+    "meaning": "kẹ",
+    "distractors": ["dạ", "đặng", "mảnh"],
+    "note": "Chữ này ghi từ “kẹ”, tiếng Anh là “tiger”. Chữ còn có âm đọc khác: kệ."
+   },
+   "en": {
+    "meaning": "tiger",
+    "distractors": ["belly", "to obtain", "piece"],
+    "note": "This character writes the Vietnamese word “kẹ”, meaning “tiger”. It also has other readings: kệ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𫜹#Vietnamese",
+    "key": "𫜹"
+   }
+  },
+  {
+   "id": "nom-u9251",
+   "glyph": "鉑",
+   "reading": "bạc",
+   "vi": {
+    "meaning": "bạc",
+    "distractors": ["muối", "cứt", "lát"],
+    "note": "Chữ này ghi từ “bạc”, tiếng Anh là “silver”."
+   },
+   "en": {
+    "meaning": "silver",
+    "distractors": ["salt", "excrement", "moment"],
+    "note": "This character writes the Vietnamese word “bạc”, meaning “silver”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/鉑#Vietnamese",
+    "key": "鉑"
+   }
+  },
+  {
+   "id": "nom-u84b8",
+   "glyph": "蒸",
+   "reading": "chưng",
+   "vi": {
+    "meaning": "chưng",
+    "distractors": ["chảy", "vẽ", "dựng"],
+    "note": "Chữ này ghi từ “chưng”, tiếng Anh là “to show off”."
+   },
+   "en": {
+    "meaning": "to show off",
+    "distractors": ["to flow", "to draw", "to erect"],
+    "note": "This character writes the Vietnamese word “chưng”, meaning “to show off”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/蒸#Vietnamese",
+    "key": "蒸"
+   }
+  },
+  {
+   "id": "nom-u6ad7",
+   "glyph": "櫗",
+   "reading": "mít",
+   "vi": {
+    "meaning": "mít",
+    "distractors": ["bạc", "chài", "vỏ"],
+    "note": "Chữ này ghi từ “mít”, tiếng Anh là “jackfruit”. Chữ còn có âm đọc khác: mịt."
+   },
+   "en": {
+    "meaning": "jackfruit",
+    "distractors": ["silver", "cast net", "cover"],
+    "note": "This character writes the Vietnamese word “mít”, meaning “jackfruit”. It also has other readings: mịt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/櫗#Vietnamese",
+    "key": "櫗"
+   }
+  },
+  {
+   "id": "nom-u71a3",
+   "glyph": "熣",
+   "reading": "thui",
+   "vi": {
+    "meaning": "thui",
+    "distractors": ["buộc", "chảy", "quét"],
+    "note": "Chữ này ghi từ “thui”, tiếng Anh là “scorch”. Chữ còn có âm đọc khác: sôi."
+   },
+   "en": {
+    "meaning": "scorch",
+    "distractors": ["to tie", "to flow", "to sweep"],
+    "note": "This character writes the Vietnamese word “thui”, meaning “scorch”. It also has other readings: sôi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/熣#Vietnamese",
+    "key": "熣"
+   }
+  },
+  {
+   "id": "nom-u6ce3",
+   "glyph": "泣",
+   "reading": "khắp",
+   "vi": {
+    "meaning": "khắp",
+    "distractors": ["bèn", "kịp", "đui"],
+    "note": "Chữ này ghi từ “khắp”, tiếng Anh là “all over”. Chữ còn có âm đọc khác: khóc, khấp, lớp, phấp."
+   },
+   "en": {
+    "meaning": "all over",
+    "distractors": ["then", "in time", "blind"],
+    "note": "This character writes the Vietnamese word “khắp”, meaning “all over”. It also has other readings: khóc, khấp, lớp, phấp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/泣#Vietnamese",
+    "key": "泣"
+   }
+  },
+  {
+   "id": "nom-u24f78",
+   "glyph": "𤽸",
+   "reading": "trắng",
+   "vi": {
+    "meaning": "trắng",
+    "distractors": ["dữ", "sánh", "vắn"],
+    "note": "Chữ này ghi từ “trắng”, tiếng Anh là “white”."
+   },
+   "en": {
+    "meaning": "white",
+    "distractors": ["ferocious", "to compare", "brief"],
+    "note": "This character writes the Vietnamese word “trắng”, meaning “white”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤽸#Vietnamese",
+    "key": "𤽸"
+   }
+  },
+  {
+   "id": "nom-u7240",
+   "glyph": "牀",
+   "reading": "giường",
+   "vi": {
+    "meaning": "giường",
+    "distractors": ["nghệ", "mít", "sẻ"],
+    "note": "Chữ này ghi từ “giường”, tiếng Anh là “bed”. Chữ còn có âm đọc khác: sàng."
+   },
+   "en": {
+    "meaning": "bed",
+    "distractors": ["turmeric", "jackfruit", "sparrow"],
+    "note": "This character writes the Vietnamese word “giường”, meaning “bed”. It also has other readings: sàng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/牀#Vietnamese",
+    "key": "牀"
+   }
+  },
+  {
+   "id": "nom-u200c5",
+   "glyph": "𠃅",
+   "reading": "mái",
+   "vi": {
+    "meaning": "mái",
+    "distractors": ["rộng", "thối", "mát"],
+    "note": "Chữ này ghi từ “mái”, tiếng Anh là “roof”. Chữ còn có âm đọc khác: máy, mé."
+   },
+   "en": {
+    "meaning": "roof",
+    "distractors": ["spacious", "rotten", "cool"],
+    "note": "This character writes the Vietnamese word “mái”, meaning “roof”. It also has other readings: máy, mé."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠃅#Vietnamese",
+    "key": "𠃅"
+   }
+  },
+  {
+   "id": "nom-u245d6",
+   "glyph": "𤗖",
+   "reading": "mảnh",
+   "vi": {
+    "meaning": "mảnh",
+    "distractors": ["kẹ", "dạ", "đặng"],
+    "note": "Chữ này ghi từ “mảnh”, tiếng Anh là “piece”. Chữ còn có âm đọc khác: vành."
+   },
+   "en": {
+    "meaning": "piece",
+    "distractors": ["tiger", "belly", "to obtain"],
+    "note": "This character writes the Vietnamese word “mảnh”, meaning “piece”. It also has other readings: vành."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤗖#Vietnamese",
+    "key": "𤗖"
+   }
+  },
+  {
+   "id": "nom-u2466d",
+   "glyph": "𤙭",
+   "reading": "bò",
+   "vi": {
+    "meaning": "bò",
+    "distractors": ["cúi", "cỏ", "bạc"],
+    "note": "Chữ này ghi từ “bò”, tiếng Anh là “bovine”."
+   },
+   "en": {
+    "meaning": "bovine",
+    "distractors": ["to bend", "grass", "silver"],
+    "note": "This character writes the Vietnamese word “bò”, meaning “bovine”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤙭#Vietnamese",
+    "key": "𤙭"
+   }
+  },
+  {
+   "id": "nom-u29e32",
+   "glyph": "𩸲",
+   "reading": "sứa",
+   "vi": {
+    "meaning": "sứa",
+    "distractors": ["ghế", "lỗ", "góc"],
+    "note": "Chữ này ghi từ “sứa”, tiếng Anh là “jellyfish”."
+   },
+   "en": {
+    "meaning": "jellyfish",
+    "distractors": ["seat", "hole", "corner"],
+    "note": "This character writes the Vietnamese word “sứa”, meaning “jellyfish”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩸲#Vietnamese",
+    "key": "𩸲"
+   }
+  },
+  {
+   "id": "nom-u22026",
+   "glyph": "𢀦",
+   "reading": "sửa",
+   "vi": {
+    "meaning": "sửa",
+    "distractors": ["dạo", "vả", "tắm"],
+    "note": "Chữ này ghi từ “sửa”, tiếng Anh là “to repair”."
+   },
+   "en": {
+    "meaning": "to repair",
+    "distractors": ["to walk", "besides", "to bathe"],
+    "note": "This character writes the Vietnamese word “sửa”, meaning “to repair”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢀦#Vietnamese",
+    "key": "𢀦"
+   }
+  },
+  {
+   "id": "nom-u22be2",
+   "glyph": "𢯢",
+   "reading": "sửa",
+   "vi": {
+    "meaning": "sửa",
+    "distractors": ["cất", "chưng", "gỡ"],
+    "note": "Chữ này ghi từ “sửa”, tiếng Anh là “to repair”."
+   },
+   "en": {
+    "meaning": "to repair",
+    "distractors": ["to lift", "to show off", "to disengage"],
+    "note": "This character writes the Vietnamese word “sửa”, meaning “to repair”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢯢#Vietnamese",
+    "key": "𢯢"
+   }
+  },
+  {
+   "id": "nom-u9b6f",
+   "glyph": "魯",
+   "reading": "lỗ",
+   "vi": {
+    "meaning": "lỗ",
+    "distractors": ["cỏ", "thẻ", "mun"],
+    "note": "Chữ này ghi từ “lỗ”, tiếng Anh là “hole”. Chữ còn có âm đọc khác: lúa, rua, trổ."
+   },
+   "en": {
+    "meaning": "hole",
+    "distractors": ["grass", "tag", "ebony"],
+    "note": "This character writes the Vietnamese word “lỗ”, meaning “hole”. It also has other readings: lúa, rua, trổ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/魯#Vietnamese",
+    "key": "魯"
+   }
+  },
+  {
+   "id": "nom-u4e42",
+   "glyph": "乂",
+   "reading": "nghệ",
+   "vi": {
+    "meaning": "nghệ",
+    "distractors": ["bè", "dặm", "chợ"],
+    "note": "Chữ này ghi từ “nghệ”, tiếng Anh là “turmeric”. Chữ còn có âm đọc khác: ngại."
+   },
+   "en": {
+    "meaning": "turmeric",
+    "distractors": ["raft", "mile", "market"],
+    "note": "This character writes the Vietnamese word “nghệ”, meaning “turmeric”. It also has other readings: ngại."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/乂#Vietnamese",
+    "key": "乂"
+   }
+  },
+  {
+   "id": "nom-u42b7",
+   "glyph": "䊷",
+   "reading": "chài",
+   "vi": {
+    "meaning": "chài",
+    "distractors": ["quà", "rừng", "mả"],
+    "note": "Chữ này ghi từ “chài”, tiếng Anh là “cast net”. Chữ còn có âm đọc khác: chời."
+   },
+   "en": {
+    "meaning": "cast net",
+    "distractors": ["present", "forest", "tomb"],
+    "note": "This character writes the Vietnamese word “chài”, meaning “cast net”. It also has other readings: chời."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/䊷#Vietnamese",
+    "key": "䊷"
+   }
+  },
+  {
+   "id": "nom-u29d5d",
+   "glyph": "𩵝",
+   "reading": "chài",
+   "vi": {
+    "meaning": "chài",
+    "distractors": ["chiều", "chông", "lỗ"],
+    "note": "Chữ này ghi từ “chài”, tiếng Anh là “cast net”."
+   },
+   "en": {
+    "meaning": "cast net",
+    "distractors": ["late afternoon", "spike", "hole"],
+    "note": "This character writes the Vietnamese word “chài”, meaning “cast net”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩵝#Vietnamese",
+    "key": "𩵝"
+   }
+  },
+  {
+   "id": "nom-u8c37",
+   "glyph": "谷",
+   "reading": "cốc",
+   "vi": {
+    "meaning": "cốc",
+    "distractors": ["giường", "thẻ", "nhàu"],
+    "note": "Chữ này ghi từ “cốc”, tiếng Anh là “glass”. Chữ còn có âm đọc khác: cóc, góc, gộc, ngóc."
+   },
+   "en": {
+    "meaning": "glass",
+    "distractors": ["bed", "tag", "to grumble"],
+    "note": "This character writes the Vietnamese word “cốc”, meaning “glass”. It also has other readings: cóc, góc, gộc, ngóc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/谷#Vietnamese",
+    "key": "谷"
+   }
+  },
+  {
+   "id": "nom-u9d52",
+   "glyph": "鵒",
+   "reading": "cốc",
+   "vi": {
+    "meaning": "cốc",
+    "distractors": ["dặm", "cặp", "màn"],
+    "note": "Chữ này ghi từ “cốc”, tiếng Anh là “cormorant”. Chữ còn có âm đọc khác: dục."
+   },
+   "en": {
+    "meaning": "cormorant",
+    "distractors": ["mile", "schoolbag", "mosquito net"],
+    "note": "This character writes the Vietnamese word “cốc”, meaning “cormorant”. It also has other readings: dục."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/鵒#Vietnamese",
+    "key": "鵒"
+   }
+  },
+  {
+   "id": "nom-u218bb",
+   "glyph": "𡢻",
+   "reading": "nợ",
+   "vi": {
+    "meaning": "nợ",
+    "distractors": ["lỗ", "gió", "giày"],
+    "note": "Chữ này ghi từ “nợ”, tiếng Anh là “debt”."
+   },
+   "en": {
+    "meaning": "debt",
+    "distractors": ["hole", "wind", "shoe"],
+    "note": "This character writes the Vietnamese word “nợ”, meaning “debt”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡢻#Vietnamese",
+    "key": "𡢻"
+   }
+  },
+  {
+   "id": "nom-u210cb",
+   "glyph": "𡃋",
+   "reading": "tròn",
+   "vi": {
+    "meaning": "tròn",
+    "distractors": ["rách", "ngọng", "chậm"],
+    "note": "Chữ này ghi từ “tròn”, tiếng Anh là “round”."
+   },
+   "en": {
+    "meaning": "round",
+    "distractors": ["torn", "lisp", "slow"],
+    "note": "This character writes the Vietnamese word “tròn”, meaning “round”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡃋#Vietnamese",
+    "key": "𡃋"
+   }
+  },
+  {
+   "id": "nom-u2123a",
+   "glyph": "𡈺",
+   "reading": "tròn",
+   "vi": {
+    "meaning": "tròn",
+    "distractors": ["vắn", "đui", "ngọng"],
+    "note": "Chữ này ghi từ “tròn”, tiếng Anh là “round”."
+   },
+   "en": {
+    "meaning": "round",
+    "distractors": ["brief", "blind", "lisp"],
+    "note": "This character writes the Vietnamese word “tròn”, meaning “round”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡈺#Vietnamese",
+    "key": "𡈺"
+   }
+  },
+  {
+   "id": "nom-u27dfa",
+   "glyph": "𧷺",
+   "reading": "tròn",
+   "vi": {
+    "meaning": "tròn",
+    "distractors": ["hanh", "mái", "trắng"],
+    "note": "Chữ này ghi từ “tròn”, tiếng Anh là “round”."
+   },
+   "en": {
+    "meaning": "round",
+    "distractors": ["dry", "roof", "white"],
+    "note": "This character writes the Vietnamese word “tròn”, meaning “round”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧷺#Vietnamese",
+    "key": "𧷺"
+   }
+  },
+  {
+   "id": "nom-u863f",
+   "glyph": "蘿",
+   "reading": "lá",
+   "vi": {
+    "meaning": "lá",
+    "distractors": ["bụi", "cỏ", "nết"],
+    "note": "Chữ này ghi từ “lá”, tiếng Anh là “leaf”. Chữ còn có âm đọc khác: la."
+   },
+   "en": {
+    "meaning": "leaf",
+    "distractors": ["dust", "grass", "habit"],
+    "note": "This character writes the Vietnamese word “lá”, meaning “leaf”. It also has other readings: la."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/蘿#Vietnamese",
+    "key": "蘿"
+   }
+  },
+  {
+   "id": "nom-u26cbf",
+   "glyph": "𦲿",
+   "reading": "lá",
+   "vi": {
+    "meaning": "lá",
+    "distractors": ["giấy", "cát", "đền"],
+    "note": "Chữ này ghi từ “lá”, tiếng Anh là “leaf”."
+   },
+   "en": {
+    "meaning": "leaf",
+    "distractors": ["paper", "sand", "temple"],
+    "note": "This character writes the Vietnamese word “lá”, meaning “leaf”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦲿#Vietnamese",
+    "key": "𦲿"
+   }
+  },
+  {
+   "id": "nom-u25596",
+   "glyph": "𥖖",
+   "reading": "vỡ",
+   "vi": {
+    "meaning": "vỡ",
+    "distractors": ["lùng", "ươm", "cãi"],
+    "note": "Chữ này ghi từ “vỡ”, tiếng Anh là “to break into pieces”."
+   },
+   "en": {
+    "meaning": "to break into pieces",
+    "distractors": ["to search for", "to germinate silk", "to answer back"],
+    "note": "This character writes the Vietnamese word “vỡ”, meaning “to break into pieces”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥖖#Vietnamese",
+    "key": "𥖖"
+   }
+  },
+  {
+   "id": "nom-u23601",
+   "glyph": "𣘁",
+   "reading": "cà",
+   "vi": {
+    "meaning": "cà",
+    "distractors": ["mòi", "tí", "cỗi"],
+    "note": "Chữ này ghi từ “cà”, tiếng Anh là “including the eggplant”."
+   },
+   "en": {
+    "meaning": "including the eggplant",
+    "distractors": ["used in cá mòi", "a little bit", "stunted by old age"],
+    "note": "This character writes the Vietnamese word “cà”, meaning “including the eggplant”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣘁#Vietnamese",
+    "key": "𣘁"
+   }
+  },
+  {
+   "id": "nom-u21823",
+   "glyph": "𡠣",
+   "reading": "cưới",
+   "vi": {
+    "meaning": "cưới",
+    "distractors": ["tắt", "khêu", "chẻ"],
+    "note": "Chữ này ghi từ “cưới”, tiếng Anh là “to marry”."
+   },
+   "en": {
+    "meaning": "to marry",
+    "distractors": ["to be out", "to extract", "to split"],
+    "note": "This character writes the Vietnamese word “cưới”, meaning “to marry”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡠣#Vietnamese",
+    "key": "𡠣"
+   }
+  },
+  {
+   "id": "nom-u642c",
+   "glyph": "搬",
+   "reading": "bưng",
+   "vi": {
+    "meaning": "bưng",
+    "distractors": ["lùng", "mân", "khêu"],
+    "note": "Chữ này ghi từ “bưng”, tiếng Anh là “to carry”. Chữ còn có âm đọc khác: ban, bàn."
+   },
+   "en": {
+    "meaning": "to carry",
+    "distractors": ["to search for", "to caress", "to extract"],
+    "note": "This character writes the Vietnamese word “bưng”, meaning “to carry”. It also has other readings: ban, bàn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/搬#Vietnamese",
+    "key": "搬"
+   }
+  },
+  {
+   "id": "nom-u2421c",
+   "glyph": "𤈜",
+   "reading": "cháy",
+   "vi": {
+    "meaning": "cháy",
+    "distractors": ["lùng", "sửa", "tủi"],
+    "note": "Chữ này ghi từ “cháy”, tiếng Anh là “to burn”. Chữ còn có âm đọc khác: chói, chấy, chới, giỏi."
+   },
+   "en": {
+    "meaning": "to burn",
+    "distractors": ["to search for", "to repair", "to deplore"],
+    "note": "This character writes the Vietnamese word “cháy”, meaning “to burn”. It also has other readings: chói, chấy, chới, giỏi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤈜#Vietnamese",
+    "key": "𤈜"
+   }
+  },
+  {
+   "id": "nom-u267f9",
+   "glyph": "𦟹",
+   "reading": "lồn",
+   "vi": {
+    "meaning": "lồn",
+    "distractors": ["cúi", "chiều", "thợ"],
+    "note": "Chữ này ghi từ “lồn”, tiếng Anh là “cunt”. Chữ còn có âm đọc khác: lòn, trôn."
+   },
+   "en": {
+    "meaning": "cunt",
+    "distractors": ["to bend", "late afternoon", "laborer"],
+    "note": "This character writes the Vietnamese word “lồn”, meaning “cunt”. It also has other readings: lòn, trôn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦟹#Vietnamese",
+    "key": "𦟹"
+   }
+  },
+  {
+   "id": "nom-u291aa",
+   "glyph": "𩆪",
+   "reading": "mịt",
+   "vi": {
+    "meaning": "mịt",
+    "distractors": ["lãng", "nhớp", "đồn"],
+    "note": "Chữ này ghi từ “mịt”, tiếng Anh là “hard to see anything”."
+   },
+   "en": {
+    "meaning": "hard to see anything",
+    "distractors": ["used in lãng đãng", "dirty and sticky", "to spread a rumor"],
+    "note": "This character writes the Vietnamese word “mịt”, meaning “hard to see anything”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩆪#Vietnamese",
+    "key": "𩆪"
+   }
+  },
+  {
+   "id": "nom-u21181",
+   "glyph": "𡆁",
+   "reading": "nhàu",
+   "vi": {
+    "meaning": "nhàu",
+    "distractors": ["chữ", "đền", "thỏ"],
+    "note": "Chữ này ghi từ “nhàu”, tiếng Anh là “to grumble”. Chữ còn có âm đọc khác: nhảu."
+   },
+   "en": {
+    "meaning": "to grumble",
+    "distractors": ["writing system", "temple", "rabbit"],
+    "note": "This character writes the Vietnamese word “nhàu”, meaning “to grumble”. It also has other readings: nhảu."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡆁#Vietnamese",
+    "key": "𡆁"
+   }
+  },
+  {
+   "id": "nom-u25089",
+   "glyph": "𥂉",
+   "reading": "trộm",
+   "vi": {
+    "meaning": "trộm",
+    "distractors": ["ghế", "vóc", "gấu"],
+    "note": "Chữ này ghi từ “trộm”, tiếng Anh là “thief”."
+   },
+   "en": {
+    "meaning": "thief",
+    "distractors": ["seat", "brocade", "bear"],
+    "note": "This character writes the Vietnamese word “trộm”, meaning “thief”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥂉#Vietnamese",
+    "key": "𥂉"
+   }
+  },
+  {
+   "id": "nom-u6c9a",
+   "glyph": "沚",
+   "reading": "chảy",
+   "vi": {
+    "meaning": "chảy",
+    "distractors": ["biết", "mân", "chở"],
+    "note": "Chữ này ghi từ “chảy”, tiếng Anh là “to flow”. Chữ còn có âm đọc khác: chải, trẩy."
+   },
+   "en": {
+    "meaning": "to flow",
+    "distractors": ["to know", "to caress", "to transport"],
+    "note": "This character writes the Vietnamese word “chảy”, meaning “to flow”. It also has other readings: chải, trẩy."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/沚#Vietnamese",
+    "key": "沚"
+   }
+  },
+  {
+   "id": "nom-u59b8",
+   "glyph": "妸",
+   "reading": "ả",
+   "vi": {
+    "meaning": "ả",
+    "distractors": ["cùm", "mít", "gỗ"],
+    "note": "Chữ này ghi từ “ả”, tiếng Anh là “elder sister”. Chữ còn có âm đọc khác: gã, gả."
+   },
+   "en": {
+    "meaning": "elder sister",
+    "distractors": ["fetters", "jackfruit", "wood"],
+    "note": "This character writes the Vietnamese word “ả”, meaning “elder sister”. It also has other readings: gã, gả."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/妸#Vietnamese",
+    "key": "妸"
+   }
+  },
+  {
+   "id": "nom-u2964b",
+   "glyph": "𩙋",
+   "reading": "gió",
+   "vi": {
+    "meaning": "gió",
+    "distractors": ["ngàn", "mả", "cát"],
+    "note": "Chữ này ghi từ “gió”, tiếng Anh là “wind”."
+   },
+   "en": {
+    "meaning": "wind",
+    "distractors": ["the woods", "tomb", "sand"],
+    "note": "This character writes the Vietnamese word “gió”, meaning “wind”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩙋#Vietnamese",
+    "key": "𩙋"
+   }
+  },
+  {
+   "id": "nom-u2964c",
+   "glyph": "𩙌",
+   "reading": "gió",
+   "vi": {
+    "meaning": "gió",
+    "distractors": ["cúi", "góc", "quà"],
+    "note": "Chữ này ghi từ “gió”, tiếng Anh là “wind”."
+   },
+   "en": {
+    "meaning": "wind",
+    "distractors": ["to bend", "corner", "present"],
+    "note": "This character writes the Vietnamese word “gió”, meaning “wind”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩙌#Vietnamese",
+    "key": "𩙌"
+   }
+  },
+  {
+   "id": "nom-u2964d",
+   "glyph": "𩙍",
+   "reading": "gió",
+   "vi": {
+    "meaning": "gió",
+    "distractors": ["sáo", "mỏ", "chài"],
+    "note": "Chữ này ghi từ “gió”, tiếng Anh là “wind”."
+   },
+   "en": {
+    "meaning": "wind",
+    "distractors": ["blackbird", "beak", "cast net"],
+    "note": "This character writes the Vietnamese word “gió”, meaning “wind”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩙍#Vietnamese",
+    "key": "𩙍"
+   }
+  },
+  {
+   "id": "nom-u73e5",
+   "glyph": "珥",
+   "reading": "nhẹ",
+   "vi": {
+    "meaning": "nhẹ",
+    "distractors": ["rách", "chặt", "sánh"],
+    "note": "Chữ này ghi từ “nhẹ”, tiếng Anh là “light”. Chữ còn có âm đọc khác: lẹ, nhĩ, nhị."
+   },
+   "en": {
+    "meaning": "light",
+    "distractors": ["torn", "to cut", "to compare"],
+    "note": "This character writes the Vietnamese word “nhẹ”, meaning “light”. It also has other readings: lẹ, nhĩ, nhị."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/珥#Vietnamese",
+    "key": "珥"
+   }
+  },
+  {
+   "id": "nom-u2893c",
+   "glyph": "𨤼",
+   "reading": "nặng",
+   "vi": {
+    "meaning": "nặng",
+    "distractors": ["lành", "béo", "ngọng"],
+    "note": "Chữ này ghi từ “nặng”, tiếng Anh là “heavy”."
+   },
+   "en": {
+    "meaning": "heavy",
+    "distractors": ["good", "fat", "lisp"],
+    "note": "This character writes the Vietnamese word “nặng”, meaning “heavy”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨤼#Vietnamese",
+    "key": "𨤼"
+   }
+  },
+  {
+   "id": "nom-u214c7",
+   "glyph": "𡓇",
+   "reading": "chõ",
+   "vi": {
+    "meaning": "chõ",
+    "distractors": ["bò", "gừng", "chữ"],
+    "note": "Chữ này ghi từ “chõ”, tiếng Anh là “steam boiler”. Chữ còn có âm đọc khác: chỗ, lỗ, xó."
+   },
+   "en": {
+    "meaning": "steam boiler",
+    "distractors": ["bovine", "ginger", "letter"],
+    "note": "This character writes the Vietnamese word “chõ”, meaning “steam boiler”. It also has other readings: chỗ, lỗ, xó."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡓇#Vietnamese",
+    "key": "𡓇"
+   }
+  },
+  {
+   "id": "nom-u864e",
+   "glyph": "虎",
+   "reading": "hổ",
+   "vi": {
+    "meaning": "hổ",
+    "distractors": ["xoài", "bã", "ghế"],
+    "note": "Chữ này ghi từ “hổ”, tiếng Anh là “ashamed”."
+   },
+   "en": {
+    "meaning": "ashamed",
+    "distractors": ["mango", "residue", "seat"],
+    "note": "This character writes the Vietnamese word “hổ”, meaning “ashamed”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/虎#Vietnamese",
+    "key": "虎"
+   }
+  },
+  {
+   "id": "nom-u8513",
+   "glyph": "蔓",
+   "reading": "mơn",
+   "vi": {
+    "meaning": "mơn",
+    "distractors": ["nhặt", "tắt", "cỗi"],
+    "note": "Chữ này ghi từ “mơn”, tiếng Anh là “used in mơn mởn”. Chữ còn có âm đọc khác: man, mởn."
+   },
+   "en": {
+    "meaning": "used in mơn mởn",
+    "distractors": ["to pick up", "to be out", "stunted by old age"],
+    "note": "This character writes the Vietnamese word “mơn”, meaning “used in mơn mởn”. It also has other readings: man, mởn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/蔓#Vietnamese",
+    "key": "蔓"
+   }
+  },
+  {
+   "id": "nom-u21da8",
+   "glyph": "𡶨",
+   "reading": "ngàn",
+   "vi": {
+    "meaning": "ngàn",
+    "distractors": ["cát", "mía", "giấy"],
+    "note": "Chữ này ghi từ “ngàn”, tiếng Anh là “the woods”."
+   },
+   "en": {
+    "meaning": "the woods",
+    "distractors": ["sand", "sugar cane", "paper"],
+    "note": "This character writes the Vietnamese word “ngàn”, meaning “the woods”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡶨#Vietnamese",
+    "key": "𡶨"
+   }
+  },
+  {
+   "id": "nom-u7184",
+   "glyph": "熄",
+   "reading": "tắt",
+   "vi": {
+    "meaning": "tắt",
+    "distractors": ["nối", "mắc", "thở"],
+    "note": "Chữ này ghi từ “tắt”, tiếng Anh là “to be out”. Chữ còn có âm đọc khác: tức."
+   },
+   "en": {
+    "meaning": "to be out",
+    "distractors": ["to join", "to hang", "to breathe out"],
+    "note": "This character writes the Vietnamese word “tắt”, meaning “to be out”. It also has other readings: tức."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/熄#Vietnamese",
+    "key": "熄"
+   }
+  },
+  {
+   "id": "nom-u24395",
+   "glyph": "𤎕",
+   "reading": "tắt",
+   "vi": {
+    "meaning": "tắt",
+    "distractors": ["lấp", "đốt", "thở"],
+    "note": "Chữ này ghi từ “tắt”, tiếng Anh là “to be out”."
+   },
+   "en": {
+    "meaning": "to be out",
+    "distractors": ["to fill up", "to set fire to", "to breathe out"],
+    "note": "This character writes the Vietnamese word “tắt”, meaning “to be out”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤎕#Vietnamese",
+    "key": "𤎕"
+   }
+  },
+  {
+   "id": "nom-u6ccd",
+   "glyph": "泍",
+   "reading": "bẩn",
+   "vi": {
+    "meaning": "bẩn",
+    "distractors": ["chặt", "ốm", "mát"],
+    "note": "Chữ này ghi từ “bẩn”, tiếng Anh là “dirty”."
+   },
+   "en": {
+    "meaning": "dirty",
+    "distractors": ["to cut", "skinny", "cool"],
+    "note": "This character writes the Vietnamese word “bẩn”, meaning “dirty”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/泍#Vietnamese",
+    "key": "泍"
+   }
+  },
+  {
+   "id": "nom-u23c7f",
+   "glyph": "𣱿",
+   "reading": "nhớp",
+   "vi": {
+    "meaning": "nhớp",
+    "distractors": ["chặt", "sốt", "sánh"],
+    "note": "Chữ này ghi từ “nhớp”, tiếng Anh là “dirty and sticky”. Chữ còn có âm đọc khác: nhấp."
+   },
+   "en": {
+    "meaning": "dirty and sticky",
+    "distractors": ["to cut", "steaming hot", "to compare"],
+    "note": "This character writes the Vietnamese word “nhớp”, meaning “dirty and sticky”. It also has other readings: nhấp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣱿#Vietnamese",
+    "key": "𣱿"
+   }
+  },
+  {
+   "id": "nom-u5428",
+   "glyph": "吨",
+   "reading": "đồn",
+   "vi": {
+    "meaning": "đồn",
+    "distractors": ["quẻ", "nia", "góc"],
+    "note": "Chữ này ghi từ “đồn”, tiếng Anh là “to spread a rumor”. Chữ còn có âm đọc khác: dồn, giòn, rộn, xôn."
+   },
+   "en": {
+    "meaning": "to spread a rumor",
+    "distractors": ["divinatory sign or symbol", "small winnowing basket", "used in gai góc"],
+    "note": "This character writes the Vietnamese word “đồn”, meaning “to spread a rumor”. It also has other readings: dồn, giòn, rộn, xôn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/吨#Vietnamese",
+    "key": "吨"
+   }
+  },
+  {
+   "id": "nom-u5409",
+   "glyph": "吉",
+   "reading": "cát",
+   "vi": {
+    "meaning": "cát",
+    "distractors": ["sáo", "lưỡi", "mun"],
+    "note": "Chữ này ghi từ “cát”, tiếng Anh là “sand”. Chữ còn có âm đọc khác: cất, cứt."
+   },
+   "en": {
+    "meaning": "sand",
+    "distractors": ["bamboo flute", "tongue", "ebony"],
+    "note": "This character writes the Vietnamese word “cát”, meaning “sand”. It also has other readings: cất, cứt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/吉#Vietnamese",
+    "key": "吉"
+   }
+  },
+  {
+   "id": "nom-u212e5",
+   "glyph": "𡋥",
+   "reading": "cát",
+   "vi": {
+    "meaning": "cát",
+    "distractors": ["cốc", "gừng", "cỏ"],
+    "note": "Chữ này ghi từ “cát”, tiếng Anh là “sand”."
+   },
+   "en": {
+    "meaning": "sand",
+    "distractors": ["cormorant", "ginger", "grass"],
+    "note": "This character writes the Vietnamese word “cát”, meaning “sand”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡋥#Vietnamese",
+    "key": "𡋥"
+   }
+  },
+  {
+   "id": "nom-u23ec5",
+   "glyph": "𣻅",
+   "reading": "cát",
+   "vi": {
+    "meaning": "cát",
+    "distractors": ["sứ", "nạng", "mun"],
+    "note": "Chữ này ghi từ “cát”, tiếng Anh là “sand”."
+   },
+   "en": {
+    "meaning": "sand",
+    "distractors": ["chinaware", "crutch", "ebony"],
+    "note": "This character writes the Vietnamese word “cát”, meaning “sand”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣻅#Vietnamese",
+    "key": "𣻅"
+   }
+  },
+  {
+   "id": "nom-u591c",
+   "glyph": "夜",
+   "reading": "dạ",
+   "vi": {
+    "meaning": "dạ",
+    "distractors": ["đặng", "mảnh", "kẹ"],
+    "note": "Chữ này ghi từ “dạ”, tiếng Anh là “yes”. Chữ còn có âm đọc khác: dại, rà, rá, rạ."
+   },
+   "en": {
+    "meaning": "yes",
+    "distractors": ["to obtain", "piece", "tiger"],
+    "note": "This character writes the Vietnamese word “dạ”, meaning “yes”. It also has other readings: dại, rà, rá, rạ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/夜#Vietnamese",
+    "key": "夜"
+   }
+  },
+  {
+   "id": "nom-u80e3",
+   "glyph": "胣",
+   "reading": "dạ",
+   "vi": {
+    "meaning": "dạ",
+    "distractors": ["kẹ", "đặng", "mảnh"],
+    "note": "Chữ này ghi từ “dạ”, tiếng Anh là “belly”. Chữ còn có âm đọc khác: nhựa."
+   },
+   "en": {
+    "meaning": "belly",
+    "distractors": ["tiger", "to obtain", "piece"],
+    "note": "This character writes the Vietnamese word “dạ”, meaning “belly”. It also has other readings: nhựa."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/胣#Vietnamese",
+    "key": "胣"
+   }
+  },
+  {
+   "id": "nom-u24830",
+   "glyph": "𤠰",
+   "reading": "gấu",
+   "vi": {
+    "meaning": "gấu",
+    "distractors": ["nửa", "nghệ", "cốc"],
+    "note": "Chữ này ghi từ “gấu”, tiếng Anh là “bear”."
+   },
+   "en": {
+    "meaning": "bear",
+    "distractors": ["half", "turmeric", "cormorant"],
+    "note": "This character writes the Vietnamese word “gấu”, meaning “bear”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤠰#Vietnamese",
+    "key": "𤠰"
+   }
+  },
+  {
+   "id": "nom-u942e",
+   "glyph": "鐮",
+   "reading": "liềm",
+   "vi": {
+    "meaning": "liềm",
+    "distractors": ["xoài", "vóc", "bạc"],
+    "note": "Chữ này ghi từ “liềm”, tiếng Anh là “sickle”. Chữ còn có âm đọc khác: liêm, lẹm."
+   },
+   "en": {
+    "meaning": "sickle",
+    "distractors": ["mango", "brocade", "silver"],
+    "note": "This character writes the Vietnamese word “liềm”, meaning “sickle”. It also has other readings: liêm, lẹm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/鐮#Vietnamese",
+    "key": "鐮"
+   }
+  },
+  {
+   "id": "nom-u737a",
+   "glyph": "獺",
+   "reading": "rái",
+   "vi": {
+    "meaning": "rái",
+    "distractors": ["thẻ", "mèo", "rìu"],
+    "note": "Chữ này ghi từ “rái”, tiếng Anh là “otter”. Chữ còn có âm đọc khác: lại, lạt, thát."
+   },
+   "en": {
+    "meaning": "otter",
+    "distractors": ["tag", "cat", "axe"],
+    "note": "This character writes the Vietnamese word “rái”, meaning “otter”. It also has other readings: lại, lạt, thát."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/獺#Vietnamese",
+    "key": "獺"
+   }
+  },
+  {
+   "id": "nom-u2843f",
+   "glyph": "𨐿",
+   "reading": "chát",
+   "vi": {
+    "meaning": "chát",
+    "distractors": ["siêng", "tròn", "sánh"],
+    "note": "Chữ này ghi từ “chát”, tiếng Anh là “astringent”."
+   },
+   "en": {
+    "meaning": "astringent",
+    "distractors": ["industrious", "round", "to compare"],
+    "note": "This character writes the Vietnamese word “chát”, meaning “astringent”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨐿#Vietnamese",
+    "key": "𨐿"
+   }
+  },
+  {
+   "id": "nom-u7309",
+   "glyph": "猉",
+   "reading": "cầy",
+   "vi": {
+    "meaning": "cầy",
+    "distractors": ["bẫy", "sữa", "cờ"],
+    "note": "Chữ này ghi từ “cầy”, tiếng Anh là “civet”."
+   },
+   "en": {
+    "meaning": "civet",
+    "distractors": ["trap", "milk", "flag"],
+    "note": "This character writes the Vietnamese word “cầy”, meaning “civet”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/猉#Vietnamese",
+    "key": "猉"
+   }
+  },
+  {
+   "id": "nom-u8dec",
+   "glyph": "跬",
+   "reading": "khoẻ",
+   "vi": {
+    "meaning": "khoẻ",
+    "distractors": ["ấm", "rách", "ốm"],
+    "note": "Chữ này ghi từ “khoẻ”, tiếng Anh là “strong”. Chữ còn có âm đọc khác: hài, khoè, khuể, quế."
+   },
+   "en": {
+    "meaning": "strong",
+    "distractors": ["warm", "torn", "skinny"],
+    "note": "This character writes the Vietnamese word “khoẻ”, meaning “strong”. It also has other readings: hài, khoè, khuể, quế."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/跬#Vietnamese",
+    "key": "跬"
+   }
+  },
+  {
+   "id": "nom-u2a5ab",
+   "glyph": "𪖫",
+   "reading": "mũi",
+   "vi": {
+    "meaning": "mũi",
+    "distractors": ["gió", "chắt", "gỗ"],
+    "note": "Chữ này ghi từ “mũi”, tiếng Anh là “nose”."
+   },
+   "en": {
+    "meaning": "nose",
+    "distractors": ["wind", "great-grandchild", "wood"],
+    "note": "This character writes the Vietnamese word “mũi”, meaning “nose”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𪖫#Vietnamese",
+    "key": "𪖫"
+   }
+  },
+  {
+   "id": "nom-u6a7d",
+   "glyph": "橽",
+   "reading": "thớt",
+   "vi": {
+    "meaning": "thớt",
+    "distractors": ["cúi", "mũi", "dặm"],
+    "note": "Chữ này ghi từ “thớt”, tiếng Anh là “chopping board”. Chữ còn có âm đọc khác: thốt."
+   },
+   "en": {
+    "meaning": "chopping board",
+    "distractors": ["to bend", "nose", "mile"],
+    "note": "This character writes the Vietnamese word “thớt”, meaning “chopping board”. It also has other readings: thốt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/橽#Vietnamese",
+    "key": "橽"
+   }
+  },
+  {
+   "id": "nom-u232c2",
+   "glyph": "𣋂",
+   "reading": "chiều",
+   "vi": {
+    "meaning": "chiều",
+    "distractors": ["nửa", "cặp", "óc"],
+    "note": "Chữ này ghi từ “chiều”, tiếng Anh là “late afternoon”."
+   },
+   "en": {
+    "meaning": "late afternoon",
+    "distractors": ["half", "schoolbag", "brain"],
+    "note": "This character writes the Vietnamese word “chiều”, meaning “late afternoon”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣋂#Vietnamese",
+    "key": "𣋂"
+   }
+  },
+  {
+   "id": "nom-u2909f",
+   "glyph": "𩂟",
+   "reading": "mù",
+   "vi": {
+    "meaning": "mù",
+    "distractors": ["tròn", "ốm", "thối"],
+    "note": "Chữ này ghi từ “mù”, tiếng Anh là “blinding”."
+   },
+   "en": {
+    "meaning": "blinding",
+    "distractors": ["round", "skinny", "rotten"],
+    "note": "This character writes the Vietnamese word “mù”, meaning “blinding”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩂟#Vietnamese",
+    "key": "𩂟"
+   }
+  },
+  {
+   "id": "nom-u2084f",
+   "glyph": "𠡏",
+   "reading": "siêng",
+   "vi": {
+    "meaning": "siêng",
+    "distractors": ["ngắn", "mờ", "béo"],
+    "note": "Chữ này ghi từ “siêng”, tiếng Anh là “diligent”."
+   },
+   "en": {
+    "meaning": "diligent",
+    "distractors": ["short", "dim", "fat"],
+    "note": "This character writes the Vietnamese word “siêng”, meaning “diligent”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠡏#Vietnamese",
+    "key": "𠡏"
+   }
+  },
+  {
+   "id": "nom-u24bfa",
+   "glyph": "𤯺",
+   "reading": "siêng",
+   "vi": {
+    "meaning": "siêng",
+    "distractors": ["sánh", "mờ", "bẩn"],
+    "note": "Chữ này ghi từ “siêng”, tiếng Anh là “industrious”."
+   },
+   "en": {
+    "meaning": "industrious",
+    "distractors": ["to compare", "dim", "dirty"],
+    "note": "This character writes the Vietnamese word “siêng”, meaning “industrious”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤯺#Vietnamese",
+    "key": "𤯺"
+   }
+  },
+  {
+   "id": "nom-u6c81",
+   "glyph": "沁",
+   "reading": "tắm",
+   "vi": {
+    "meaning": "tắm",
+    "distractors": ["móc", "gỡ", "thèm"],
+    "note": "Chữ này ghi từ “tắm”, tiếng Anh là “to bathe”. Chữ còn có âm đọc khác: thấm, tôm, tăm."
+   },
+   "en": {
+    "meaning": "to bathe",
+    "distractors": ["dew", "to disengage", "to want"],
+    "note": "This character writes the Vietnamese word “tắm”, meaning “to bathe”. It also has other readings: thấm, tôm, tăm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/沁#Vietnamese",
+    "key": "沁"
+   }
+  },
+  {
+   "id": "nom-u9127",
+   "glyph": "鄧",
+   "reading": "đặng",
+   "vi": {
+    "meaning": "đặng",
+    "distractors": ["kẹ", "mảnh", "dạ"],
+    "note": "Chữ này ghi từ “đặng”, tiếng Anh là “to obtain”. Chữ còn có âm đọc khác: dâng, dựng, rặng, đựng."
+   },
+   "en": {
+    "meaning": "to obtain",
+    "distractors": ["tiger", "piece", "yes"],
+    "note": "This character writes the Vietnamese word “đặng”, meaning “to obtain”. It also has other readings: dâng, dựng, rặng, đựng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/鄧#Vietnamese",
+    "key": "鄧"
+   }
+  },
+  {
+   "id": "nom-u695b",
+   "glyph": "楛",
+   "reading": "gỗ",
+   "vi": {
+    "meaning": "gỗ",
+    "distractors": ["ngàn", "chuột", "trần"],
+    "note": "Chữ này ghi từ “gỗ”, tiếng Anh là “wood”. Chữ còn có âm đọc khác: gõ."
+   },
+   "en": {
+    "meaning": "wood",
+    "distractors": ["the woods", "rat", "bare"],
+    "note": "This character writes the Vietnamese word “gỗ”, meaning “wood”. It also has other readings: gõ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/楛#Vietnamese",
+    "key": "楛"
+   }
+  },
+  {
+   "id": "nom-u6717",
+   "glyph": "朗",
+   "reading": "lãng",
+   "vi": {
+    "meaning": "lãng",
+    "distractors": ["mịt", "nhớp", "khoá"],
+    "note": "Chữ này ghi từ “lãng”, tiếng Anh là “used in lãng đãng”. Chữ còn có âm đọc khác: láng, lắng, lẳng, lặng."
+   },
+   "en": {
+    "meaning": "used in lãng đãng",
+    "distractors": ["hard to see anything", "dirty and sticky", "short for ổ khoá"],
+    "note": "This character writes the Vietnamese word “lãng”, meaning “used in lãng đãng”. It also has other readings: láng, lắng, lẳng, lặng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/朗#Vietnamese",
+    "key": "朗"
+   }
+  },
+  {
+   "id": "nom-u20bbe",
+   "glyph": "𠮾",
+   "reading": "ngọt",
+   "vi": {
+    "meaning": "ngọt",
+    "distractors": ["ấm", "ngại", "lành"],
+    "note": "Chữ này ghi từ “ngọt”, tiếng Anh là “sweet”. Chữ còn có âm đọc khác: hót, ngát, ngút, ngất."
+   },
+   "en": {
+    "meaning": "sweet",
+    "distractors": ["warm", "worried", "good"],
+    "note": "This character writes the Vietnamese word “ngọt”, meaning “sweet”. It also has other readings: hót, ngát, ngút, ngất."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠮾#Vietnamese",
+    "key": "𠮾"
+   }
+  },
+  {
+   "id": "nom-u24bbf",
+   "glyph": "𤮿",
+   "reading": "ngọt",
+   "vi": {
+    "meaning": "ngọt",
+    "distractors": ["kẹo", "siêng", "vắn"],
+    "note": "Chữ này ghi từ “ngọt”, tiếng Anh là “sweet”."
+   },
+   "en": {
+    "meaning": "sweet",
+    "distractors": ["candy", "diligent", "brief"],
+    "note": "This character writes the Vietnamese word “ngọt”, meaning “sweet”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤮿#Vietnamese",
+    "key": "𤮿"
+   }
+  },
+  {
+   "id": "nom-u27108",
+   "glyph": "𧄈",
+   "reading": "rêu",
+   "vi": {
+    "meaning": "rêu",
+    "distractors": ["chài", "áng", "nách"],
+    "note": "Chữ này ghi từ “rêu”, tiếng Anh là “moss”."
+   },
+   "en": {
+    "meaning": "moss",
+    "distractors": ["cast net", "father", "armpit"],
+    "note": "This character writes the Vietnamese word “rêu”, meaning “moss”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧄈#Vietnamese",
+    "key": "𧄈"
+   }
+  },
+  {
+   "id": "nom-u901f",
+   "glyph": "速",
+   "reading": "tốc",
+   "vi": {
+    "meaning": "tốc",
+    "distractors": ["vỡ", "ươm", "tắt"],
+    "note": "Chữ này ghi từ “tốc”, tiếng Anh là “to be raised up”. Chữ còn có âm đọc khác: tóc."
+   },
+   "en": {
+    "meaning": "to be raised up",
+    "distractors": ["to break into pieces", "to germinate silk", "to be out"],
+    "note": "This character writes the Vietnamese word “tốc”, meaning “to be raised up”. It also has other readings: tóc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/速#Vietnamese",
+    "key": "速"
+   }
+  },
+  {
+   "id": "nom-u219ab",
+   "glyph": "𡦫",
+   "reading": "chắt",
+   "vi": {
+    "meaning": "chắt",
+    "distractors": ["chữ", "nách", "bận"],
+    "note": "Chữ này ghi từ “chắt”, tiếng Anh là “great-grandchild”."
+   },
+   "en": {
+    "meaning": "great-grandchild",
+    "distractors": ["writing system", "armpit", "time"],
+    "note": "This character writes the Vietnamese word “chắt”, meaning “great-grandchild”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡦫#Vietnamese",
+    "key": "𡦫"
+   }
+  },
+  {
+   "id": "nom-u5c64",
+   "glyph": "層",
+   "reading": "tầng",
+   "vi": {
+    "meaning": "tầng",
+    "distractors": ["bạc", "nết", "nửa"],
+    "note": "Chữ này ghi từ “tầng”, tiếng Anh là “layer”. Chữ còn có âm đọc khác: tàng, tằng, từng."
+   },
+   "en": {
+    "meaning": "layer",
+    "distractors": ["silver", "habit", "half"],
+    "note": "This character writes the Vietnamese word “tầng”, meaning “layer”. It also has other readings: tàng, tằng, từng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/層#Vietnamese",
+    "key": "層"
+   }
+  },
+  {
+   "id": "nom-u7f77",
+   "glyph": "罷",
+   "reading": "bãi",
+   "vi": {
+    "meaning": "bãi",
+    "distractors": ["khói", "bè", "bụi"],
+    "note": "Chữ này ghi từ “bãi”, tiếng Anh là “shore”. Chữ còn có âm đọc khác: bảy, bởi."
+   },
+   "en": {
+    "meaning": "shore",
+    "distractors": ["smoke", "raft", "dust"],
+    "note": "This character writes the Vietnamese word “bãi”, meaning “shore”. It also has other readings: bảy, bởi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/罷#Vietnamese",
+    "key": "罷"
+   }
+  },
+  {
+   "id": "nom-u214c1",
+   "glyph": "𡓁",
+   "reading": "bãi",
+   "vi": {
+    "meaning": "bãi",
+    "distractors": ["dặm", "đáy", "nền"],
+    "note": "Chữ này ghi từ “bãi”, tiếng Anh là “shore”."
+   },
+   "en": {
+    "meaning": "shore",
+    "distractors": ["mile", "bottom", "foundation"],
+    "note": "This character writes the Vietnamese word “bãi”, meaning “shore”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡓁#Vietnamese",
+    "key": "𡓁"
+   }
+  },
+  {
+   "id": "nom-u8520",
+   "glyph": "蔠",
+   "reading": "chông",
+   "vi": {
+    "meaning": "chông",
+    "distractors": ["lá", "lỗ", "vóc"],
+    "note": "Chữ này ghi từ “chông”, tiếng Anh là “spike”. Chữ còn có âm đọc khác: chong, giong."
+   },
+   "en": {
+    "meaning": "spike",
+    "distractors": ["leaf", "hole", "brocade"],
+    "note": "This character writes the Vietnamese word “chông”, meaning “spike”. It also has other readings: chong, giong."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/蔠#Vietnamese",
+    "key": "蔠"
+   }
+  },
+  {
+   "id": "nom-u4e0e",
+   "glyph": "与",
+   "reading": "dữ",
+   "vi": {
+    "meaning": "dữ",
+    "distractors": ["siêng", "bẩn", "lạnh"],
+    "note": "Chữ này ghi từ “dữ”, tiếng Anh là “ferocious”."
+   },
+   "en": {
+    "meaning": "ferocious",
+    "distractors": ["diligent", "dirty", "cold"],
+    "note": "This character writes the Vietnamese word “dữ”, meaning “ferocious”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/与#Vietnamese",
+    "key": "与"
+   }
+  },
+  {
+   "id": "nom-u8207",
+   "glyph": "與",
+   "reading": "dữ",
+   "vi": {
+    "meaning": "dữ",
+    "distractors": ["mờ", "đói", "ngại"],
+    "note": "Chữ này ghi từ “dữ”, tiếng Anh là “ferocious”. Chữ còn có âm đọc khác: dở, giữ."
+   },
+   "en": {
+    "meaning": "ferocious",
+    "distractors": ["dim", "hungry", "worried"],
+    "note": "This character writes the Vietnamese word “dữ”, meaning “ferocious”. It also has other readings: dở, giữ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/與#Vietnamese",
+    "key": "與"
+   }
+  },
+  {
+   "id": "nom-u27994",
+   "glyph": "𧦔",
+   "reading": "ghế",
+   "vi": {
+    "meaning": "ghế",
+    "distractors": ["chữ", "tóc", "bã"],
+    "note": "Chữ này ghi từ “ghế”, tiếng Anh là “seat”."
+   },
+   "en": {
+    "meaning": "seat",
+    "distractors": ["letter", "headhair", "residue"],
+    "note": "This character writes the Vietnamese word “ghế”, meaning “seat”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧦔#Vietnamese",
+    "key": "𧦔"
+   }
+  },
+  {
+   "id": "nom-u62ee",
+   "glyph": "拮",
+   "reading": "cất",
+   "vi": {
+    "meaning": "cất",
+    "distractors": ["thở", "thờ", "tắt"],
+    "note": "Chữ này ghi từ “cất”, tiếng Anh là “to lift”. Chữ còn có âm đọc khác: cắt, gật."
+   },
+   "en": {
+    "meaning": "to lift",
+    "distractors": ["to breathe out", "to worship", "to be out"],
+    "note": "This character writes the Vietnamese word “cất”, meaning “to lift”. It also has other readings: cắt, gật."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/拮#Vietnamese",
+    "key": "拮"
+   }
+  },
+  {
+   "id": "nom-u5e54",
+   "glyph": "幔",
+   "reading": "màn",
+   "vi": {
+    "meaning": "màn",
+    "distractors": ["bùn", "gió", "khói"],
+    "note": "Chữ này ghi từ “màn”, tiếng Anh là “mosquito net”. Chữ còn có âm đọc khác: mạn."
+   },
+   "en": {
+    "meaning": "mosquito net",
+    "distractors": ["mud", "wind", "smoke"],
+    "note": "This character writes the Vietnamese word “màn”, meaning “mosquito net”. It also has other readings: mạn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/幔#Vietnamese",
+    "key": "幔"
+   }
+  },
+  {
+   "id": "nom-u8c93",
+   "glyph": "貓",
+   "reading": "mèo",
+   "vi": {
+    "meaning": "mèo",
+    "distractors": ["nhàu", "sứa", "gió"],
+    "note": "Chữ này ghi từ “mèo”, tiếng Anh là “cat”. Chữ còn có âm đọc khác: miêu."
+   },
+   "en": {
+    "meaning": "cat",
+    "distractors": ["to grumble", "jellyfish", "wind"],
+    "note": "This character writes the Vietnamese word “mèo”, meaning “cat”. It also has other readings: miêu."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/貓#Vietnamese",
+    "key": "貓"
+   }
+  },
+  {
+   "id": "nom-u213e2",
+   "glyph": "𡏢",
+   "reading": "mả",
+   "vi": {
+    "meaning": "mả",
+    "distractors": ["má", "nẻo", "sữa"],
+    "note": "Chữ này ghi từ “mả”, tiếng Anh là “tomb”."
+   },
+   "en": {
+    "meaning": "tomb",
+    "distractors": ["cheek", "path", "milk"],
+    "note": "This character writes the Vietnamese word “mả”, meaning “tomb”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡏢#Vietnamese",
+    "key": "𡏢"
+   }
+  },
+  {
+   "id": "nom-u3915",
+   "glyph": "㤕",
+   "reading": "trót",
+   "vi": {
+    "meaning": "trót",
+    "distractors": ["lật", "chưng", "ươm"],
+    "note": "Chữ này ghi từ “trót”, tiếng Anh là “to make a mistake”. Chữ còn có âm đọc khác: chút, xót."
+   },
+   "en": {
+    "meaning": "to make a mistake",
+    "distractors": ["to turn upside down", "to show off", "to germinate silk"],
+    "note": "This character writes the Vietnamese word “trót”, meaning “to make a mistake”. It also has other readings: chút, xót."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/㤕#Vietnamese",
+    "key": "㤕"
+   }
+  },
+  {
+   "id": "nom-u228c3",
+   "glyph": "𢣃",
+   "reading": "tủi",
+   "vi": {
+    "meaning": "tủi",
+    "distractors": ["thèm", "biết", "cất"],
+    "note": "Chữ này ghi từ “tủi”, tiếng Anh là “to deplore”."
+   },
+   "en": {
+    "meaning": "to deplore",
+    "distractors": ["to want", "to know", "to lift"],
+    "note": "This character writes the Vietnamese word “tủi”, meaning “to deplore”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢣃#Vietnamese",
+    "key": "𢣃"
+   }
+  },
+  {
+   "id": "nom-u8ab2",
+   "glyph": "課",
+   "reading": "khoá",
+   "vi": {
+    "meaning": "khoá",
+    "distractors": ["nia", "mòi", "tí"],
+    "note": "Chữ này ghi từ “khoá”, tiếng Anh là “short for ổ khoá”. Chữ còn có âm đọc khác: quẻ, thuở."
+   },
+   "en": {
+    "meaning": "short for ổ khoá",
+    "distractors": ["small winnowing basket", "used in cá mòi", "a little bit"],
+    "note": "This character writes the Vietnamese word “khoá”, meaning “short for ổ khoá”. It also has other readings: quẻ, thuở."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/課#Vietnamese",
+    "key": "課"
+   }
+  },
+  {
+   "id": "nom-u25296",
+   "glyph": "𥊖",
+   "reading": "đui",
+   "vi": {
+    "meaning": "đui",
+    "distractors": ["thối", "tròn", "trống"],
+    "note": "Chữ này ghi từ “đui”, tiếng Anh là “blind”."
+   },
+   "en": {
+    "meaning": "blind",
+    "distractors": ["rotten", "round", "drum"],
+    "note": "This character writes the Vietnamese word “đui”, meaning “blind”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥊖#Vietnamese",
+    "key": "𥊖"
+   }
+  },
+  {
+   "id": "nom-u28139",
+   "glyph": "𨄹",
+   "reading": "dạo",
+   "vi": {
+    "meaning": "dạo",
+    "distractors": ["chảy", "quây", "sửa"],
+    "note": "Chữ này ghi từ “dạo”, tiếng Anh là “to walk”. Chữ còn có âm đọc khác: giạo."
+   },
+   "en": {
+    "meaning": "to walk",
+    "distractors": ["to flow", "to enclose", "to repair"],
+    "note": "This character writes the Vietnamese word “dạo”, meaning “to walk”. It also has other readings: giạo."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨄹#Vietnamese",
+    "key": "𨄹"
+   }
+  },
+  {
+   "id": "nom-u22d11",
+   "glyph": "𢴑",
+   "reading": "dứt",
+   "vi": {
+    "meaning": "dứt",
+    "distractors": ["quây", "gỡ", "lợp"],
+    "note": "Chữ này ghi từ “dứt”, tiếng Anh là “to cease”. Chữ còn có âm đọc khác: dắt, tắt, đứt."
+   },
+   "en": {
+    "meaning": "to cease",
+    "distractors": ["to enclose", "to disengage", "to roof"],
+    "note": "This character writes the Vietnamese word “dứt”, meaning “to cease”. It also has other readings: dắt, tắt, đứt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢴑#Vietnamese",
+    "key": "𢴑"
+   }
+  },
+  {
+   "id": "nom-u564b",
+   "glyph": "噋",
+   "reading": "xôn",
+   "vi": {
+    "meaning": "xôn",
+    "distractors": ["bát", "cãi", "lùng"],
+    "note": "Chữ này ghi từ “xôn”, tiếng Anh là “used in xôn xao”. Chữ còn có âm đọc khác: don, nhốn, nhợn, nôn."
+   },
+   "en": {
+    "meaning": "used in xôn xao",
+    "distractors": ["type of bowl", "to answer back", "to search for"],
+    "note": "This character writes the Vietnamese word “xôn”, meaning “used in xôn xao”. It also has other readings: don, nhốn, nhợn, nôn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/噋#Vietnamese",
+    "key": "噋"
+   }
+  },
+  {
+   "id": "nom-u6cb9",
+   "glyph": "油",
+   "reading": "dầu",
+   "vi": {
+    "meaning": "dầu",
+    "distractors": ["nết", "cát", "sữa"],
+    "note": "Chữ này ghi từ “dầu”, tiếng Anh là “oil”. Chữ còn có âm đọc khác: du."
+   },
+   "en": {
+    "meaning": "oil",
+    "distractors": ["habit", "sand", "milk"],
+    "note": "This character writes the Vietnamese word “dầu”, meaning “oil”. It also has other readings: du."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/油#Vietnamese",
+    "key": "油"
+   }
+  },
+  {
+   "id": "nom-u2500c",
+   "glyph": "𥀌",
+   "reading": "giày",
+   "vi": {
+    "meaning": "giày",
+    "distractors": ["nết", "gió", "bãi"],
+    "note": "Chữ này ghi từ “giày”, tiếng Anh là “shoe”."
+   },
+   "en": {
+    "meaning": "shoe",
+    "distractors": ["habit", "wind", "shore"],
+    "note": "This character writes the Vietnamese word “giày”, meaning “shoe”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥀌#Vietnamese",
+    "key": "𥀌"
+   }
+  },
+  {
+   "id": "nom-u6d85",
+   "glyph": "涅",
+   "reading": "nết",
+   "vi": {
+    "meaning": "nết",
+    "distractors": ["nạng", "góc", "bẫy"],
+    "note": "Chữ này ghi từ “nết”, tiếng Anh là “habit”. Chữ còn có âm đọc khác: nát."
+   },
+   "en": {
+    "meaning": "habit",
+    "distractors": ["crutch", "corner", "trap"],
+    "note": "This character writes the Vietnamese word “nết”, meaning “habit”. It also has other readings: nát."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/涅#Vietnamese",
+    "key": "涅"
+   }
+  },
+  {
+   "id": "nom-u28aca",
+   "glyph": "𨫊",
+   "reading": "sắt",
+   "vi": {
+    "meaning": "sắt",
+    "distractors": ["chữ", "chông", "vỏ"],
+    "note": "Chữ này ghi từ “sắt”, tiếng Anh là “iron”."
+   },
+   "en": {
+    "meaning": "iron",
+    "distractors": ["writing system", "spike", "cover"],
+    "note": "This character writes the Vietnamese word “sắt”, meaning “iron”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨫊#Vietnamese",
+    "key": "𨫊"
+   }
+  },
+  {
+   "id": "nom-u995e",
+   "glyph": "饞",
+   "reading": "thèm",
+   "vi": {
+    "meaning": "thèm",
+    "distractors": ["quây", "mắc", "chẻ"],
+    "note": "Chữ này ghi từ “thèm”, tiếng Anh là “to want”. Chữ còn có âm đọc khác: sàm, thiểm."
+   },
+   "en": {
+    "meaning": "to want",
+    "distractors": ["to enclose", "to hang", "to split"],
+    "note": "This character writes the Vietnamese word “thèm”, meaning “to want”. It also has other readings: sàm, thiểm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/饞#Vietnamese",
+    "key": "饞"
+   }
+  },
+  {
+   "id": "nom-u20663",
+   "glyph": "𠙣",
+   "reading": "bẫy",
+   "vi": {
+    "meaning": "bẫy",
+    "distractors": ["bùn", "ghế", "dặm"],
+    "note": "Chữ này ghi từ “bẫy”, tiếng Anh là “trap”."
+   },
+   "en": {
+    "meaning": "trap",
+    "distractors": ["mud", "seat", "mile"],
+    "note": "This character writes the Vietnamese word “bẫy”, meaning “trap”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠙣#Vietnamese",
+    "key": "𠙣"
+   }
+  },
+  {
+   "id": "nom-u23613",
+   "glyph": "𣘓",
+   "reading": "bẫy",
+   "vi": {
+    "meaning": "bẫy",
+    "distractors": ["cờ", "sáo", "bè"],
+    "note": "Chữ này ghi từ “bẫy”, tiếng Anh là “trap”. Chữ còn có âm đọc khác: bưởi, vải."
+   },
+   "en": {
+    "meaning": "trap",
+    "distractors": ["flag", "blackbird", "raft"],
+    "note": "This character writes the Vietnamese word “bẫy”, meaning “trap”. It also has other readings: bưởi, vải."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣘓#Vietnamese",
+    "key": "𣘓"
+   }
+  },
+  {
+   "id": "nom-u21255",
+   "glyph": "𡉕",
+   "reading": "hòn",
+   "vi": {
+    "meaning": "hòn",
+    "distractors": ["chưng", "khoá", "tắt"],
+    "note": "Chữ này ghi từ “hòn”, tiếng Anh là “classifier used for small”."
+   },
+   "en": {
+    "meaning": "classifier used for small",
+    "distractors": ["to show off", "short for ổ khoá", "to be out"],
+    "note": "This character writes the Vietnamese word “hòn”, meaning “classifier used for small”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡉕#Vietnamese",
+    "key": "𡉕"
+   }
+  },
+  {
+   "id": "nom-u213ef",
+   "glyph": "𡏯",
+   "reading": "vại",
+   "vi": {
+    "meaning": "vại",
+    "distractors": ["khoá", "lầu", "ghềnh"],
+    "note": "Chữ này ghi từ “vại”, tiếng Anh là “kind of earthenware jar”."
+   },
+   "en": {
+    "meaning": "kind of earthenware jar",
+    "distractors": ["short for ổ khoá", "a multistory building", "used in gập ghềnh"],
+    "note": "This character writes the Vietnamese word “vại”, meaning “kind of earthenware jar”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡏯#Vietnamese",
+    "key": "𡏯"
+   }
+  },
+  {
+   "id": "nom-u76ce",
+   "glyph": "盎",
+   "reading": "áng",
+   "vi": {
+    "meaning": "áng",
+    "distractors": ["bạc", "gấu", "đền"],
+    "note": "Chữ này ghi từ “áng”, tiếng Anh là “father”. Chữ còn có âm đọc khác: ang, đám."
+   },
+   "en": {
+    "meaning": "father",
+    "distractors": ["silver", "bear", "temple"],
+    "note": "This character writes the Vietnamese word “áng”, meaning “father”. It also has other readings: ang, đám."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/盎#Vietnamese",
+    "key": "盎"
+   }
+  },
+  {
+   "id": "nom-u24fe4",
+   "glyph": "𤿤",
+   "reading": "bè",
+   "vi": {
+    "meaning": "bè",
+    "distractors": ["thẻ", "miệng", "cột"],
+    "note": "Chữ này ghi từ “bè”, tiếng Anh là “raft”."
+   },
+   "en": {
+    "meaning": "raft",
+    "distractors": ["tag", "mouth", "pillar"],
+    "note": "This character writes the Vietnamese word “bè”, meaning “raft”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤿤#Vietnamese",
+    "key": "𤿤"
+   }
+  },
+  {
+   "id": "nom-u232e9",
+   "glyph": "𣋩",
+   "reading": "lát",
+   "vi": {
+    "meaning": "lát",
+    "distractors": ["nửa", "nêm", "lưỡi"],
+    "note": "Chữ này ghi từ “lát”, tiếng Anh là “moment”."
+   },
+   "en": {
+    "meaning": "moment",
+    "distractors": ["half", "wedge", "tongue"],
+    "note": "This character writes the Vietnamese word “lát”, meaning “moment”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣋩#Vietnamese",
+    "key": "𣋩"
+   }
+  },
+  {
+   "id": "nom-u220f1",
+   "glyph": "𢃱",
+   "reading": "mũ",
+   "vi": {
+    "meaning": "mũ",
+    "distractors": ["góc", "ghế", "rêu"],
+    "note": "Chữ này ghi từ “mũ”, tiếng Anh là “hat”."
+   },
+   "en": {
+    "meaning": "hat",
+    "distractors": ["corner", "seat", "moss"],
+    "note": "This character writes the Vietnamese word “mũ”, meaning “hat”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢃱#Vietnamese",
+    "key": "𢃱"
+   }
+  },
+  {
+   "id": "nom-u3c19",
+   "glyph": "㰙",
+   "reading": "nạng",
+   "vi": {
+    "meaning": "nạng",
+    "distractors": ["ngàn", "mé", "liềm"],
+    "note": "Chữ này ghi từ “nạng”, tiếng Anh là “crutch”."
+   },
+   "en": {
+    "meaning": "crutch",
+    "distractors": ["the woods", "side", "sickle"],
+    "note": "This character writes the Vietnamese word “nạng”, meaning “crutch”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/㰙#Vietnamese",
+    "key": "㰙"
+   }
+  },
+  {
+   "id": "nom-u88ca",
+   "glyph": "裊",
+   "reading": "nẻo",
+   "vi": {
+    "meaning": "nẻo",
+    "distractors": ["rêu", "bãi", "hộp"],
+    "note": "Chữ này ghi từ “nẻo”, tiếng Anh là “path”. Chữ còn có âm đọc khác: dẻo, nếu."
+   },
+   "en": {
+    "meaning": "path",
+    "distractors": ["moss", "shore", "box"],
+    "note": "This character writes the Vietnamese word “nẻo”, meaning “path”. It also has other readings: dẻo, nếu."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/裊#Vietnamese",
+    "key": "裊"
+   }
+  },
+  {
+   "id": "nom-u756a",
+   "glyph": "番",
+   "reading": "phen",
+   "vi": {
+    "meaning": "phen",
+    "distractors": ["nghệ", "má", "cùm"],
+    "note": "Chữ này ghi từ “phen”, tiếng Anh là “time”. Chữ còn có âm đọc khác: phan, phiên, phiện."
+   },
+   "en": {
+    "meaning": "time",
+    "distractors": ["turmeric", "cheek", "fetters"],
+    "note": "This character writes the Vietnamese word “phen”, meaning “time”. It also has other readings: phan, phiên, phiện."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/番#Vietnamese",
+    "key": "番"
+   }
+  },
+  {
+   "id": "nom-u203f2",
+   "glyph": "𠏲",
+   "reading": "thợ",
+   "vi": {
+    "meaning": "thợ",
+    "distractors": ["chắt", "màn", "lưỡi"],
+    "note": "Chữ này ghi từ “thợ”, tiếng Anh là “laborer”."
+   },
+   "en": {
+    "meaning": "laborer",
+    "distractors": ["great-grandchild", "mosquito net", "tongue"],
+    "note": "This character writes the Vietnamese word “thợ”, meaning “laborer”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠏲#Vietnamese",
+    "key": "𠏲"
+   }
+  },
+  {
+   "id": "nom-u7c60",
+   "glyph": "籠",
+   "reading": "lồng",
+   "vi": {
+    "meaning": "lồng",
+    "distractors": ["muối", "mũi", "bẫy"],
+    "note": "Chữ này ghi từ “lồng”, tiếng Anh là “cage”. Chữ còn có âm đọc khác: lung."
+   },
+   "en": {
+    "meaning": "cage",
+    "distractors": ["salt", "nose", "trap"],
+    "note": "This character writes the Vietnamese word “lồng”, meaning “cage”. It also has other readings: lung."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/籠#Vietnamese",
+    "key": "籠"
+   }
+  },
+  {
+   "id": "nom-u2230a",
+   "glyph": "𢌊",
+   "reading": "rộng",
+   "vi": {
+    "meaning": "rộng",
+    "distractors": ["lạnh", "ấm", "trắng"],
+    "note": "Chữ này ghi từ “rộng”, tiếng Anh là “spacious”."
+   },
+   "en": {
+    "meaning": "spacious",
+    "distractors": ["cold", "warm", "white"],
+    "note": "This character writes the Vietnamese word “rộng”, meaning “spacious”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢌊#Vietnamese",
+    "key": "𢌊"
+   }
+  },
+  {
+   "id": "nom-u2230c",
+   "glyph": "𢌌",
+   "reading": "rộng",
+   "vi": {
+    "meaning": "rộng",
+    "distractors": ["rách", "đui", "ốm"],
+    "note": "Chữ này ghi từ “rộng”, tiếng Anh là “spacious”."
+   },
+   "en": {
+    "meaning": "spacious",
+    "distractors": ["torn", "blind", "skinny"],
+    "note": "This character writes the Vietnamese word “rộng”, meaning “spacious”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢌌#Vietnamese",
+    "key": "𢌌"
+   }
+  },
+  {
+   "id": "nom-u91df",
+   "glyph": "釟",
+   "reading": "bát",
+   "vi": {
+    "meaning": "bát",
+    "distractors": ["quẻ", "cỗi", "cà"],
+    "note": "Chữ này ghi từ “bát”, tiếng Anh là “type of bowl”. Chữ còn có âm đọc khác: díp."
+   },
+   "en": {
+    "meaning": "type of bowl",
+    "distractors": ["divinatory sign or symbol", "stunted by old age", "including the eggplant"],
+    "note": "This character writes the Vietnamese word “bát”, meaning “type of bowl”. It also has other readings: díp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/釟#Vietnamese",
+    "key": "釟"
+   }
+  },
+  {
+   "id": "nom-u3b72",
+   "glyph": "㭲",
+   "reading": "góc",
+   "vi": {
+    "meaning": "góc",
+    "distractors": ["tí", "nia", "cỗi"],
+    "note": "Chữ này ghi từ “góc”, tiếng Anh là “used in gai góc”. Chữ còn có âm đọc khác: cọc, gốc."
+   },
+   "en": {
+    "meaning": "used in gai góc",
+    "distractors": ["a little bit", "small winnowing basket", "stunted by old age"],
+    "note": "This character writes the Vietnamese word “góc”, meaning “used in gai góc”. It also has other readings: cọc, gốc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/㭲#Vietnamese",
+    "key": "㭲"
+   }
+  },
+  {
+   "id": "nom-u89d2",
+   "glyph": "角",
+   "reading": "góc",
+   "vi": {
+    "meaning": "góc",
+    "distractors": ["cột", "chắt", "nách"],
+    "note": "Chữ này ghi từ “góc”, tiếng Anh là “corner”. Chữ còn có âm đọc khác: giác."
+   },
+   "en": {
+    "meaning": "corner",
+    "distractors": ["pillar", "great-grandchild", "armpit"],
+    "note": "This character writes the Vietnamese word “góc”, meaning “corner”. It also has other readings: giác."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/角#Vietnamese",
+    "key": "角"
+   }
+  },
+  {
+   "id": "nom-u278f3",
+   "glyph": "𧣳",
+   "reading": "góc",
+   "vi": {
+    "meaning": "góc",
+    "distractors": ["đền", "cỏ", "gấu"],
+    "note": "Chữ này ghi từ “góc”, tiếng Anh là “corner”."
+   },
+   "en": {
+    "meaning": "corner",
+    "distractors": ["temple", "grass", "bear"],
+    "note": "This character writes the Vietnamese word “góc”, meaning “corner”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧣳#Vietnamese",
+    "key": "𧣳"
+   }
+  },
+  {
+   "id": "nom-u4ea8",
+   "glyph": "亨",
+   "reading": "hanh",
+   "vi": {
+    "meaning": "hanh",
+    "distractors": ["chậm", "đói", "sánh"],
+    "note": "Chữ này ghi từ “hanh”, tiếng Anh là “dry”."
+   },
+   "en": {
+    "meaning": "dry",
+    "distractors": ["slow", "hungry", "to compare"],
+    "note": "This character writes the Vietnamese word “hanh”, meaning “dry”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/亨#Vietnamese",
+    "key": "亨"
+   }
+  },
+  {
+   "id": "nom-u99a8",
+   "glyph": "馨",
+   "reading": "hanh",
+   "vi": {
+    "meaning": "hanh",
+    "distractors": ["tròn", "rách", "mát"],
+    "note": "Chữ này ghi từ “hanh”, tiếng Anh là “dry”. Chữ còn có âm đọc khác: hang, hênh."
+   },
+   "en": {
+    "meaning": "dry",
+    "distractors": ["round", "torn", "cool"],
+    "note": "This character writes the Vietnamese word “hanh”, meaning “dry”. It also has other readings: hang, hênh."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/馨#Vietnamese",
+    "key": "馨"
+   }
+  },
+  {
+   "id": "nom-u24ff0",
+   "glyph": "𤿰",
+   "reading": "trống",
+   "vi": {
+    "meaning": "trống",
+    "distractors": ["liệt", "ngọt", "vắn"],
+    "note": "Chữ này ghi từ “trống”, tiếng Anh là “drum”."
+   },
+   "en": {
+    "meaning": "drum",
+    "distractors": ["paralyzed", "sweet", "brief"],
+    "note": "This character writes the Vietnamese word “trống”, meaning “drum”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤿰#Vietnamese",
+    "key": "𤿰"
+   }
+  },
+  {
+   "id": "nom-u2a520",
+   "glyph": "𪔠",
+   "reading": "trống",
+   "vi": {
+    "meaning": "trống",
+    "distractors": ["tròn", "thắm", "hanh"],
+    "note": "Chữ này ghi từ “trống”, tiếng Anh là “drum”."
+   },
+   "en": {
+    "meaning": "drum",
+    "distractors": ["round", "dark", "dry"],
+    "note": "This character writes the Vietnamese word “trống”, meaning “drum”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𪔠#Vietnamese",
+    "key": "𪔠"
+   }
+  },
+  {
+   "id": "nom-u202a1",
+   "glyph": "𠊡",
+   "reading": "vững",
+   "vi": {
+    "meaning": "vững",
+    "distractors": ["bẩn", "thắm", "nặng"],
+    "note": "Chữ này ghi từ “vững”, tiếng Anh là “stable”. Chữ còn có âm đọc khác: vửng."
+   },
+   "en": {
+    "meaning": "stable",
+    "distractors": ["dirty", "dark", "heavy"],
+    "note": "This character writes the Vietnamese word “vững”, meaning “stable”. It also has other readings: vửng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠊡#Vietnamese",
+    "key": "𠊡"
+   }
+  },
+  {
+   "id": "nom-u29d9d",
+   "glyph": "𩶝",
+   "reading": "chình",
+   "vi": {
+    "meaning": "chình",
+    "distractors": ["khoá", "tí", "vỡ"],
+    "note": "Chữ này ghi từ “chình”, tiếng Anh là “used in cá chình”."
+   },
+   "en": {
+    "meaning": "used in cá chình",
+    "distractors": ["short for ổ khoá", "a little bit", "to break into pieces"],
+    "note": "This character writes the Vietnamese word “chình”, meaning “used in cá chình”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩶝#Vietnamese",
+    "key": "𩶝"
+   }
+  },
+  {
+   "id": "nom-u200e9",
+   "glyph": "𠃩",
+   "reading": "chín",
+   "vi": {
+    "meaning": "chín",
+    "distractors": ["nhì", "sáu", "bốn"],
+    "note": "Chữ này ghi từ “chín”, tiếng Anh là “nine”."
+   },
+   "en": {
+    "meaning": "nine",
+    "distractors": ["second", "six", "four"],
+    "note": "This character writes the Vietnamese word “chín”, meaning “nine”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠃩#Vietnamese",
+    "key": "𠃩"
+   }
+  },
+  {
+   "id": "nom-u241ea",
+   "glyph": "𤇪",
+   "reading": "chín",
+   "vi": {
+    "meaning": "chín",
+    "distractors": ["nhì", "bốn", "sáu"],
+    "note": "Chữ này ghi từ “chín”, tiếng Anh là “nine”."
+   },
+   "en": {
+    "meaning": "nine",
+    "distractors": ["second", "four", "six"],
+    "note": "This character writes the Vietnamese word “chín”, meaning “nine”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤇪#Vietnamese",
+    "key": "𤇪"
+   }
+  },
+  {
+   "id": "nom-u24499",
+   "glyph": "𤒙",
+   "reading": "chín",
+   "vi": {
+    "meaning": "chín",
+    "distractors": ["nhì", "sáu", "bốn"],
+    "note": "Chữ này ghi từ “chín”, tiếng Anh là “nine”."
+   },
+   "en": {
+    "meaning": "nine",
+    "distractors": ["second", "six", "four"],
+    "note": "This character writes the Vietnamese word “chín”, meaning “nine”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤒙#Vietnamese",
+    "key": "𤒙"
+   }
+  },
+  {
+   "id": "nom-u26e6f",
+   "glyph": "𦹯",
+   "reading": "cỏ",
+   "vi": {
+    "meaning": "cỏ",
+    "distractors": ["cát", "gừng", "cột"],
+    "note": "Chữ này ghi từ “cỏ”, tiếng Anh là “grass”."
+   },
+   "en": {
+    "meaning": "grass",
+    "distractors": ["sand", "ginger", "pillar"],
+    "note": "This character writes the Vietnamese word “cỏ”, meaning “grass”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦹯#Vietnamese",
+    "key": "𦹯"
+   }
+  },
+  {
+   "id": "nom-u26e75",
+   "glyph": "𦹵",
+   "reading": "cỏ",
+   "vi": {
+    "meaning": "cỏ",
+    "distractors": ["lưỡi", "mũ", "dặm"],
+    "note": "Chữ này ghi từ “cỏ”, tiếng Anh là “grass”."
+   },
+   "en": {
+    "meaning": "grass",
+    "distractors": ["tongue", "hat", "mile"],
+    "note": "This character writes the Vietnamese word “cỏ”, meaning “grass”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦹵#Vietnamese",
+    "key": "𦹵"
+   }
+  },
+  {
+   "id": "nom-u25687",
+   "glyph": "𥚇",
+   "reading": "lưỡi",
+   "vi": {
+    "meaning": "lưỡi",
+    "distractors": ["mũ", "cúi", "nửa"],
+    "note": "Chữ này ghi từ “lưỡi”, tiếng Anh là “tongue”. Chữ còn có âm đọc khác: rươi."
+   },
+   "en": {
+    "meaning": "tongue",
+    "distractors": ["hat", "to bend", "half"],
+    "note": "This character writes the Vietnamese word “lưỡi”, meaning “tongue”. It also has other readings: rươi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥚇#Vietnamese",
+    "key": "𥚇"
+   }
+  },
+  {
+   "id": "nom-u269dc",
+   "glyph": "𦧜",
+   "reading": "lưỡi",
+   "vi": {
+    "meaning": "lưỡi",
+    "distractors": ["cúi", "bọng", "nợ"],
+    "note": "Chữ này ghi từ “lưỡi”, tiếng Anh là “tongue”."
+   },
+   "en": {
+    "meaning": "tongue",
+    "distractors": ["to bend", "vesicle", "debt"],
+    "note": "This character writes the Vietnamese word “lưỡi”, meaning “tongue”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦧜#Vietnamese",
+    "key": "𦧜"
+   }
+  },
+  {
+   "id": "nom-u29c7b",
+   "glyph": "𩱻",
+   "reading": "quẻ",
+   "vi": {
+    "meaning": "quẻ",
+    "distractors": ["nia", "lầu", "vại"],
+    "note": "Chữ này ghi từ “quẻ”, tiếng Anh là “divinatory sign or symbol”."
+   },
+   "en": {
+    "meaning": "divinatory sign or symbol",
+    "distractors": ["small winnowing basket", "a multistory building", "kind of earthenware jar"],
+    "note": "This character writes the Vietnamese word “quẻ”, meaning “divinatory sign or symbol”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩱻#Vietnamese",
+    "key": "𩱻"
+   }
+  },
+  {
+   "id": "nom-u25406",
+   "glyph": "𥐆",
+   "reading": "vắn",
+   "vi": {
+    "meaning": "vắn",
+    "distractors": ["rách", "lạnh", "khoẻ"],
+    "note": "Chữ này ghi từ “vắn”, tiếng Anh là “brief”. Chữ còn có âm đọc khác: ngắn."
+   },
+   "en": {
+    "meaning": "brief",
+    "distractors": ["torn", "cold", "strong"],
+    "note": "This character writes the Vietnamese word “vắn”, meaning “brief”. It also has other readings: ngắn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥐆#Vietnamese",
+    "key": "𥐆"
+   }
+  },
+  {
+   "id": "nom-u29e33",
+   "glyph": "𩸳",
+   "reading": "mòi",
+   "vi": {
+    "meaning": "mòi",
+    "distractors": ["nia", "giêng", "vại"],
+    "note": "Chữ này ghi từ “mòi”, tiếng Anh là “used in cá mòi”."
+   },
+   "en": {
+    "meaning": "used in cá mòi",
+    "distractors": ["small winnowing basket", "short for tháng giêng", "kind of earthenware jar"],
+    "note": "This character writes the Vietnamese word “mòi”, meaning “used in cá mòi”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩸳#Vietnamese",
+    "key": "𩸳"
+   }
+  },
+  {
+   "id": "nom-u212c2",
+   "glyph": "𡋂",
+   "reading": "nền",
+   "vi": {
+    "meaning": "nền",
+    "distractors": ["lồng", "lá", "xoài"],
+    "note": "Chữ này ghi từ “nền”, tiếng Anh là “foundation”. Chữ còn có âm đọc khác: lèn."
+   },
+   "en": {
+    "meaning": "foundation",
+    "distractors": ["cage", "leaf", "mango"],
+    "note": "This character writes the Vietnamese word “nền”, meaning “foundation”. It also has other readings: lèn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡋂#Vietnamese",
+    "key": "𡋂"
+   }
+  },
+  {
+   "id": "nom-u870d",
+   "glyph": "蜍",
+   "reading": "thờ",
+   "vi": {
+    "meaning": "thờ",
+    "distractors": ["dứt", "vả", "dựng"],
+    "note": "Chữ này ghi từ “thờ”, tiếng Anh là “to worship”."
+   },
+   "en": {
+    "meaning": "to worship",
+    "distractors": ["to cease", "to slap", "to erect"],
+    "note": "This character writes the Vietnamese word “thờ”, meaning “to worship”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/蜍#Vietnamese",
+    "key": "蜍"
+   }
+  },
+  {
+   "id": "nom-u2011c",
+   "glyph": "𠄜",
+   "reading": "thờ",
+   "vi": {
+    "meaning": "thờ",
+    "distractors": ["chưng", "vả", "lấp"],
+    "note": "Chữ này ghi từ “thờ”, tiếng Anh là “to worship”."
+   },
+   "en": {
+    "meaning": "to worship",
+    "distractors": ["to show off", "to slap", "to fill up"],
+    "note": "This character writes the Vietnamese word “thờ”, meaning “to worship”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠄜#Vietnamese",
+    "key": "𠄜"
+   }
+  },
+  {
+   "id": "nom-u7616",
+   "glyph": "瘖",
+   "reading": "ốm",
+   "vi": {
+    "meaning": "ốm",
+    "distractors": ["trắng", "siêng", "lành"],
+    "note": "Chữ này ghi từ “ốm”, tiếng Anh là “skinny”."
+   },
+   "en": {
+    "meaning": "skinny",
+    "distractors": ["white", "industrious", "good"],
+    "note": "This character writes the Vietnamese word “ốm”, meaning “skinny”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/瘖#Vietnamese",
+    "key": "瘖"
+   }
+  },
+  {
+   "id": "nom-u200aa",
+   "glyph": "𠂪",
+   "reading": "bèn",
+   "vi": {
+    "meaning": "bèn",
+    "distractors": ["khắp", "kịp", "mát"],
+    "note": "Chữ này ghi từ “bèn”, tiếng Anh là “then”."
+   },
+   "en": {
+    "meaning": "then",
+    "distractors": ["all over", "in time", "cool"],
+    "note": "This character writes the Vietnamese word “bèn”, meaning “then”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠂪#Vietnamese",
+    "key": "𠂪"
+   }
+  },
+  {
+   "id": "nom-u200ab",
+   "glyph": "𠂫",
+   "reading": "bèn",
+   "vi": {
+    "meaning": "bèn",
+    "distractors": ["kịp", "khắp", "nạng"],
+    "note": "Chữ này ghi từ “bèn”, tiếng Anh là “then”."
+   },
+   "en": {
+    "meaning": "then",
+    "distractors": ["in time", "all over", "crutch"],
+    "note": "This character writes the Vietnamese word “bèn”, meaning “then”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠂫#Vietnamese",
+    "key": "𠂫"
+   }
+  },
+  {
+   "id": "nom-u2629a",
+   "glyph": "𦊚",
+   "reading": "bốn",
+   "vi": {
+    "meaning": "bốn",
+    "distractors": ["chín", "sáu", "nhì"],
+    "note": "Chữ này ghi từ “bốn”, tiếng Anh là “four”. Chữ còn có âm đọc khác: bón, bún."
+   },
+   "en": {
+    "meaning": "four",
+    "distractors": ["nine", "six", "second"],
+    "note": "This character writes the Vietnamese word “bốn”, meaning “four”. It also has other readings: bón, bún."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦊚#Vietnamese",
+    "key": "𦊚"
+   }
+  },
+  {
+   "id": "nom-u52c1",
+   "glyph": "勁",
+   "reading": "cứng",
+   "vi": {
+    "meaning": "cứng",
+    "distractors": ["chậm", "bẩn", "ốm"],
+    "note": "Chữ này ghi từ “cứng”, tiếng Anh là “hard”. Chữ còn có âm đọc khác: cành, kình."
+   },
+   "en": {
+    "meaning": "hard",
+    "distractors": ["slow", "dirty", "skinny"],
+    "note": "This character writes the Vietnamese word “cứng”, meaning “hard”. It also has other readings: cành, kình."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/勁#Vietnamese",
+    "key": "勁"
+   }
+  },
+  {
+   "id": "nom-u2892e",
+   "glyph": "𨤮",
+   "reading": "dặm",
+   "vi": {
+    "meaning": "dặm",
+    "distractors": ["lưỡi", "cùm", "cốc"],
+    "note": "Chữ này ghi từ “dặm”, tiếng Anh là “mile”. Chữ còn có âm đọc khác: dạm, dậm, rườm, rậm."
+   },
+   "en": {
+    "meaning": "mile",
+    "distractors": ["tongue", "fetters", "cormorant"],
+    "note": "This character writes the Vietnamese word “dặm”, meaning “mile”. It also has other readings: dạm, dậm, rườm, rậm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨤮#Vietnamese",
+    "key": "𨤮"
+   }
+  },
+  {
+   "id": "nom-u28935",
+   "glyph": "𨤵",
+   "reading": "dặm",
+   "vi": {
+    "meaning": "dặm",
+    "distractors": ["hổ", "bãi", "cốc"],
+    "note": "Chữ này ghi từ “dặm”, tiếng Anh là “mile”. Chữ còn có âm đọc khác: rậm."
+   },
+   "en": {
+    "meaning": "mile",
+    "distractors": ["ashamed", "shore", "cormorant"],
+    "note": "This character writes the Vietnamese word “dặm”, meaning “mile”. It also has other readings: rậm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨤵#Vietnamese",
+    "key": "𨤵"
+   }
+  },
+  {
+   "id": "nom-u5217",
+   "glyph": "列",
+   "reading": "liệt",
+   "vi": {
+    "meaning": "liệt",
+    "distractors": ["dở", "sốt", "bẩn"],
+    "note": "Chữ này ghi từ “liệt”, tiếng Anh là “paralyzed”. Chữ còn có âm đọc khác: liếc, lượt, rét, rút."
+   },
+   "en": {
+    "meaning": "paralyzed",
+    "distractors": ["unfinished", "steaming hot", "dirty"],
+    "note": "This character writes the Vietnamese word “liệt”, meaning “paralyzed”. It also has other readings: liếc, lượt, rét, rút."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/列#Vietnamese",
+    "key": "列"
+   }
+  },
+  {
+   "id": "nom-u4f7f",
+   "glyph": "使",
+   "reading": "sứ",
+   "vi": {
+    "meaning": "sứ",
+    "distractors": ["miệng", "bùn", "quà"],
+    "note": "Chữ này ghi từ “sứ”, tiếng Anh là “chinaware”. Chữ còn có âm đọc khác: sứa, sử, sửa."
+   },
+   "en": {
+    "meaning": "chinaware",
+    "distractors": ["mouth", "mud", "present"],
+    "note": "This character writes the Vietnamese word “sứ”, meaning “chinaware”. It also has other readings: sứa, sử, sửa."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/使#Vietnamese",
+    "key": "使"
+   }
+  },
+  {
+   "id": "nom-u71d5",
+   "glyph": "燕",
+   "reading": "én",
+   "vi": {
+    "meaning": "én",
+    "distractors": ["cỏ", "bẫy", "góc"],
+    "note": "Chữ này ghi từ “én”, tiếng Anh là “swallow”. Chữ còn có âm đọc khác: yến."
+   },
+   "en": {
+    "meaning": "swallow",
+    "distractors": ["grass", "trap", "corner"],
+    "note": "This character writes the Vietnamese word “én”, meaning “swallow”. It also has other readings: yến."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/燕#Vietnamese",
+    "key": "燕"
+   }
+  },
+  {
+   "id": "nom-u23473",
+   "glyph": "𣑳",
+   "reading": "chồi",
+   "vi": {
+    "meaning": "chồi",
+    "distractors": ["đền", "ả", "bụi"],
+    "note": "Chữ này ghi từ “chồi”, tiếng Anh là “bud”. Chữ còn có âm đọc khác: chuối, chùi, giôi, giổi."
+   },
+   "en": {
+    "meaning": "bud",
+    "distractors": ["temple", "elder sister", "dust"],
+    "note": "This character writes the Vietnamese word “chồi”, meaning “bud”. It also has other readings: chuối, chùi, giôi, giổi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣑳#Vietnamese",
+    "key": "𣑳"
+   }
+  },
+  {
+   "id": "nom-u8dbf",
+   "glyph": "趿",
+   "reading": "kịp",
+   "vi": {
+    "meaning": "kịp",
+    "distractors": ["bèn", "khắp", "hộp"],
+    "note": "Chữ này ghi từ “kịp”, tiếng Anh là “in time”. Chữ còn có âm đọc khác: gập, gặp, kíp, vấp."
+   },
+   "en": {
+    "meaning": "in time",
+    "distractors": ["then", "all over", "box"],
+    "note": "This character writes the Vietnamese word “kịp”, meaning “in time”. It also has other readings: gập, gặp, kíp, vấp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/趿#Vietnamese",
+    "key": "趿"
+   }
+  },
+  {
+   "id": "nom-u205be",
+   "glyph": "𠖾",
+   "reading": "mát",
+   "vi": {
+    "meaning": "mát",
+    "distractors": ["rách", "thối", "ngại"],
+    "note": "Chữ này ghi từ “mát”, tiếng Anh là “cool”. Chữ còn có âm đọc khác: mướt."
+   },
+   "en": {
+    "meaning": "cool",
+    "distractors": ["torn", "rotten", "worried"],
+    "note": "This character writes the Vietnamese word “mát”, meaning “cool”. It also has other readings: mướt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠖾#Vietnamese",
+    "key": "𠖾"
+   }
+  },
+  {
+   "id": "nom-u234b1",
+   "glyph": "𣒱",
+   "reading": "xoài",
+   "vi": {
+    "meaning": "xoài",
+    "distractors": ["má", "bè", "góc"],
+    "note": "Chữ này ghi từ “xoài”, tiếng Anh là “mango”. Chữ còn có âm đọc khác: xoay, xoái."
+   },
+   "en": {
+    "meaning": "mango",
+    "distractors": ["cheek", "raft", "corner"],
+    "note": "This character writes the Vietnamese word “xoài”, meaning “mango”. It also has other readings: xoay, xoái."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣒱#Vietnamese",
+    "key": "𣒱"
+   }
+  },
+  {
+   "id": "nom-u815b",
+   "glyph": "腛",
+   "reading": "óc",
+   "vi": {
+    "meaning": "óc",
+    "distractors": ["bãi", "muối", "gió"],
+    "note": "Chữ này ghi từ “óc”, tiếng Anh là “brain”. Chữ còn có âm đọc khác: ốc."
+   },
+   "en": {
+    "meaning": "brain",
+    "distractors": ["shore", "salt", "wind"],
+    "note": "This character writes the Vietnamese word “óc”, meaning “brain”. It also has other readings: ốc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/腛#Vietnamese",
+    "key": "腛"
+   }
+  },
+  {
+   "id": "nom-u20cda",
+   "glyph": "𠳚",
+   "reading": "cãi",
+   "vi": {
+    "meaning": "cãi",
+    "distractors": ["lấp", "vẽ", "sửa"],
+    "note": "Chữ này ghi từ “cãi”, tiếng Anh là “to answer back”. Chữ còn có âm đọc khác: gửi, khởi."
+   },
+   "en": {
+    "meaning": "to answer back",
+    "distractors": ["to fill up", "to draw", "to repair"],
+    "note": "This character writes the Vietnamese word “cãi”, meaning “to answer back”. It also has other readings: gửi, khởi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠳚#Vietnamese",
+    "key": "𠳚"
+   }
+  },
+  {
+   "id": "nom-u67d1",
+   "glyph": "柑",
+   "reading": "cùm",
+   "vi": {
+    "meaning": "cùm",
+    "distractors": ["chài", "lược", "mít"],
+    "note": "Chữ này ghi từ “cùm”, tiếng Anh là “fetters”. Chữ còn có âm đọc khác: cam."
+   },
+   "en": {
+    "meaning": "fetters",
+    "distractors": ["cast net", "comb", "jackfruit"],
+    "note": "This character writes the Vietnamese word “cùm”, meaning “fetters”. It also has other readings: cam."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/柑#Vietnamese",
+    "key": "柑"
+   }
+  },
+  {
+   "id": "nom-u7b08",
+   "glyph": "笈",
+   "reading": "cặp",
+   "vi": {
+    "meaning": "cặp",
+    "distractors": ["bùn", "cỏ", "mèo"],
+    "note": "Chữ này ghi từ “cặp”, tiếng Anh là “schoolbag”. Chữ còn có âm đọc khác: cạp, cập."
+   },
+   "en": {
+    "meaning": "schoolbag",
+    "distractors": ["mud", "grass", "cat"],
+    "note": "This character writes the Vietnamese word “cặp”, meaning “schoolbag”. It also has other readings: cạp, cập."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/笈#Vietnamese",
+    "key": "笈"
+   }
+  },
+  {
+   "id": "nom-u28099",
+   "glyph": "𨂙",
+   "reading": "ghềnh",
+   "vi": {
+    "meaning": "ghềnh",
+    "distractors": ["vại", "nia", "cỗi"],
+    "note": "Chữ này ghi từ “ghềnh”, tiếng Anh là “used in gập ghềnh”. Chữ còn có âm đọc khác: khểnh."
+   },
+   "en": {
+    "meaning": "used in gập ghềnh",
+    "distractors": ["kind of earthenware jar", "small winnowing basket", "stunted by old age"],
+    "note": "This character writes the Vietnamese word “ghềnh”, meaning “used in gập ghềnh”. It also has other readings: khểnh."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨂙#Vietnamese",
+    "key": "𨂙"
+   }
+  },
+  {
+   "id": "nom-u71be",
+   "glyph": "熾",
+   "reading": "xé",
+   "vi": {
+    "meaning": "xé",
+    "distractors": ["dạo", "gỡ", "vả"],
+    "note": "Chữ này ghi từ “xé”, tiếng Anh là “to tear”. Chữ còn có âm đọc khác: xí, xế."
+   },
+   "en": {
+    "meaning": "to tear",
+    "distractors": ["to walk", "to disengage", "to slap"],
+    "note": "This character writes the Vietnamese word “xé”, meaning “to tear”. It also has other readings: xí, xế."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/熾#Vietnamese",
+    "key": "熾"
+   }
+  },
+  {
+   "id": "nom-u852d",
+   "glyph": "蔭",
+   "reading": "ấm",
+   "vi": {
+    "meaning": "ấm",
+    "distractors": ["đói", "siêng", "ngọt"],
+    "note": "Chữ này ghi từ “ấm”, tiếng Anh là “warm”."
+   },
+   "en": {
+    "meaning": "warm",
+    "distractors": ["hungry", "industrious", "sweet"],
+    "note": "This character writes the Vietnamese word “ấm”, meaning “warm”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/蔭#Vietnamese",
+    "key": "蔭"
+   }
+  },
+  {
+   "id": "nom-u22eb3",
+   "glyph": "𢺳",
+   "reading": "mân",
+   "vi": {
+    "meaning": "mân",
+    "distractors": ["biết", "tắt", "lấp"],
+    "note": "Chữ này ghi từ “mân”, tiếng Anh là “to caress”."
+   },
+   "en": {
+    "meaning": "to caress",
+    "distractors": ["to know", "to be out", "to fill up"],
+    "note": "This character writes the Vietnamese word “mân”, meaning “to caress”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢺳#Vietnamese",
+    "key": "𢺳"
+   }
+  },
+  {
+   "id": "nom-u788d",
+   "glyph": "碍",
+   "reading": "ngại",
+   "vi": {
+    "meaning": "ngại",
+    "distractors": ["siêng", "lạnh", "thối"],
+    "note": "Chữ này ghi từ “ngại”, tiếng Anh là “worried”."
+   },
+   "en": {
+    "meaning": "worried",
+    "distractors": ["industrious", "cold", "rotten"],
+    "note": "This character writes the Vietnamese word “ngại”, meaning “worried”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/碍#Vietnamese",
+    "key": "碍"
+   }
+  },
+  {
+   "id": "nom-u25407",
+   "glyph": "𥐇",
+   "reading": "ngắn",
+   "vi": {
+    "meaning": "ngắn",
+    "distractors": ["lành", "liệt", "ngọt"],
+    "note": "Chữ này ghi từ “ngắn”, tiếng Anh là “short”."
+   },
+   "en": {
+    "meaning": "short",
+    "distractors": ["good", "paralyzed", "sweet"],
+    "note": "This character writes the Vietnamese word “ngắn”, meaning “short”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥐇#Vietnamese",
+    "key": "𥐇"
+   }
+  },
+  {
+   "id": "nom-u6287",
+   "glyph": "抇",
+   "reading": "nhặt",
+   "vi": {
+    "meaning": "nhặt",
+    "distractors": ["nối", "gỡ", "cháy"],
+    "note": "Chữ này ghi từ “nhặt”, tiếng Anh là “to pick up”. Chữ còn có âm đọc khác: lặt, nhắc, vớt."
+   },
+   "en": {
+    "meaning": "to pick up",
+    "distractors": ["to join", "to disengage", "to burn"],
+    "note": "This character writes the Vietnamese word “nhặt”, meaning “to pick up”. It also has other readings: lặt, nhắc, vớt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/抇#Vietnamese",
+    "key": "抇"
+   }
+  },
+  {
+   "id": "nom-u25c6b",
+   "glyph": "𥱫",
+   "reading": "sáo",
+   "vi": {
+    "meaning": "sáo",
+    "distractors": ["chài", "mèo", "bãi"],
+    "note": "Chữ này ghi từ “sáo”, tiếng Anh là “bamboo flute”."
+   },
+   "en": {
+    "meaning": "bamboo flute",
+    "distractors": ["cast net", "cat", "shore"],
+    "note": "This character writes the Vietnamese word “sáo”, meaning “bamboo flute”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥱫#Vietnamese",
+    "key": "𥱫"
+   }
+  },
+  {
+   "id": "nom-u2a04e",
+   "glyph": "𪁎",
+   "reading": "sáo",
+   "vi": {
+    "meaning": "sáo",
+    "distractors": ["chài", "cờ", "mũ"],
+    "note": "Chữ này ghi từ “sáo”, tiếng Anh là “blackbird”."
+   },
+   "en": {
+    "meaning": "blackbird",
+    "distractors": ["cast net", "flag", "hat"],
+    "note": "This character writes the Vietnamese word “sáo”, meaning “blackbird”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𪁎#Vietnamese",
+    "key": "𪁎"
+   }
+  },
+  {
+   "id": "nom-u23df1",
+   "glyph": "𣷱",
+   "reading": "sữa",
+   "vi": {
+    "meaning": "sữa",
+    "distractors": ["vạc", "mía", "bãi"],
+    "note": "Chữ này ghi từ “sữa”, tiếng Anh là “milk”. Chữ còn có âm đọc khác: rửa."
+   },
+   "en": {
+    "meaning": "milk",
+    "distractors": ["cauldron", "sugar cane", "shore"],
+    "note": "This character writes the Vietnamese word “sữa”, meaning “milk”. It also has other readings: rửa."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣷱#Vietnamese",
+    "key": "𣷱"
+   }
+  },
+  {
+   "id": "nom-u25b8b",
+   "glyph": "𥮋",
+   "reading": "thẻ",
+   "vi": {
+    "meaning": "thẻ",
+    "distractors": ["chài", "gấu", "bận"],
+    "note": "Chữ này ghi từ “thẻ”, tiếng Anh là “tag”."
+   },
+   "en": {
+    "meaning": "tag",
+    "distractors": ["cast net", "bear", "time"],
+    "note": "This character writes the Vietnamese word “thẻ”, meaning “tag”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥮋#Vietnamese",
+    "key": "𥮋"
+   }
+  },
+  {
+   "id": "nom-u25e20",
+   "glyph": "𥸠",
+   "reading": "thẻ",
+   "vi": {
+    "meaning": "thẻ",
+    "distractors": ["má", "sữa", "ngàn"],
+    "note": "Chữ này ghi từ “thẻ”, tiếng Anh là “tag”."
+   },
+   "en": {
+    "meaning": "tag",
+    "distractors": ["cheek", "milk", "the woods"],
+    "note": "This character writes the Vietnamese word “thẻ”, meaning “tag”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥸠#Vietnamese",
+    "key": "𥸠"
+   }
+  },
+  {
+   "id": "nom-u212b0",
+   "glyph": "𡊰",
+   "reading": "đền",
+   "vi": {
+    "meaning": "đền",
+    "distractors": ["rừng", "chài", "liềm"],
+    "note": "Chữ này ghi từ “đền”, tiếng Anh là “temple”. Chữ còn có âm đọc khác: ruộng."
+   },
+   "en": {
+    "meaning": "temple",
+    "distractors": ["forest", "cast net", "sickle"],
+    "note": "This character writes the Vietnamese word “đền”, meaning “temple”. It also has other readings: ruộng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡊰#Vietnamese",
+    "key": "𡊰"
+   }
+  },
+  {
+   "id": "nom-u21474",
+   "glyph": "𡑴",
+   "reading": "đền",
+   "vi": {
+    "meaning": "đền",
+    "distractors": ["nợ", "thẻ", "lá"],
+    "note": "Chữ này ghi từ “đền”, tiếng Anh là “temple”. Chữ còn có âm đọc khác: nền."
+   },
+   "en": {
+    "meaning": "temple",
+    "distractors": ["debt", "tag", "leaf"],
+    "note": "This character writes the Vietnamese word “đền”, meaning “temple”. It also has other readings: nền."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡑴#Vietnamese",
+    "key": "𡑴"
+   }
+  },
+  {
+   "id": "nom-u23ad5",
+   "glyph": "𣫕",
+   "reading": "đền",
+   "vi": {
+    "meaning": "đền",
+    "distractors": ["bớt", "nhàu", "sởi"],
+    "note": "Chữ này ghi từ “đền”, tiếng Anh là “temple”."
+   },
+   "en": {
+    "meaning": "temple",
+    "distractors": ["decrease", "to grumble", "measles"],
+    "note": "This character writes the Vietnamese word “đền”, meaning “temple”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𣫕#Vietnamese",
+    "key": "𣫕"
+   }
+  },
+  {
+   "id": "nom-u22de3",
+   "glyph": "𢷣",
+   "reading": "dở",
+   "vi": {
+    "meaning": "dở",
+    "distractors": ["lạnh", "vững", "bẩn"],
+    "note": "Chữ này ghi từ “dở”, tiếng Anh là “unfinished”. Chữ còn có âm đọc khác: dỡ, giở."
+   },
+   "en": {
+    "meaning": "unfinished",
+    "distractors": ["cold", "stable", "dirty"],
+    "note": "This character writes the Vietnamese word “dở”, meaning “unfinished”. It also has other readings: dỡ, giở."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢷣#Vietnamese",
+    "key": "𢷣"
+   }
+  },
+  {
+   "id": "nom-u2430b",
+   "glyph": "𤌋",
+   "reading": "khói",
+   "vi": {
+    "meaning": "khói",
+    "distractors": ["dặm", "rừng", "lỗ"],
+    "note": "Chữ này ghi từ “khói”, tiếng Anh là “smoke”."
+   },
+   "en": {
+    "meaning": "smoke",
+    "distractors": ["mile", "forest", "hole"],
+    "note": "This character writes the Vietnamese word “khói”, meaning “smoke”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤌋#Vietnamese",
+    "key": "𤌋"
+   }
+  },
+  {
+   "id": "nom-u24421",
+   "glyph": "𤐡",
+   "reading": "khói",
+   "vi": {
+    "meaning": "khói",
+    "distractors": ["bẫy", "sởi", "trần"],
+    "note": "Chữ này ghi từ “khói”, tiếng Anh là “smoke”."
+   },
+   "en": {
+    "meaning": "smoke",
+    "distractors": ["trap", "measles", "bare"],
+    "note": "This character writes the Vietnamese word “khói”, meaning “smoke”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤐡#Vietnamese",
+    "key": "𤐡"
+   }
+  },
+  {
+   "id": "nom-u6960",
+   "glyph": "楠",
+   "reading": "nêm",
+   "vi": {
+    "meaning": "nêm",
+    "distractors": ["thỏ", "nhàu", "xoài"],
+    "note": "Chữ này ghi từ “nêm”, tiếng Anh là “wedge”. Chữ còn có âm đọc khác: nam."
+   },
+   "en": {
+    "meaning": "wedge",
+    "distractors": ["rabbit", "to grumble", "mango"],
+    "note": "This character writes the Vietnamese word “nêm”, meaning “wedge”. It also has other readings: nam."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/楠#Vietnamese",
+    "key": "楠"
+   }
+  },
+  {
+   "id": "nom-u5108",
+   "glyph": "儈",
+   "reading": "cúi",
+   "vi": {
+    "meaning": "cúi",
+    "distractors": ["thềm", "sứa", "sắt"],
+    "note": "Chữ này ghi từ “cúi”, tiếng Anh là “to bend”."
+   },
+   "en": {
+    "meaning": "to bend",
+    "distractors": ["veranda", "jellyfish", "iron"],
+    "note": "This character writes the Vietnamese word “cúi”, meaning “to bend”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/儈#Vietnamese",
+    "key": "儈"
+   }
+  },
+  {
+   "id": "nom-u2819d",
+   "glyph": "𨆝",
+   "reading": "cúi",
+   "vi": {
+    "meaning": "cúi",
+    "distractors": ["chữ", "sữa", "sáo"],
+    "note": "Chữ này ghi từ “cúi”, tiếng Anh là “to bend”. Chữ còn có âm đọc khác: cuối, gói, gối."
+   },
+   "en": {
+    "meaning": "to bend",
+    "distractors": ["letter", "milk", "blackbird"],
+    "note": "This character writes the Vietnamese word “cúi”, meaning “to bend”. It also has other readings: cuối, gói, gối."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨆝#Vietnamese",
+    "key": "𨆝"
+   }
+  },
+  {
+   "id": "nom-u7565",
+   "glyph": "略",
+   "reading": "lược",
+   "vi": {
+    "meaning": "lược",
+    "distractors": ["bụi", "sữa", "trần"],
+    "note": "Chữ này ghi từ “lược”, tiếng Anh là “comb”. Chữ còn có âm đọc khác: trước."
+   },
+   "en": {
+    "meaning": "comb",
+    "distractors": ["dust", "milk", "bare"],
+    "note": "This character writes the Vietnamese word “lược”, meaning “comb”. It also has other readings: trước."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/略#Vietnamese",
+    "key": "略"
+   }
+  },
+  {
+   "id": "nom-u2529a",
+   "glyph": "𥊚",
+   "reading": "mờ",
+   "vi": {
+    "meaning": "mờ",
+    "distractors": ["hanh", "liệt", "đui"],
+    "note": "Chữ này ghi từ “mờ”, tiếng Anh là “dim”. Chữ còn có âm đọc khác: mơ."
+   },
+   "en": {
+    "meaning": "dim",
+    "distractors": ["dry", "paralyzed", "blind"],
+    "note": "This character writes the Vietnamese word “mờ”, meaning “dim”. It also has other readings: mơ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥊚#Vietnamese",
+    "key": "𥊚"
+   }
+  },
+  {
+   "id": "nom-u260ba",
+   "glyph": "𦂺",
+   "reading": "ươm",
+   "vi": {
+    "meaning": "ươm",
+    "distractors": ["tắt", "trót", "lùng"],
+    "note": "Chữ này ghi từ “ươm”, tiếng Anh là “to germinate silk”."
+   },
+   "en": {
+    "meaning": "to germinate silk",
+    "distractors": ["to be out", "to make a mistake", "to search for"],
+    "note": "This character writes the Vietnamese word “ươm”, meaning “to germinate silk”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦂺#Vietnamese",
+    "key": "𦂺"
+   }
+  },
+  {
+   "id": "nom-u7b20",
+   "glyph": "笠",
+   "reading": "lợp",
+   "vi": {
+    "meaning": "lợp",
+    "distractors": ["sửa", "thèm", "vẽ"],
+    "note": "Chữ này ghi từ “lợp”, tiếng Anh là “to roof”. Chữ còn có âm đọc khác: lớp, rấp."
+   },
+   "en": {
+    "meaning": "to roof",
+    "distractors": ["to repair", "to want", "to draw"],
+    "note": "This character writes the Vietnamese word “lợp”, meaning “to roof”. It also has other readings: lớp, rấp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/笠#Vietnamese",
+    "key": "笠"
+   }
+  },
+  {
+   "id": "nom-u25857",
+   "glyph": "𥡗",
+   "reading": "má",
+   "vi": {
+    "meaning": "má",
+    "distractors": ["góc", "cúi", "giày"],
+    "note": "Chữ này ghi từ “má”, tiếng Anh là “rice seedlings”. Chữ còn có âm đọc khác: mạ."
+   },
+   "en": {
+    "meaning": "rice seedlings",
+    "distractors": ["corner", "to bend", "shoe"],
+    "note": "This character writes the Vietnamese word “má”, meaning “rice seedlings”. It also has other readings: mạ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥡗#Vietnamese",
+    "key": "𥡗"
+   }
+  },
+  {
+   "id": "nom-u267d0",
+   "glyph": "𦟐",
+   "reading": "má",
+   "vi": {
+    "meaning": "má",
+    "distractors": ["cát", "bã", "chài"],
+    "note": "Chữ này ghi từ “má”, tiếng Anh là “cheek”. Chữ còn có âm đọc khác: mỡ."
+   },
+   "en": {
+    "meaning": "cheek",
+    "distractors": ["sand", "residue", "cast net"],
+    "note": "This character writes the Vietnamese word “má”, meaning “cheek”. It also has other readings: mỡ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦟐#Vietnamese",
+    "key": "𦟐"
+   }
+  },
+  {
+   "id": "nom-u20a2a",
+   "glyph": "𠨪",
+   "reading": "nghèo",
+   "vi": {
+    "meaning": "nghèo",
+    "distractors": ["ngọt", "thắm", "lành"],
+    "note": "Chữ này ghi từ “nghèo”, tiếng Anh là “poor”."
+   },
+   "en": {
+    "meaning": "poor",
+    "distractors": ["sweet", "dark", "good"],
+    "note": "This character writes the Vietnamese word “nghèo”, meaning “poor”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠨪#Vietnamese",
+    "key": "𠨪"
+   }
+  },
+  {
+   "id": "nom-u7d8f",
+   "glyph": "綏",
+   "reading": "nối",
+   "vi": {
+    "meaning": "nối",
+    "distractors": ["thui", "xé", "khêu"],
+    "note": "Chữ này ghi từ “nối”, tiếng Anh là “to join”. Chữ còn có âm đọc khác: tuy."
+   },
+   "en": {
+    "meaning": "to join",
+    "distractors": ["scorch", "to tear", "to extract"],
+    "note": "This character writes the Vietnamese word “nối”, meaning “to join”. It also has other readings: tuy."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/綏#Vietnamese",
+    "key": "綏"
+   }
+  },
+  {
+   "id": "nom-u82ae",
+   "glyph": "芮",
+   "reading": "nối",
+   "vi": {
+    "meaning": "nối",
+    "distractors": ["tắt", "trói", "lợp"],
+    "note": "Chữ này ghi từ “nối”, tiếng Anh là “to join”. Chữ còn có âm đọc khác: nuôi."
+   },
+   "en": {
+    "meaning": "to join",
+    "distractors": ["to be out", "to tie", "to roof"],
+    "note": "This character writes the Vietnamese word “nối”, meaning “to join”. It also has other readings: nuôi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/芮#Vietnamese",
+    "key": "芮"
+   }
+  },
+  {
+   "id": "nom-u2603c",
+   "glyph": "𦀼",
+   "reading": "nối",
+   "vi": {
+    "meaning": "nối",
+    "distractors": ["quây", "chưng", "dấy"],
+    "note": "Chữ này ghi từ “nối”, tiếng Anh là “to join”."
+   },
+   "en": {
+    "meaning": "to join",
+    "distractors": ["to enclose", "to show off", "to raise"],
+    "note": "This character writes the Vietnamese word “nối”, meaning “to join”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦀼#Vietnamese",
+    "key": "𦀼"
+   }
+  },
+  {
+   "id": "nom-u7120",
+   "glyph": "焠",
+   "reading": "sốt",
+   "vi": {
+    "meaning": "sốt",
+    "distractors": ["chặt", "sánh", "lành"],
+    "note": "Chữ này ghi từ “sốt”, tiếng Anh là “steaming hot”. Chữ còn có âm đọc khác: đốt."
+   },
+   "en": {
+    "meaning": "steaming hot",
+    "distractors": ["to cut", "to compare", "good"],
+    "note": "This character writes the Vietnamese word “sốt”, meaning “steaming hot”. It also has other readings: đốt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/焠#Vietnamese",
+    "key": "焠"
+   }
+  },
+  {
+   "id": "nom-u8a0e",
+   "glyph": "討",
+   "reading": "thảo",
+   "vi": {
+    "meaning": "thảo",
+    "distractors": ["chữ", "tí", "cúi"],
+    "note": "Chữ này ghi từ “thảo”, tiếng Anh là “to be pious”."
+   },
+   "en": {
+    "meaning": "to be pious",
+    "distractors": ["writing system", "a little bit", "to bend"],
+    "note": "This character writes the Vietnamese word “thảo”, meaning “to be pious”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/討#Vietnamese",
+    "key": "討"
+   }
+  },
+  {
+   "id": "nom-u944a",
+   "glyph": "鑊",
+   "reading": "vạc",
+   "vi": {
+    "meaning": "vạc",
+    "distractors": ["dầu", "chài", "mía"],
+    "note": "Chữ này ghi từ “vạc”, tiếng Anh là “cauldron”. Chữ còn có âm đọc khác: vác."
+   },
+   "en": {
+    "meaning": "cauldron",
+    "distractors": ["oil", "cast net", "sugar cane"],
+    "note": "This character writes the Vietnamese word “vạc”, meaning “cauldron”. It also has other readings: vác."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/鑊#Vietnamese",
+    "key": "鑊"
+   }
+  },
+  {
+   "id": "nom-u26627",
+   "glyph": "𦘧",
+   "reading": "vẽ",
+   "vi": {
+    "meaning": "vẽ",
+    "distractors": ["nấu", "biết", "dạo"],
+    "note": "Chữ này ghi từ “vẽ”, tiếng Anh là “to draw”."
+   },
+   "en": {
+    "meaning": "to draw",
+    "distractors": ["to cook", "to know", "to walk"],
+    "note": "This character writes the Vietnamese word “vẽ”, meaning “to draw”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦘧#Vietnamese",
+    "key": "𦘧"
+   }
+  },
+  {
+   "id": "nom-u43fe",
+   "glyph": "䏾",
+   "reading": "bọng",
+   "vi": {
+    "meaning": "bọng",
+    "distractors": ["muối", "rêu", "nửa"],
+    "note": "Chữ này ghi từ “bọng”, tiếng Anh là “vesicle”. Chữ còn có âm đọc khác: bóng, bũng, bụng, bủng."
+   },
+   "en": {
+    "meaning": "vesicle",
+    "distractors": ["salt", "moss", "half"],
+    "note": "This character writes the Vietnamese word “bọng”, meaning “vesicle”. It also has other readings: bóng, bũng, bụng, bủng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/䏾#Vietnamese",
+    "key": "䏾"
+   }
+  },
+  {
+   "id": "nom-u6dcb",
+   "glyph": "淋",
+   "reading": "lấm",
+   "vi": {
+    "meaning": "lấm",
+    "distractors": ["nhớp", "mịt", "nia"],
+    "note": "Chữ này ghi từ “lấm”, tiếng Anh là “used in lấm láp”. Chữ còn có âm đọc khác: dầm, lầm."
+   },
+   "en": {
+    "meaning": "used in lấm láp",
+    "distractors": ["dirty and sticky", "hard to see anything", "small winnowing basket"],
+    "note": "This character writes the Vietnamese word “lấm”, meaning “used in lấm láp”. It also has other readings: dầm, lầm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/淋#Vietnamese",
+    "key": "淋"
+   }
+  },
+  {
+   "id": "nom-u264b9",
+   "glyph": "𦒹",
+   "reading": "sáu",
+   "vi": {
+    "meaning": "sáu",
+    "distractors": ["bốn", "chín", "nhì"],
+    "note": "Chữ này ghi từ “sáu”, tiếng Anh là “six”."
+   },
+   "en": {
+    "meaning": "six",
+    "distractors": ["four", "nine", "second"],
+    "note": "This character writes the Vietnamese word “sáu”, meaning “six”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦒹#Vietnamese",
+    "key": "𦒹"
+   }
+  },
+  {
+   "id": "nom-u628a",
+   "glyph": "把",
+   "reading": "bã",
+   "vi": {
+    "meaning": "bã",
+    "distractors": ["vỏ", "góc", "sữa"],
+    "note": "Chữ này ghi từ “bã”, tiếng Anh là “residue”. Chữ còn có âm đọc khác: bạ, bể, bợ, trả."
+   },
+   "en": {
+    "meaning": "residue",
+    "distractors": ["cover", "corner", "milk"],
+    "note": "This character writes the Vietnamese word “bã”, meaning “residue”. It also has other readings: bạ, bể, bợ, trả."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/把#Vietnamese",
+    "key": "把"
+   }
+  },
+  {
+   "id": "nom-u2a006",
+   "glyph": "𪀆",
+   "reading": "sẻ",
+   "vi": {
+    "meaning": "sẻ",
+    "distractors": ["má", "góc", "bớt"],
+    "note": "Chữ này ghi từ “sẻ”, tiếng Anh là “sparrow”."
+   },
+   "en": {
+    "meaning": "sparrow",
+    "distractors": ["cheek", "corner", "birthmark"],
+    "note": "This character writes the Vietnamese word “sẻ”, meaning “sparrow”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𪀆#Vietnamese",
+    "key": "𪀆"
+   }
+  },
+  {
+   "id": "nom-u26011",
+   "glyph": "𦀑",
+   "reading": "trói",
+   "vi": {
+    "meaning": "trói",
+    "distractors": ["nối", "sửa", "thèm"],
+    "note": "Chữ này ghi từ “trói”, tiếng Anh là “to tie”. Chữ còn có âm đọc khác: rối."
+   },
+   "en": {
+    "meaning": "to tie",
+    "distractors": ["to join", "to repair", "to want"],
+    "note": "This character writes the Vietnamese word “trói”, meaning “to tie”. It also has other readings: rối."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦀑#Vietnamese",
+    "key": "𦀑"
+   }
+  },
+  {
+   "id": "nom-u27df9",
+   "glyph": "𧷹",
+   "reading": "tậu",
+   "vi": {
+    "meaning": "tậu",
+    "distractors": ["nấu", "vẽ", "dựng"],
+    "note": "Chữ này ghi từ “tậu”, tiếng Anh là “to buy”."
+   },
+   "en": {
+    "meaning": "to buy",
+    "distractors": ["to cook", "to draw", "to erect"],
+    "note": "This character writes the Vietnamese word “tậu”, meaning “to buy”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧷹#Vietnamese",
+    "key": "𧷹"
+   }
+  },
+  {
+   "id": "nom-u29ea1",
+   "glyph": "𩺡",
+   "reading": "bơn",
+   "vi": {
+    "meaning": "bơn",
+    "distractors": ["bát", "vại", "trót"],
+    "note": "Chữ này ghi từ “bơn”, tiếng Anh là “used in cá bơn”."
+   },
+   "en": {
+    "meaning": "used in cá bơn",
+    "distractors": ["type of bowl", "kind of earthenware jar", "to make a mistake"],
+    "note": "This character writes the Vietnamese word “bơn”, meaning “used in cá bơn”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩺡#Vietnamese",
+    "key": "𩺡"
+   }
+  },
+  {
+   "id": "nom-u24059",
+   "glyph": "𤁙",
+   "reading": "bớt",
+   "vi": {
+    "meaning": "bớt",
+    "distractors": ["nền", "chài", "giấy"],
+    "note": "Chữ này ghi từ “bớt”, tiếng Anh là “decrease”."
+   },
+   "en": {
+    "meaning": "decrease",
+    "distractors": ["foundation", "cast net", "paper"],
+    "note": "This character writes the Vietnamese word “bớt”, meaning “decrease”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤁙#Vietnamese",
+    "key": "𤁙"
+   }
+  },
+  {
+   "id": "nom-u24d2d",
+   "glyph": "𤴭",
+   "reading": "bớt",
+   "vi": {
+    "meaning": "bớt",
+    "distractors": ["phen", "gió", "cặp"],
+    "note": "Chữ này ghi từ “bớt”, tiếng Anh là “birthmark”."
+   },
+   "en": {
+    "meaning": "birthmark",
+    "distractors": ["time", "wind", "schoolbag"],
+    "note": "This character writes the Vietnamese word “bớt”, meaning “birthmark”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤴭#Vietnamese",
+    "key": "𤴭"
+   }
+  },
+  {
+   "id": "nom-u7fe5",
+   "glyph": "翥",
+   "reading": "chở",
+   "vi": {
+    "meaning": "chở",
+    "distractors": ["cưới", "nối", "cãi"],
+    "note": "Chữ này ghi từ “chở”, tiếng Anh là “to transport”. Chữ còn có âm đọc khác: chứa."
+   },
+   "en": {
+    "meaning": "to transport",
+    "distractors": ["to marry", "to join", "to answer back"],
+    "note": "This character writes the Vietnamese word “chở”, meaning “to transport”. It also has other readings: chứa."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/翥#Vietnamese",
+    "key": "翥"
+   }
+  },
+  {
+   "id": "nom-u69be",
+   "glyph": "榾",
+   "reading": "cột",
+   "vi": {
+    "meaning": "cột",
+    "distractors": ["gấu", "chiều", "bớt"],
+    "note": "Chữ này ghi từ “cột”, tiếng Anh là “pillar”. Chữ còn có âm đọc khác: cốt."
+   },
+   "en": {
+    "meaning": "pillar",
+    "distractors": ["bear", "late afternoon", "birthmark"],
+    "note": "This character writes the Vietnamese word “cột”, meaning “pillar”. It also has other readings: cốt."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/榾#Vietnamese",
+    "key": "榾"
+   }
+  },
+  {
+   "id": "nom-u65d7",
+   "glyph": "旗",
+   "reading": "cờ",
+   "vi": {
+    "meaning": "cờ",
+    "distractors": ["nghệ", "sứ", "cặp"],
+    "note": "Chữ này ghi từ “cờ”, tiếng Anh là “flag”. Chữ còn có âm đọc khác: kì."
+   },
+   "en": {
+    "meaning": "flag",
+    "distractors": ["turmeric", "chinaware", "schoolbag"],
+    "note": "This character writes the Vietnamese word “cờ”, meaning “flag”. It also has other readings: kì."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/旗#Vietnamese",
+    "key": "旗"
+   }
+  },
+  {
+   "id": "nom-u21b8a",
+   "glyph": "𡮊",
+   "reading": "dẹp",
+   "vi": {
+    "meaning": "dẹp",
+    "distractors": ["cháy", "dựng", "tuôn"],
+    "note": "Chữ này ghi từ “dẹp”, tiếng Anh là “flattened”. Chữ còn có âm đọc khác: giẹp."
+   },
+   "en": {
+    "meaning": "flattened",
+    "distractors": ["to burn", "to erect", "spurt"],
+    "note": "This character writes the Vietnamese word “dẹp”, meaning “flattened”. It also has other readings: giẹp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡮊#Vietnamese",
+    "key": "𡮊"
+   }
+  },
+  {
+   "id": "nom-u284e1",
+   "glyph": "𨓡",
+   "reading": "lùng",
+   "vi": {
+    "meaning": "lùng",
+    "distractors": ["lật", "thở", "tắt"],
+    "note": "Chữ này ghi từ “lùng”, tiếng Anh là “to search for”."
+   },
+   "en": {
+    "meaning": "to search for",
+    "distractors": ["to turn upside down", "to breathe out", "to be out"],
+    "note": "This character writes the Vietnamese word “lùng”, meaning “to search for”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𨓡#Vietnamese",
+    "key": "𨓡"
+   }
+  },
+  {
+   "id": "nom-u20a55",
+   "glyph": "𠩕",
+   "reading": "mé",
+   "vi": {
+    "meaning": "mé",
+    "distractors": ["giường", "cát", "chữ"],
+    "note": "Chữ này ghi từ “mé”, tiếng Anh là “side”."
+   },
+   "en": {
+    "meaning": "side",
+    "distractors": ["bed", "sand", "letter"],
+    "note": "This character writes the Vietnamese word “mé”, meaning “side”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠩕#Vietnamese",
+    "key": "𠩕"
+   }
+  },
+  {
+   "id": "nom-u24d36",
+   "glyph": "𤴶",
+   "reading": "sởi",
+   "vi": {
+    "meaning": "sởi",
+    "distractors": ["gỗ", "tầng", "dặm"],
+    "note": "Chữ này ghi từ “sởi”, tiếng Anh là “measles”."
+   },
+   "en": {
+    "meaning": "measles",
+    "distractors": ["wood", "layer", "mile"],
+    "note": "This character writes the Vietnamese word “sởi”, meaning “measles”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤴶#Vietnamese",
+    "key": "𤴶"
+   }
+  },
+  {
+   "id": "nom-u62af",
+   "glyph": "抯",
+   "reading": "vả",
+   "vi": {
+    "meaning": "vả",
+    "distractors": ["nối", "lợp", "biết"],
+    "note": "Chữ này ghi từ “vả”, tiếng Anh là “to slap”."
+   },
+   "en": {
+    "meaning": "to slap",
+    "distractors": ["to join", "to roof", "to know"],
+    "note": "This character writes the Vietnamese word “vả”, meaning “to slap”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/抯#Vietnamese",
+    "key": "抯"
+   }
+  },
+  {
+   "id": "nom-u21ca4",
+   "glyph": "𡲤",
+   "reading": "vả",
+   "vi": {
+    "meaning": "vả",
+    "distractors": ["tắm", "chở", "nối"],
+    "note": "Chữ này ghi từ “vả”, tiếng Anh là “besides”."
+   },
+   "en": {
+    "meaning": "besides",
+    "distractors": ["to bathe", "to transport", "to join"],
+    "note": "This character writes the Vietnamese word “vả”, meaning “besides”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡲤#Vietnamese",
+    "key": "𡲤"
+   }
+  },
+  {
+   "id": "nom-u29f37",
+   "glyph": "𩼷",
+   "reading": "đuối",
+   "vi": {
+    "meaning": "đuối",
+    "distractors": ["nhớp", "mịt", "vại"],
+    "note": "Chữ này ghi từ “đuối”, tiếng Anh là “used in cá đuối”. Chữ còn có âm đọc khác: đối."
+   },
+   "en": {
+    "meaning": "used in cá đuối",
+    "distractors": ["dirty and sticky", "hard to see anything", "kind of earthenware jar"],
+    "note": "This character writes the Vietnamese word “đuối”, meaning “used in cá đuối”. It also has other readings: đối."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩼷#Vietnamese",
+    "key": "𩼷"
+   }
+  },
+  {
+   "id": "nom-u75b8",
+   "glyph": "疸",
+   "reading": "đớn",
+   "vi": {
+    "meaning": "đớn",
+    "distractors": ["mịt", "nhớp", "thở"],
+    "note": "Chữ này ghi từ “đớn”, tiếng Anh là “used in đau đớn”. Chữ còn có âm đọc khác: đãn, đơn, đảm."
+   },
+   "en": {
+    "meaning": "used in đau đớn",
+    "distractors": ["hard to see anything", "dirty and sticky", "to breathe out"],
+    "note": "This character writes the Vietnamese word “đớn”, meaning “used in đau đớn”. It also has other readings: đãn, đơn, đảm."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/疸#Vietnamese",
+    "key": "疸"
+   }
+  },
+  {
+   "id": "nom-u21cdb",
+   "glyph": "𡳛",
+   "reading": "cứt",
+   "vi": {
+    "meaning": "cứt",
+    "distractors": ["bớt", "gỗ", "lồn"],
+    "note": "Chữ này ghi từ “cứt”, tiếng Anh là “excrement”."
+   },
+   "en": {
+    "meaning": "excrement",
+    "distractors": ["decrease", "wood", "cunt"],
+    "note": "This character writes the Vietnamese word “cứt”, meaning “excrement”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡳛#Vietnamese",
+    "key": "𡳛"
+   }
+  },
+  {
+   "id": "nom-u6a13",
+   "glyph": "樓",
+   "reading": "lầu",
+   "vi": {
+    "meaning": "lầu",
+    "distractors": ["sáo", "màn", "cúi"],
+    "note": "Chữ này ghi từ “lầu”, tiếng Anh là “a multistory building”."
+   },
+   "en": {
+    "meaning": "a multistory building",
+    "distractors": ["bamboo flute", "mosquito net", "to bend"],
+    "note": "This character writes the Vietnamese word “lầu”, meaning “a multistory building”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/樓#Vietnamese",
+    "key": "樓"
+   }
+  },
+  {
+   "id": "nom-u247bc",
+   "glyph": "𤞼",
+   "reading": "lợn",
+   "vi": {
+    "meaning": "lợn",
+    "distractors": ["mả", "góc", "đền"],
+    "note": "Chữ này ghi từ “lợn”, tiếng Anh là “pig”."
+   },
+   "en": {
+    "meaning": "pig",
+    "distractors": ["tomb", "corner", "temple"],
+    "note": "This character writes the Vietnamese word “lợn”, meaning “pig”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤞼#Vietnamese",
+    "key": "𤞼"
+   }
+  },
+  {
+   "id": "nom-u2a265",
+   "glyph": "𪉥",
+   "reading": "muối",
+   "vi": {
+    "meaning": "muối",
+    "distractors": ["rìu", "lưỡi", "lá"],
+    "note": "Chữ này ghi từ “muối”, tiếng Anh là “salt”."
+   },
+   "en": {
+    "meaning": "salt",
+    "distractors": ["axe", "tongue", "leaf"],
+    "note": "This character writes the Vietnamese word “muối”, meaning “salt”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𪉥#Vietnamese",
+    "key": "𪉥"
+   }
+  },
+  {
+   "id": "nom-u2a274",
+   "glyph": "𪉴",
+   "reading": "muối",
+   "vi": {
+    "meaning": "muối",
+    "distractors": ["lỗ", "trần", "chuột"],
+    "note": "Chữ này ghi từ “muối”, tiếng Anh là “salt”."
+   },
+   "en": {
+    "meaning": "salt",
+    "distractors": ["hole", "bare", "rat"],
+    "note": "This character writes the Vietnamese word “muối”, meaning “salt”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𪉴#Vietnamese",
+    "key": "𪉴"
+   }
+  },
+  {
+   "id": "nom-u35bc",
+   "glyph": "㖼",
+   "reading": "mỏ",
+   "vi": {
+    "meaning": "mỏ",
+    "distractors": ["sữa", "thớt", "quà"],
+    "note": "Chữ này ghi từ “mỏ”, tiếng Anh là “beak”. Chữ còn có âm đọc khác: môi, mồi, mổ."
+   },
+   "en": {
+    "meaning": "beak",
+    "distractors": ["milk", "chopping board", "present"],
+    "note": "This character writes the Vietnamese word “mỏ”, meaning “beak”. It also has other readings: môi, mồi, mổ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/㖼#Vietnamese",
+    "key": "㖼"
+   }
+  },
+  {
+   "id": "nom-u266cc",
+   "glyph": "𦛌",
+   "reading": "ruột",
+   "vi": {
+    "meaning": "ruột",
+    "distractors": ["bè", "giấy", "gió"],
+    "note": "Chữ này ghi từ “ruột”, tiếng Anh là “intestines”."
+   },
+   "en": {
+    "meaning": "intestines",
+    "distractors": ["raft", "paper", "wind"],
+    "note": "This character writes the Vietnamese word “ruột”, meaning “intestines”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦛌#Vietnamese",
+    "key": "𦛌"
+   }
+  },
+  {
+   "id": "nom-u5154",
+   "glyph": "兔",
+   "reading": "thỏ",
+   "vi": {
+    "meaning": "thỏ",
+    "distractors": ["thẻ", "nửa", "ả"],
+    "note": "Chữ này ghi từ “thỏ”, tiếng Anh là “rabbit”. Chữ còn có âm đọc khác: thò, xỏ."
+   },
+   "en": {
+    "meaning": "rabbit",
+    "distractors": ["tag", "half", "elder sister"],
+    "note": "This character writes the Vietnamese word “thỏ”, meaning “rabbit”. It also has other readings: thò, xỏ."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/兔#Vietnamese",
+    "key": "兔"
+   }
+  },
+  {
+   "id": "nom-u247db",
+   "glyph": "𤟛",
+   "reading": "thỏ",
+   "vi": {
+    "meaning": "thỏ",
+    "distractors": ["gấu", "thềm", "góc"],
+    "note": "Chữ này ghi từ “thỏ”, tiếng Anh là “rabbit”."
+   },
+   "en": {
+    "meaning": "rabbit",
+    "distractors": ["bear", "veranda", "corner"],
+    "note": "This character writes the Vietnamese word “thỏ”, meaning “rabbit”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤟛#Vietnamese",
+    "key": "𤟛"
+   }
+  },
+  {
+   "id": "nom-u29d7e",
+   "glyph": "𩵾",
+   "reading": "trê",
+   "vi": {
+    "meaning": "trê",
+    "distractors": ["vại", "thở", "lật"],
+    "note": "Chữ này ghi từ “trê”, tiếng Anh là “used in cá trê”."
+   },
+   "en": {
+    "meaning": "used in cá trê",
+    "distractors": ["kind of earthenware jar", "to breathe out", "to turn upside down"],
+    "note": "This character writes the Vietnamese word “trê”, meaning “used in cá trê”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩵾#Vietnamese",
+    "key": "𩵾"
+   }
+  },
+  {
+   "id": "nom-u29e34",
+   "glyph": "𩸴",
+   "reading": "trê",
+   "vi": {
+    "meaning": "trê",
+    "distractors": ["cà", "lấp", "tốc"],
+    "note": "Chữ này ghi từ “trê”, tiếng Anh là “used in cá trê”."
+   },
+   "en": {
+    "meaning": "used in cá trê",
+    "distractors": ["including the eggplant", "to fill up", "to be raised up"],
+    "note": "This character writes the Vietnamese word “trê”, meaning “used in cá trê”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𩸴#Vietnamese",
+    "key": "𩸴"
+   }
+  },
+  {
+   "id": "nom-u813f",
+   "glyph": "脿",
+   "reading": "béo",
+   "vi": {
+    "meaning": "béo",
+    "distractors": ["lạnh", "hanh", "khoẻ"],
+    "note": "Chữ này ghi từ “béo”, tiếng Anh là “fat”."
+   },
+   "en": {
+    "meaning": "fat",
+    "distractors": ["cold", "dry", "strong"],
+    "note": "This character writes the Vietnamese word “béo”, meaning “fat”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/脿#Vietnamese",
+    "key": "脿"
+   }
+  },
+  {
+   "id": "nom-u6511",
+   "glyph": "攑",
+   "reading": "gỡ",
+   "vi": {
+    "meaning": "gỡ",
+    "distractors": ["nhặt", "quét", "quây"],
+    "note": "Chữ này ghi từ “gỡ”, tiếng Anh là “to disengage”."
+   },
+   "en": {
+    "meaning": "to disengage",
+    "distractors": ["to pick up", "to sweep", "to enclose"],
+    "note": "This character writes the Vietnamese word “gỡ”, meaning “to disengage”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/攑#Vietnamese",
+    "key": "攑"
+   }
+  },
+  {
+   "id": "nom-u9702",
+   "glyph": "霂",
+   "reading": "móc",
+   "vi": {
+    "meaning": "móc",
+    "distractors": ["nấu", "chảy", "mắc"],
+    "note": "Chữ này ghi từ “móc”, tiếng Anh là “dew”. Chữ còn có âm đọc khác: mộc."
+   },
+   "en": {
+    "meaning": "dew",
+    "distractors": ["to cook", "to flow", "to hang"],
+    "note": "This character writes the Vietnamese word “móc”, meaning “dew”. It also has other readings: mộc."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/霂#Vietnamese",
+    "key": "霂"
+   }
+  },
+  {
+   "id": "nom-u5635",
+   "glyph": "嘵",
+   "reading": "nghêu",
+   "vi": {
+    "meaning": "nghêu",
+    "distractors": ["quẻ", "cà", "tí"],
+    "note": "Chữ này ghi từ “nghêu”, tiếng Anh là “used in nghêu ngao”. Chữ còn có âm đọc khác: eo, kêu, nghểu."
+   },
+   "en": {
+    "meaning": "used in nghêu ngao",
+    "distractors": ["divinatory sign or symbol", "including the eggplant", "a little bit"],
+    "note": "This character writes the Vietnamese word “nghêu”, meaning “used in nghêu ngao”. It also has other readings: eo, kêu, nghểu."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/嘵#Vietnamese",
+    "key": "嘵"
+   }
+  },
+  {
+   "id": "nom-u24347",
+   "glyph": "𤍇",
+   "reading": "nấu",
+   "vi": {
+    "meaning": "nấu",
+    "distractors": ["lùng", "nối", "chưng"],
+    "note": "Chữ này ghi từ “nấu”, tiếng Anh là “to cook”."
+   },
+   "en": {
+    "meaning": "to cook",
+    "distractors": ["to search for", "to join", "to show off"],
+    "note": "This character writes the Vietnamese word “nấu”, meaning “to cook”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤍇#Vietnamese",
+    "key": "𤍇"
+   }
+  },
+  {
+   "id": "nom-u2449b",
+   "glyph": "𤒛",
+   "reading": "nấu",
+   "vi": {
+    "meaning": "nấu",
+    "distractors": ["tuôn", "thèm", "mân"],
+    "note": "Chữ này ghi từ “nấu”, tiếng Anh là “to cook”."
+   },
+   "en": {
+    "meaning": "to cook",
+    "distractors": ["spurt", "to want", "to caress"],
+    "note": "This character writes the Vietnamese word “nấu”, meaning “to cook”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤒛#Vietnamese",
+    "key": "𤒛"
+   }
+  },
+  {
+   "id": "nom-u22b6f",
+   "glyph": "𢭯",
+   "reading": "quét",
+   "vi": {
+    "meaning": "quét",
+    "distractors": ["dựng", "chảy", "bưng"],
+    "note": "Chữ này ghi từ “quét”, tiếng Anh là “to sweep”."
+   },
+   "en": {
+    "meaning": "to sweep",
+    "distractors": ["to erect", "to flow", "to carry"],
+    "note": "This character writes the Vietnamese word “quét”, meaning “to sweep”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢭯#Vietnamese",
+    "key": "𢭯"
+   }
+  },
+  {
+   "id": "nom-u24fcd",
+   "glyph": "𤿍",
+   "reading": "vỏ",
+   "vi": {
+    "meaning": "vỏ",
+    "distractors": ["cặp", "mun", "lưỡi"],
+    "note": "Chữ này ghi từ “vỏ”, tiếng Anh là “cover”."
+   },
+   "en": {
+    "meaning": "cover",
+    "distractors": ["schoolbag", "ebony", "tongue"],
+    "note": "This character writes the Vietnamese word “vỏ”, meaning “cover”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𤿍#Vietnamese",
+    "key": "𤿍"
+   }
+  },
+  {
+   "id": "nom-u21320",
+   "glyph": "𡌠",
+   "reading": "đáy",
+   "vi": {
+    "meaning": "đáy",
+    "distractors": ["tóc", "bùn", "nền"],
+    "note": "Chữ này ghi từ “đáy”, tiếng Anh là “bottom”."
+   },
+   "en": {
+    "meaning": "bottom",
+    "distractors": ["headhair", "mud", "foundation"],
+    "note": "This character writes the Vietnamese word “đáy”, meaning “bottom”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡌠#Vietnamese",
+    "key": "𡌠"
+   }
+  },
+  {
+   "id": "nom-u22102",
+   "glyph": "𢄂",
+   "reading": "chợ",
+   "vi": {
+    "meaning": "chợ",
+    "distractors": ["chuột", "lồn", "nạng"],
+    "note": "Chữ này ghi từ “chợ”, tiếng Anh là “market”."
+   },
+   "en": {
+    "meaning": "market",
+    "distractors": ["rat", "cunt", "crutch"],
+    "note": "This character writes the Vietnamese word “chợ”, meaning “market”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𢄂#Vietnamese",
+    "key": "𢄂"
+   }
+  },
+  {
+   "id": "nom-u25f31",
+   "glyph": "𥼱",
+   "reading": "kẹo",
+   "vi": {
+    "meaning": "kẹo",
+    "distractors": ["ngại", "rộng", "thối"],
+    "note": "Chữ này ghi từ “kẹo”, tiếng Anh là “candy”."
+   },
+   "en": {
+    "meaning": "candy",
+    "distractors": ["worried", "spacious", "rotten"],
+    "note": "This character writes the Vietnamese word “kẹo”, meaning “candy”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥼱#Vietnamese",
+    "key": "𥼱"
+   }
+  },
+  {
+   "id": "nom-u62c9",
+   "glyph": "拉",
+   "reading": "lấp",
+   "vi": {
+    "meaning": "lấp",
+    "distractors": ["quây", "nấu", "buộc"],
+    "note": "Chữ này ghi từ “lấp”, tiếng Anh là “to fill up”. Chữ còn có âm đọc khác: dập, giập, lớp, lợp."
+   },
+   "en": {
+    "meaning": "to fill up",
+    "distractors": ["to enclose", "to cook", "to tie"],
+    "note": "This character writes the Vietnamese word “lấp”, meaning “to fill up”. It also has other readings: dập, giập, lớp, lợp."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/拉#Vietnamese",
+    "key": "拉"
+   }
+  },
+  {
+   "id": "nom-u6144",
+   "glyph": "慄",
+   "reading": "lật",
+   "vi": {
+    "meaning": "lật",
+    "distractors": ["ươm", "chưng", "đốt"],
+    "note": "Chữ này ghi từ “lật”, tiếng Anh là “to turn upside down”. Chữ còn có âm đọc khác: rất, trật."
+   },
+   "en": {
+    "meaning": "to turn upside down",
+    "distractors": ["to germinate silk", "to show off", "to set fire to"],
+    "note": "This character writes the Vietnamese word “lật”, meaning “to turn upside down”. It also has other readings: rất, trật."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/慄#Vietnamese",
+    "key": "慄"
+   }
+  },
+  {
+   "id": "nom-u21151",
+   "glyph": "𡅑",
+   "reading": "ngọng",
+   "vi": {
+    "meaning": "ngọng",
+    "distractors": ["siêng", "dữ", "vững"],
+    "note": "Chữ này ghi từ “ngọng”, tiếng Anh là “lisp”. Chữ còn có âm đọc khác: ngôngrash, peculiarseengôngcuồng."
+   },
+   "en": {
+    "meaning": "lisp",
+    "distractors": ["industrious", "ferocious", "stable"],
+    "note": "This character writes the Vietnamese word “ngọng”, meaning “lisp”. It also has other readings: ngôngrash, peculiarseengôngcuồng."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡅑#Vietnamese",
+    "key": "𡅑"
+   }
+  },
+  {
+   "id": "nom-u4e8c",
+   "glyph": "二",
+   "reading": "nhì",
+   "vi": {
+    "meaning": "nhì",
+    "distractors": ["chín", "bốn", "sáu"],
+    "note": "Chữ này ghi từ “nhì”, tiếng Anh là “second”. Chữ còn có âm đọc khác: nhị."
+   },
+   "en": {
+    "meaning": "second",
+    "distractors": ["nine", "four", "six"],
+    "note": "This character writes the Vietnamese word “nhì”, meaning “second”. It also has other readings: nhị."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/二#Vietnamese",
+    "key": "二"
+   }
+  },
+  {
+   "id": "nom-u25b29",
+   "glyph": "𥬩",
+   "reading": "nia",
+   "vi": {
+    "meaning": "nia",
+    "distractors": ["góc", "cà", "cỗi"],
+    "note": "Chữ này ghi từ “nia”, tiếng Anh là “small winnowing basket”."
+   },
+   "en": {
+    "meaning": "small winnowing basket",
+    "distractors": ["used in gai góc", "including the eggplant", "stunted by old age"],
+    "note": "This character writes the Vietnamese word “nia”, meaning “small winnowing basket”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𥬩#Vietnamese",
+    "key": "𥬩"
+   }
+  },
+  {
+   "id": "nom-u2767c",
+   "glyph": "𧙼",
+   "reading": "rách",
+   "vi": {
+    "meaning": "rách",
+    "distractors": ["mờ", "hanh", "chậm"],
+    "note": "Chữ này ghi từ “rách”, tiếng Anh là “torn”."
+   },
+   "en": {
+    "meaning": "torn",
+    "distractors": ["dim", "dry", "slow"],
+    "note": "This character writes the Vietnamese word “rách”, meaning “torn”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧙼#Vietnamese",
+    "key": "𧙼"
+   }
+  },
+  {
+   "id": "nom-u27766",
+   "glyph": "𧝦",
+   "reading": "rách",
+   "vi": {
+    "meaning": "rách",
+    "distractors": ["mờ", "trống", "ngọt"],
+    "note": "Chữ này ghi từ “rách”, tiếng Anh là “torn”."
+   },
+   "en": {
+    "meaning": "torn",
+    "distractors": ["dim", "drum", "sweet"],
+    "note": "This character writes the Vietnamese word “rách”, meaning “torn”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧝦#Vietnamese",
+    "key": "𧝦"
+   }
+  },
+  {
+   "id": "nom-u277bf",
+   "glyph": "𧞿",
+   "reading": "rách",
+   "vi": {
+    "meaning": "rách",
+    "distractors": ["tròn", "béo", "lành"],
+    "note": "Chữ này ghi từ “rách”, tiếng Anh là “torn”."
+   },
+   "en": {
+    "meaning": "torn",
+    "distractors": ["round", "fat", "good"],
+    "note": "This character writes the Vietnamese word “rách”, meaning “torn”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𧞿#Vietnamese",
+    "key": "𧞿"
+   }
+  },
+  {
+   "id": "nom-u924a",
+   "glyph": "鉊",
+   "reading": "rìu",
+   "vi": {
+    "meaning": "rìu",
+    "distractors": ["cột", "thỏ", "gỗ"],
+    "note": "Chữ này ghi từ “rìu”, tiếng Anh là “axe”. Chữ còn có âm đọc khác: chảo."
+   },
+   "en": {
+    "meaning": "axe",
+    "distractors": ["pillar", "rabbit", "wood"],
+    "note": "This character writes the Vietnamese word “rìu”, meaning “axe”. It also has other readings: chảo."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/鉊#Vietnamese",
+    "key": "鉊"
+   }
+  },
+  {
+   "id": "nom-u8058",
+   "glyph": "聘",
+   "reading": "sánh",
+   "vi": {
+    "meaning": "sánh",
+    "distractors": ["mát", "đói", "siêng"],
+    "note": "Chữ này ghi từ “sánh”, tiếng Anh là “to compare”. Chữ còn có âm đọc khác: sính."
+   },
+   "en": {
+    "meaning": "to compare",
+    "distractors": ["cool", "hungry", "diligent"],
+    "note": "This character writes the Vietnamese word “sánh”, meaning “to compare”. It also has other readings: sính."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/聘#Vietnamese",
+    "key": "聘"
+   }
+  },
+  {
+   "id": "nom-u20054",
+   "glyph": "𠁔",
+   "reading": "sánh",
+   "vi": {
+    "meaning": "sánh",
+    "distractors": ["liệt", "chặt", "đói"],
+    "note": "Chữ này ghi từ “sánh”, tiếng Anh là “to compare”."
+   },
+   "en": {
+    "meaning": "to compare",
+    "distractors": ["paralyzed", "to cut", "hungry"],
+    "note": "This character writes the Vietnamese word “sánh”, meaning “to compare”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠁔#Vietnamese",
+    "key": "𠁔"
+   }
+  },
+  {
+   "id": "nom-u215bc",
+   "glyph": "𡖼",
+   "reading": "sánh",
+   "vi": {
+    "meaning": "sánh",
+    "distractors": ["siêng", "dở", "sốt"],
+    "note": "Chữ này ghi từ “sánh”, tiếng Anh là “to compare”."
+   },
+   "en": {
+    "meaning": "to compare",
+    "distractors": ["industrious", "unfinished", "steaming hot"],
+    "note": "This character writes the Vietnamese word “sánh”, meaning “to compare”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𡖼#Vietnamese",
+    "key": "𡖼"
+   }
+  },
+  {
+   "id": "nom-u20e99",
+   "glyph": "𠺙",
+   "reading": "thối",
+   "vi": {
+    "meaning": "thối",
+    "distractors": ["chặt", "mát", "rách"],
+    "note": "Chữ này ghi từ “thối”, tiếng Anh là “rotten”. Chữ còn có âm đọc khác: thổi."
+   },
+   "en": {
+    "meaning": "rotten",
+    "distractors": ["to cut", "cool", "torn"],
+    "note": "This character writes the Vietnamese word “thối”, meaning “rotten”. It also has other readings: thổi."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𠺙#Vietnamese",
+    "key": "𠺙"
+   }
+  },
+  {
+   "id": "nom-u2692e",
+   "glyph": "𦤮",
+   "reading": "thối",
+   "vi": {
+    "meaning": "thối",
+    "distractors": ["mát", "lạnh", "ốm"],
+    "note": "Chữ này ghi từ “thối”, tiếng Anh là “rotten”."
+   },
+   "en": {
+    "meaning": "rotten",
+    "distractors": ["cool", "cold", "skinny"],
+    "note": "This character writes the Vietnamese word “thối”, meaning “rotten”."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/𦤮#Vietnamese",
+    "key": "𦤮"
+   }
+  },
+  {
+   "id": "nom-u5225",
+   "glyph": "別",
+   "reading": "biết",
+   "vi": {
+    "meaning": "biết",
+    "distractors": ["vẽ", "nấu", "chưng"],
+    "note": "Chữ này ghi từ “biết”, tiếng Anh là “to know”. Chữ còn có âm đọc khác: biệt, bịt, viết."
+   },
+   "en": {
+    "meaning": "to know",
+    "distractors": ["to draw", "to cook", "to show off"],
+    "note": "This character writes the Vietnamese word “biết”, meaning “to know”. It also has other readings: biệt, bịt, viết."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/別#Vietnamese",
+    "key": "別"
+   }
+  },
+  {
+   "id": "nom-u6e53",
+   "glyph": "湓",
+   "reading": "bùn",
+   "vi": {
+    "meaning": "bùn",
+    "distractors": ["chõ", "cầy", "lạch"],
+    "note": "Chữ này ghi từ “bùn”, tiếng Anh là “mud”. Chữ còn có âm đọc khác: bồn, vùn."
+   },
+   "en": {
+    "meaning": "mud",
+    "distractors": ["steam boiler", "civet", "channel"],
+    "note": "This character writes the Vietnamese word “bùn”, meaning “mud”. It also has other readings: bồn, vùn."
+   },
+   "source": {
+    "url": "https://en.wiktionary.org/wiki/湓#Vietnamese",
+    "key": "湓"
+   }
+  }
+ ]
+}
