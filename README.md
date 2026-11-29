@@ -20,6 +20,14 @@ python3 -m http.server 4173
 Open http://localhost:4173/. Any static server works, including under a subdirectory
 (GitHub Pages): every URL in the page is relative.
 
+## Deployment
+
+Live at https://hannom.lamter.cc/ (GitHub Pages, repository `LLaammTTeerr/hoc-mat-chu`).
+Every push to `main` runs `.github/workflows/pages.yml`: it checks the decks and the quiz
+logic, then publishes `index.html`, `css/`, `js/`, `data/` and `fonts/`. The custom domain is
+set in the repository's Pages settings; DNS is a `CNAME` record `hannom` →
+`llaammtteerr.github.io`.
+
 ## Layout
 
 | Path | What |

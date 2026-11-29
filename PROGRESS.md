@@ -16,5 +16,6 @@
 - Nothing.
 
 ## Next
-- All work is committed on branch `feat/hoc-mat-chu` (no remote, nothing pushed; `main` has no commits yet).
+- Pushed to github.com/LLaammTTeerr/hoc-mat-chu; `main` deploys to GitHub Pages on every push
+  (custom domain hannom.lamter.cc). Later changes: work on a branch, then merge to `main` to deploy.
 - Optional: more cards per deck (verified alternates: 𩯀 tóc, 㙁 muối, 𩚵 cơm, 𩄲 mây; 风, 云, 鸡, 猪, 海, 河, 石, 耳).
