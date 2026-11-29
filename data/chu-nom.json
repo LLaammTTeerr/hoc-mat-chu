@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "deck": "chu-nom",
+    "title": "Chữ Nôm",
+    "lang": "vi-Hani",
+    "readingLabel": "Âm Nôm",
+    "source": {
+      "name": "Tra cứu chữ Nôm (Nôm Lookup Tool)",
+      "publisher": "Hội Bảo tồn Di sản chữ Nôm (The Vietnamese Nôm Preservation Foundation)",
+      "checked": "2026-11-30",
+      "url": "https://www.nomfoundation.org/nom-tools/Nom-Lookup-Tool?uiLang=vn",
+      "termsUrl": "https://www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=en"
+    },
+    "attribution": "Mặt chữ và âm Nôm của từng thẻ được đối chiếu với công cụ Tra cứu chữ Nôm của Hội Bảo tồn Di sản chữ Nôm (www.nomfoundation.org). Tài liệu trên trang của Hội © The Vietnamese Nôm Preservation Foundation, giữ mọi quyền; Hội cho phép dùng phi thương mại khi kèm ghi chú bản quyền và liên kết tới www.nomfoundation.org.",
+    "changes": "Các trường meaning, distractors, example và note do Học mặt chữ tự biên soạn; ví dụ là cụm từ quốc ngữ hiện đại, không phải trích dẫn văn bản cổ. Trường source.ref ghi kí hiệu nguồn mà công cụ của Hội dẫn cho cặp chữ – âm đó (vhn: Viện nghiên cứu Hán-Nôm; btcn: Bảng tra chữ Nôm)."
+  },
+  "cards": [
+    {
+      "id": "nom-tieng",
+      "glyph": "㗂",
+      "reading": "tiếng",
+      "meaning": "âm thanh",
+      "distractors": ["màu sắc", "mùi hương", "hình dáng"],
+      "example": { "text": "tiếng mưa" },
+      "note": "Chữ này đọc là “tiếng”. Trong cụm “tiếng mưa”, “tiếng” chỉ âm thanh mà ta nghe được.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=35c2&img=1&uiLang=vn", "key": "U+35C2", "ref": "vhn" }
+    },
+    {
+      "id": "nom-nguoi",
+      "glyph": "𠊛",
+      "reading": "người",
+      "meaning": "con người",
+      "distractors": ["con vật", "cây cối", "đồ vật"],
+      "example": { "text": "người hàng xóm" },
+      "note": "Chữ này đọc là “người”. Trong cụm “người hàng xóm”, “người” chỉ một con người sống gần nhà ta.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=2029b&img=1&uiLang=vn", "key": "U+2029B", "ref": "vhn" }
+    },
+    {
+      "id": "nom-troi",
+      "glyph": "𡗶",
+      "reading": "trời",
+      "meaning": "bầu trời",
+      "distractors": ["mặt đất", "dòng sông", "ngọn núi"],
+      "example": { "text": "trời xanh" },
+      "note": "Chữ này đọc là “trời”. Trong cụm “trời xanh”, “trời” là khoảng không rộng lớn phía trên đầu ta.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=215f6&img=1&uiLang=vn", "key": "U+215F6", "ref": "btcn" }
+    },
+    {
+      "id": "nom-dat",
+      "glyph": "𡐙",
+      "reading": "đất",
+      "meaning": "đất",
+      "distractors": ["nước", "lửa", "gió"],
+      "example": { "text": "đất trồng rau" },
+      "note": "Chữ này đọc là “đất”. Trong cụm “đất trồng rau”, “đất” là thứ ta xới lên để gieo hạt.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=21419&img=1&uiLang=vn", "key": "U+21419", "ref": "vhn" }
+    },
+    {
+      "id": "nom-ca",
+      "glyph": "𩵜",
+      "reading": "cá",
+      "meaning": "con cá",
+      "distractors": ["con chim", "con rắn", "con ếch"],
+      "example": { "text": "cá bơi dưới ao" },
+      "note": "Chữ này đọc là “cá”. Trong câu “cá bơi dưới ao”, “cá” là loài vật sống dưới nước và thở bằng mang.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=29d5c&img=1&uiLang=vn", "key": "U+29D5C", "ref": "vhn" }
+    },
+    {
+      "id": "nom-cho",
+      "glyph": "㹥",
+      "reading": "chó",
+      "meaning": "con chó",
+      "distractors": ["con mèo", "con thỏ", "con chuột"],
+      "example": { "text": "chó sủa ngoài ngõ" },
+      "note": "Chữ này đọc là “chó”. Trong câu “chó sủa ngoài ngõ”, “chó” là con vật thường được nuôi để giữ nhà.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=3e65&img=1&uiLang=vn", "key": "U+3E65", "ref": "vhn" }
+    },
+    {
+      "id": "nom-co",
+      "glyph": "𦹵",
+      "reading": "cỏ",
+      "meaning": "cỏ",
+      "distractors": ["rêu", "nấm", "lúa"],
+      "example": { "text": "bãi cỏ" },
+      "note": "Chữ này đọc là “cỏ”. Trong cụm “bãi cỏ”, “cỏ” là loài cây thấp, lá nhỏ, mọc thành thảm trên mặt đất.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=26e75&img=1&uiLang=vn", "key": "U+26E75", "ref": "vhn" }
+    },
+    {
+      "id": "nom-cay",
+      "glyph": "𣘃",
+      "reading": "cây",
+      "meaning": "cây",
+      "distractors": ["cành", "rễ", "hạt"],
+      "example": { "text": "cây đa đầu làng" },
+      "note": "Chữ này đọc là “cây”. Trong cụm “cây đa đầu làng”, “cây” chỉ loài thực vật có thân, cành và lá.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=23603&img=1&uiLang=vn", "key": "U+23603", "ref": "vhn" }
+    },
+    {
+      "id": "nom-mua",
+      "glyph": "𩄎",
+      "reading": "mưa",
+      "meaning": "mưa",
+      "distractors": ["gió", "sấm", "sương"],
+      "example": { "text": "mưa rào" },
+      "note": "Chữ này đọc là “mưa”. Trong cụm “mưa rào”, “mưa” là nước rơi từ mây xuống.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=2910e&img=1&uiLang=vn", "key": "U+2910E", "ref": "vhn" }
+    },
+    {
+      "id": "nom-mat",
+      "glyph": "𩈘",
+      "reading": "mặt",
+      "meaning": "khuôn mặt",
+      "distractors": ["bàn tay", "bàn chân", "mái tóc"],
+      "example": { "text": "rửa mặt" },
+      "note": "Chữ này đọc là “mặt”. Trong cụm “rửa mặt”, “mặt” là phần phía trước của đầu, nơi có mắt, mũi và miệng.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=29218&img=1&uiLang=vn", "key": "U+29218", "ref": "vhn" }
+    },
+    {
+      "id": "nom-tay",
+      "glyph": "𢬣",
+      "reading": "tay",
+      "meaning": "tay",
+      "distractors": ["chân", "đầu", "lưng"],
+      "example": { "text": "vẫy tay" },
+      "note": "Chữ này đọc là “tay”. Trong cụm “vẫy tay”, “tay” là bộ phận ta dùng để cầm, nắm.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=22b23&img=1&uiLang=vn", "key": "U+22B23", "ref": "vhn" }
+    },
+    {
+      "id": "nom-me",
+      "glyph": "媄",
+      "reading": "mẹ",
+      "meaning": "mẹ",
+      "distractors": ["bố", "ông", "bà"],
+      "example": { "text": "mẹ con" },
+      "note": "Chữ này đọc là “mẹ”. Trong cụm “mẹ con”, “mẹ” là người phụ nữ sinh ra mình.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=5a84&img=1&uiLang=vn", "key": "U+5A84", "ref": "vhn" }
+    },
+    {
+      "id": "nom-sao",
+      "glyph": "𣋀",
+      "reading": "sao",
+      "meaning": "ngôi sao",
+      "distractors": ["đám mây", "mặt trăng", "mặt trời"],
+      "example": { "text": "sao đêm" },
+      "note": "Chữ này đọc là “sao”. Trong cụm “sao đêm”, “sao” là những điểm sáng nhỏ trên bầu trời ban đêm.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=232c0&img=1&uiLang=vn", "key": "U+232C0", "ref": "vhn" }
+    },
+    {
+      "id": "nom-nui",
+      "glyph": "𡶀",
+      "reading": "núi",
+      "meaning": "núi",
+      "distractors": ["sông", "biển", "rừng"],
+      "example": { "text": "leo núi" },
+      "note": "Chữ này đọc là “núi”. Trong cụm “leo núi”, “núi” là vùng đất đá nhô cao hẳn so với xung quanh.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=21d80&img=1&uiLang=vn", "key": "U+21D80", "ref": "vhn" }
+    },
+    {
+      "id": "nom-chim",
+      "glyph": "𪀄",
+      "reading": "chim",
+      "meaning": "con chim",
+      "distractors": ["con bướm", "con ong", "con dơi"],
+      "example": { "text": "chim hót trên cành" },
+      "note": "Chữ này đọc là “chim”. Trong câu “chim hót trên cành”, “chim” là loài vật có lông vũ và có cánh.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=2a004&img=1&uiLang=vn", "key": "U+2A004", "ref": "vhn" }
+    },
+    {
+      "id": "nom-da",
+      "glyph": "𥒥",
+      "reading": "đá",
+      "meaning": "đá",
+      "distractors": ["gỗ", "sắt", "vàng"],
+      "example": { "text": "hòn đá" },
+      "note": "Chữ này đọc là “đá”. Trong cụm “hòn đá”, “đá” là chất rắn và cứng tạo nên núi non.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=254a5&img=1&uiLang=vn", "key": "U+254A5", "ref": "vhn" }
+    },
+    {
+      "id": "nom-cua",
+      "glyph": "𨷯",
+      "reading": "cửa",
+      "meaning": "cửa",
+      "distractors": ["tường", "mái", "sàn"],
+      "example": { "text": "mở cửa" },
+      "note": "Chữ này đọc là “cửa”. Trong cụm “mở cửa”, “cửa” là lối ra vào của ngôi nhà.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=28def&img=1&uiLang=vn", "key": "U+28DEF", "ref": "vhn" }
+    },
+    {
+      "id": "nom-tai",
+      "glyph": "𦖻",
+      "reading": "tai",
+      "meaning": "tai",
+      "distractors": ["mắt", "mũi", "miệng"],
+      "example": { "text": "lắng tai nghe" },
+      "note": "Chữ này đọc là “tai”. Trong cụm “lắng tai nghe”, “tai” là bộ phận dùng để nghe.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=265bb&img=1&uiLang=vn", "key": "U+265BB", "ref": "vhn" }
+    },
+    {
+      "id": "nom-chu",
+      "glyph": "𡨸",
+      "reading": "chữ",
+      "meaning": "chữ viết",
+      "distractors": ["hình vẽ", "bài hát", "con số"],
+      "example": { "text": "tập viết chữ" },
+      "note": "Chữ này đọc là “chữ”. Trong cụm “tập viết chữ”, “chữ” là những kí hiệu dùng để ghi lại lời nói.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=21a38&img=1&uiLang=vn", "key": "U+21A38", "ref": "vhn" }
+    },
+    {
+      "id": "nom-trang",
+      "glyph": "𢁋",
+      "reading": "trăng",
+      "meaning": "mặt trăng",
+      "distractors": ["mặt trời", "ngôi sao", "đám mây"],
+      "example": { "text": "trăng rằm" },
+      "note": "Chữ này đọc là “trăng”. Trong cụm “trăng rằm”, “trăng” là mặt trăng tròn và sáng vào giữa tháng âm lịch.",
+      "source": { "url": "https://www.nomfoundation.org/common/nom_details.php?codepoint=2204b&img=1&uiLang=vn", "key": "U+2204B", "ref": "vhn" }
+    }
+  ]
+}

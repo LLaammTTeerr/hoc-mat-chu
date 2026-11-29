@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi" data-deck="tieng-trung">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Học mặt chữ</title>
+  <meta name="description" content="Luyện nhận mặt chữ Hán tiếng Trung và chữ Nôm: xem một chữ, chọn nghĩa, rồi học cách đọc.">
+  <meta name="color-scheme" content="light">
+  <link rel="preload" href="fonts/hmc-zh.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <h1 class="sr-only">Học mặt chữ</h1>
+      <div class="decks" role="group" aria-label="Chọn bộ chữ">
+        <button type="button" data-deck="tieng-trung" aria-pressed="true">Tiếng Trung</button>
+        <button type="button" data-deck="chu-nom" aria-pressed="false">Chữ Nôm</button>
+      </div>
+      <p class="progress" id="progress">Câu 1/10</p>
+    </header>
+
+    <main id="app">
+      <section class="card" aria-busy="true"><p class="loading">Đang mở bộ thẻ…</p></section>
+    </main>
+
+    <footer class="bottom">
+      <button type="button" class="link" id="open-sources">Nguồn dữ liệu</button>
+    </footer>
+  </div>
+
+  <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog id="sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">Nguồn dữ liệu</h2>
+
+    <section>
+      <h3>Bộ Tiếng Trung</h3>
+      <p>Chữ giản thể, chữ phồn thể và pinyin lấy từ <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener noreferrer">CC-CEDICT</a> (bản phát hành ngày 29/11/2026), © những người đóng góp cho CC-CEDICT, do MDBG phát hành theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</p>
+      <p>Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; nghĩa tiếng Việt, các đáp án gây nhiễu và lời giải thích là bản dịch và biên soạn dựa trên định nghĩa tiếng Anh của CC-CEDICT. Bộ thẻ <a href="data/tieng-trung.json">data/tieng-trung.json</a> được phát hành lại theo CC BY-SA 4.0.</p>
+    </section>
+
+    <section>
+      <h3>Bộ Chữ Nôm</h3>
+      <p>Mặt chữ và âm Nôm của từng thẻ được đối chiếu với công cụ <a href="https://www.nomfoundation.org/nom-tools/Nom-Lookup-Tool?uiLang=vn" target="_blank" rel="noopener noreferrer">Tra cứu chữ Nôm</a> của Hội Bảo tồn Di sản chữ Nôm (<a href="https://www.nomfoundation.org/" target="_blank" rel="noopener noreferrer">www.nomfoundation.org</a>).</p>
+      <p>Tài liệu trên trang của Hội © The Vietnamese Nôm Preservation Foundation, giữ mọi quyền; theo <a href="https://www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=en" target="_blank" rel="noopener noreferrer">điều khoản sử dụng</a> của Hội, chỉ được dùng phi thương mại, kèm ghi chú bản quyền và liên kết về trang của Hội. Nghĩa, đáp án gây nhiễu, ví dụ và lời giải thích trong <a href="data/chu-nom.json">data/chu-nom.json</a> do Học mặt chữ tự biên soạn; ví dụ là cụm từ quốc ngữ hiện đại, không phải trích dẫn văn bản cổ.</p>
+    </section>
+
+    <section>
+      <h3>Phông chữ</h3>
+      <p>Chữ tiếng Trung: Noto Serif SC, © Adobe, giấy phép <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Chữ Nôm: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, giấy phép <a href="fonts/LICENSE-NomNaTong.txt">MIT</a>. Trang chỉ kèm phần phông đủ cho các chữ trong hai bộ thẻ.</p>
+    </section>
+
+    <form method="dialog">
+      <button type="submit" class="primary">Đóng</button>
+    </form>
+  </dialog>
+
+  <noscript><p class="noscript">Trang này cần bật JavaScript để làm bài.</p></noscript>
+</body>
+</html>
