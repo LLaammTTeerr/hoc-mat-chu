@@ -4,8 +4,8 @@
     python3 tools/verify_sources.py --cedict cedict_1_0_ts_utf-8_mdbg.txt   # Mandarin deck, offline
     python3 tools/verify_sources.py --nom                                  # Nôm deck, queries nomfoundation.org
 
-Mandarin: the glyph/traditional/pinyin triple and the example word must be a
-CC-CEDICT entry (download: https://www.mdbg.net/chinese/dictionary?page=cc-cedict).
+Mandarin: the simplified/traditional/pinyin triple of the headword and of the
+example word must be a CC-CEDICT entry (download: https://www.mdbg.net/chinese/dictionary?page=cc-cedict).
 Nôm: the Foundation's Nôm Lookup Tool must list the card's glyph under the
 card's reading, the card's entry page must show that reading, and no
 distractor may be another reading the tool gives for the glyph.
@@ -48,9 +48,6 @@ def check_mandarin(cedict_path):
         if m:
             trad, simp, pinyin = m.groups()
             entries.add((simp, trad, "".join(mark(s) for s in pinyin.split())))
-    by_simp = {}
-    for simp, trad, py in entries:
-        by_simp.setdefault(simp, set()).add(py)
     deck = json.loads((ROOT / "data/tieng-trung.json").read_text(encoding="utf-8"))
     bad = 0
     for c in deck["cards"]:
@@ -59,9 +56,9 @@ def check_mandarin(cedict_path):
             bad += 1
             print(f"FAIL {c['id']}: {c['glyph']} {trad} {c['reading']} is not a CC-CEDICT entry")
         ex = c["example"]
-        if ex["reading"] not in by_simp.get(ex["text"], ()):
+        if (ex["text"], ex.get("traditional", ex["text"]), ex["reading"]) not in entries:
             bad += 1
-            print(f"FAIL {c['id']}: example {ex['text']} {ex['reading']} is not a CC-CEDICT entry")
+            print(f"FAIL {c['id']}: example {ex['text']} {ex.get('traditional', '')} {ex['reading']} is not a CC-CEDICT entry")
         if c["glyph"] not in ex["text"]:
             bad += 1
             print(f"FAIL {c['id']}: example does not contain the glyph")
@@ -103,7 +100,7 @@ def check_nom():
             problems.append("glyph search does not return this reading")
         if g not in detail or not re.search(rf"Tiếng Việt\s+{re.escape(reading)}\b", detail):
             problems.append("entry page does not show glyph and reading")
-        clash = [d for d in c["distractors"] if d in readings or any(d == w for r in readings for w in r.split())]
+        clash = [d for d in c["vi"]["distractors"] if d in readings or any(d == w for r in readings for w in r.split())]
         if clash:
             problems.append(f"distractor is another reading of the glyph: {clash}")
         bad += len(problems)

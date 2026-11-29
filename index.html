@@ -14,11 +14,24 @@
   <div class="page">
     <header class="top">
       <h1 class="sr-only">Học mặt chữ</h1>
-      <div class="decks" role="group" aria-label="Chọn bộ chữ">
-        <button type="button" data-deck="tieng-trung" aria-pressed="true">Tiếng Trung</button>
-        <button type="button" data-deck="chu-nom" aria-pressed="false">Chữ Nôm</button>
+      <div class="bar">
+        <div class="pill decks" role="group" aria-label="Chọn bộ chữ" data-i18n-label="chooseDeck">
+          <button type="button" data-deck="tieng-trung" aria-pressed="true">Tiếng Trung</button>
+          <button type="button" data-deck="chu-nom" aria-pressed="false">Chữ Nôm</button>
+        </div>
+        <p class="progress" id="progress">Câu 1/10</p>
       </div>
-      <p class="progress" id="progress">Câu 1/10</p>
+      <div class="bar bar-settings">
+        <div class="pill small" id="scripts" role="group" aria-label="Chọn kiểu chữ Hán" data-i18n-label="chooseScript">
+          <button type="button" data-script="simp" aria-pressed="true">Giản thể</button>
+          <button type="button" data-script="trad" aria-pressed="false">Phồn thể</button>
+          <button type="button" data-script="both" aria-pressed="false">Cả hai</button>
+        </div>
+        <div class="pill small langs" role="group" aria-label="Chọn ngôn ngữ" data-i18n-label="chooseLang">
+          <button type="button" data-lang-choice="vi" aria-pressed="true" lang="vi" title="Tiếng Việt">VN</button>
+          <button type="button" data-lang-choice="en" aria-pressed="false" lang="en" title="English">EN</button>
+        </div>
+      </div>
     </header>
 
     <main id="app">
@@ -26,19 +39,20 @@
     </main>
 
     <footer class="bottom">
-      <button type="button" class="link" id="open-sources">Nguồn dữ liệu</button>
+      <button type="button" class="link" id="open-sources" data-i18n="sources">Nguồn dữ liệu</button>
     </footer>
   </div>
 
   <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
 
   <dialog id="sources" aria-labelledby="sources-title">
-    <h2 id="sources-title">Nguồn dữ liệu</h2>
+    <h2 id="sources-title" data-i18n="sources">Nguồn dữ liệu</h2>
 
+    <div data-lang="vi" lang="vi">
     <section>
       <h3>Bộ Tiếng Trung</h3>
       <p>Chữ giản thể, chữ phồn thể và pinyin lấy từ <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener noreferrer">CC-CEDICT</a> (bản phát hành ngày 29/11/2026), © những người đóng góp cho CC-CEDICT, do MDBG phát hành theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</p>
-      <p>Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; nghĩa tiếng Việt, các đáp án gây nhiễu và lời giải thích là bản dịch và biên soạn dựa trên định nghĩa tiếng Anh của CC-CEDICT. Bộ thẻ <a href="data/tieng-trung.json">data/tieng-trung.json</a> được phát hành lại theo CC BY-SA 4.0.</p>
+      <p>Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; nghĩa tiếng Việt và tiếng Anh, các đáp án gây nhiễu và lời giải thích là bản dịch và biên soạn dựa trên định nghĩa tiếng Anh của CC-CEDICT. Bộ thẻ <a href="data/tieng-trung.json">data/tieng-trung.json</a> được phát hành lại theo CC BY-SA 4.0.</p>
     </section>
 
     <section>
@@ -51,9 +65,29 @@
       <h3>Phông chữ</h3>
       <p>Chữ tiếng Trung: Noto Serif SC, © Adobe, giấy phép <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Chữ Nôm: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, giấy phép <a href="fonts/LICENSE-NomNaTong.txt">MIT</a>. Trang chỉ kèm phần phông đủ cho các chữ trong hai bộ thẻ.</p>
     </section>
+    </div>
+
+    <div data-lang="en" lang="en">
+    <section>
+      <h3>Mandarin deck</h3>
+      <p>Simplified and traditional forms and pinyin come from <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener noreferrer">CC-CEDICT</a> (release of 29 November 2026), © CC-CEDICT contributors, published by MDBG under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</p>
+      <p>Adaptations by Học mặt chữ: numbered pinyin is converted to tone marks; the Vietnamese and English meanings, the wrong options and the notes are translated and written from CC-CEDICT's English definitions. The deck <a href="data/tieng-trung.json">data/tieng-trung.json</a> is redistributed under CC BY-SA 4.0.</p>
+    </section>
+
+    <section>
+      <h3>Chữ Nôm deck</h3>
+      <p>Each card's glyph and Nôm reading was checked against the <a href="https://www.nomfoundation.org/nom-tools/Nom-Lookup-Tool?uiLang=en" target="_blank" rel="noopener noreferrer">Nôm Lookup Tool</a> of the Vietnamese Nôm Preservation Foundation (<a href="https://www.nomfoundation.org/" target="_blank" rel="noopener noreferrer">www.nomfoundation.org</a>).</p>
+      <p>Materials on the Foundation's site are © The Vietnamese Nôm Preservation Foundation, all rights reserved; under its <a href="https://www.nomfoundation.org/About-the-Foundation/Terms-of-use?uiLang=en" target="_blank" rel="noopener noreferrer">terms of use</a> they may be used non-commercially with a copyright notice and a link back to the Foundation. The meanings, wrong options, examples and notes in <a href="data/chu-nom.json">data/chu-nom.json</a> are original to Học mặt chữ; examples are modern quốc ngữ phrases, not quotations from historical texts.</p>
+    </section>
+
+    <section>
+      <h3>Fonts</h3>
+      <p>Chinese characters: Noto Serif SC, © Adobe, <a href="fonts/LICENSE-NotoSerifSC.txt">SIL Open Font License 1.1</a>. Nôm characters: Nom Na Tong, © The Vietnamese Nôm Preservation Foundation — Nôm Na Group, <a href="fonts/LICENSE-NomNaTong.txt">MIT</a> license. The page ships only the part of each font needed for the two decks.</p>
+    </section>
+    </div>
 
     <form method="dialog">
-      <button type="submit" class="primary">Đóng</button>
+      <button type="submit" class="primary" data-i18n="close">Đóng</button>
     </form>
   </dialog>
 

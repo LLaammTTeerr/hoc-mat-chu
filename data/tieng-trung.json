@@ -1,9 +1,15 @@
 {
   "meta": {
     "deck": "tieng-trung",
-    "title": "Tiếng Trung",
+    "title": {
+      "vi": "Tiếng Trung",
+      "en": "Mandarin"
+    },
     "lang": "zh-Hans",
-    "readingLabel": "Pinyin",
+    "readingLabel": {
+      "vi": "Pinyin",
+      "en": "Pinyin"
+    },
     "source": {
       "name": "CC-CEDICT",
       "publisher": "MDBG",
@@ -12,217 +18,494 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
-    "attribution": "Chữ giản thể, chữ phồn thể và pinyin lấy từ CC-CEDICT © những người đóng góp cho CC-CEDICT, do MDBG phát hành, theo giấy phép CC BY-SA 4.0.",
-    "changes": "Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; các trường meaning, distractors, example.meaning và note là bản dịch và biên soạn tiếng Việt dựa trên định nghĩa tiếng Anh của CC-CEDICT. Tệp này được phát hành lại theo CC BY-SA 4.0."
+    "attribution": {
+      "vi": "Chữ giản thể, chữ phồn thể và pinyin lấy từ CC-CEDICT © những người đóng góp cho CC-CEDICT, do MDBG phát hành, theo giấy phép CC BY-SA 4.0.",
+      "en": "Simplified and traditional forms and pinyin come from CC-CEDICT © CC-CEDICT contributors, published by MDBG under CC BY-SA 4.0."
+    },
+    "changes": {
+      "vi": "Phần chuyển thể của Học mặt chữ: pinyin đánh số được đổi sang pinyin có dấu thanh; các trường vi và en (meaning, distractors, note) là bản dịch và biên soạn tiếng Việt, tiếng Anh dựa trên định nghĩa tiếng Anh của CC-CEDICT. Tệp này được phát hành lại theo CC BY-SA 4.0.",
+      "en": "Adaptations by Học mặt chữ: numbered pinyin converted to tone marks; the vi and en fields (meaning, distractors, note) are Vietnamese and English text translated and written from CC-CEDICT's English definitions. This file is redistributed under CC BY-SA 4.0."
+    }
   },
   "cards": [
     {
       "id": "zh-shan",
       "glyph": "山",
       "reading": "shān",
-      "meaning": "núi",
-      "distractors": ["sông", "biển", "rừng"],
-      "example": { "text": "山路", "reading": "shānlù", "meaning": "đường núi" },
-      "note": "Trong từ 山路 (shānlù), 山 nghĩa là “núi”, còn 路 là “đường”. 山路 là đường núi.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=山", "key": "山" }
+      "example": {
+        "text": "山路",
+        "reading": "shānlù"
+      },
+      "vi": {
+        "meaning": "núi",
+        "distractors": ["sông", "biển", "rừng"],
+        "note": "Trong từ 山路 (shānlù), 山 nghĩa là “núi”, còn 路 là “đường”. 山路 là đường núi."
+      },
+      "en": {
+        "meaning": "mountain",
+        "distractors": ["river", "sea", "forest"],
+        "note": "In 山路 (shānlù), 山 means “mountain” and 路 means “road”. 山路 is a mountain road."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=山",
+        "key": "山"
+      }
     },
     {
       "id": "zh-shui",
       "glyph": "水",
       "reading": "shuǐ",
-      "meaning": "nước",
-      "distractors": ["lửa", "đất", "đá"],
-      "example": { "text": "雨水", "reading": "yǔshuǐ", "meaning": "nước mưa" },
-      "note": "Trong từ 雨水 (yǔshuǐ), 雨 là “mưa”, còn 水 nghĩa là “nước”. 雨水 là nước mưa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=水", "key": "水" }
+      "example": {
+        "text": "雨水",
+        "reading": "yǔshuǐ"
+      },
+      "vi": {
+        "meaning": "nước",
+        "distractors": ["lửa", "đất", "đá"],
+        "note": "Trong từ 雨水 (yǔshuǐ), 雨 là “mưa”, còn 水 nghĩa là “nước”. 雨水 là nước mưa."
+      },
+      "en": {
+        "meaning": "water",
+        "distractors": ["fire", "soil", "stone"],
+        "note": "In 雨水 (yǔshuǐ), 雨 means “rain” and 水 means “water”. 雨水 is rainwater."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=水",
+        "key": "水"
+      }
     },
     {
       "id": "zh-huo",
       "glyph": "火",
       "reading": "huǒ",
-      "meaning": "lửa",
-      "distractors": ["nước", "gió", "khói"],
-      "example": { "text": "火山", "reading": "huǒshān", "meaning": "núi lửa" },
-      "note": "Trong từ 火山 (huǒshān), 火 nghĩa là “lửa”, còn 山 là “núi”. 火山 là núi lửa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=火", "key": "火" }
+      "example": {
+        "text": "火山",
+        "reading": "huǒshān"
+      },
+      "vi": {
+        "meaning": "lửa",
+        "distractors": ["nước", "gió", "khói"],
+        "note": "Trong từ 火山 (huǒshān), 火 nghĩa là “lửa”, còn 山 là “núi”. 火山 là núi lửa."
+      },
+      "en": {
+        "meaning": "fire",
+        "distractors": ["water", "wind", "smoke"],
+        "note": "In 火山 (huǒshān), 火 means “fire” and 山 means “mountain”. 火山 is a volcano."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=火",
+        "key": "火"
+      }
     },
     {
       "id": "zh-ren",
       "glyph": "人",
       "reading": "rén",
-      "meaning": "con người",
-      "distractors": ["con vật", "cây cối", "đồ vật"],
-      "example": { "text": "大人", "reading": "dàren", "meaning": "người lớn" },
-      "note": "Trong từ 大人 (dàren), 大 là “lớn”, còn 人 nghĩa là “người”. 大人 là người lớn.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=人", "key": "人" }
+      "example": {
+        "text": "大人",
+        "reading": "dàren"
+      },
+      "vi": {
+        "meaning": "con người",
+        "distractors": ["con vật", "cây cối", "đồ vật"],
+        "note": "Trong từ 大人 (dàren), 大 là “lớn”, còn 人 nghĩa là “người”. 大人 là người lớn."
+      },
+      "en": {
+        "meaning": "person",
+        "distractors": ["animal", "plant", "object"],
+        "note": "In 大人 (dàren), 大 means “big” and 人 means “person”. 大人 is an adult."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=人",
+        "key": "人"
+      }
     },
     {
       "id": "zh-kou",
       "glyph": "口",
       "reading": "kǒu",
-      "meaning": "miệng",
-      "distractors": ["mũi", "mắt", "tai"],
-      "example": { "text": "口红", "reading": "kǒuhóng", "meaning": "son môi" },
-      "note": "Trong từ 口红 (kǒuhóng), 口 nghĩa là “miệng”, còn 红 là “đỏ”. 口红 là son môi.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=口", "key": "口" }
+      "example": {
+        "text": "口红",
+        "traditional": "口紅",
+        "reading": "kǒuhóng"
+      },
+      "vi": {
+        "meaning": "miệng",
+        "distractors": ["mũi", "mắt", "tai"],
+        "note": "Trong từ 口红 (kǒuhóng), 口 nghĩa là “miệng”, còn 红 là “đỏ”. 口红 là son môi."
+      },
+      "en": {
+        "meaning": "mouth",
+        "distractors": ["nose", "eye", "ear"],
+        "note": "In 口红 (kǒuhóng), 口 means “mouth” and 红 means “red”. 口红 is lipstick."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=口",
+        "key": "口"
+      }
     },
     {
       "id": "zh-shou",
       "glyph": "手",
       "reading": "shǒu",
-      "meaning": "tay",
-      "distractors": ["chân", "đầu", "lưng"],
-      "example": { "text": "洗手", "reading": "xǐshǒu", "meaning": "rửa tay" },
-      "note": "Trong cụm 洗手 (xǐshǒu), 洗 là “rửa”, còn 手 nghĩa là “tay”. 洗手 là rửa tay.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=手", "key": "手" }
+      "example": {
+        "text": "洗手",
+        "reading": "xǐshǒu"
+      },
+      "vi": {
+        "meaning": "tay",
+        "distractors": ["chân", "đầu", "lưng"],
+        "note": "Trong cụm 洗手 (xǐshǒu), 洗 là “rửa”, còn 手 nghĩa là “tay”. 洗手 là rửa tay."
+      },
+      "en": {
+        "meaning": "hand",
+        "distractors": ["foot", "head", "back"],
+        "note": "In 洗手 (xǐshǒu), 洗 means “to wash” and 手 means “hand”. 洗手 is to wash one's hands."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=手",
+        "key": "手"
+      }
     },
     {
       "id": "zh-ma",
       "glyph": "马",
       "traditional": "馬",
       "reading": "mǎ",
-      "meaning": "ngựa",
-      "distractors": ["trâu", "dê", "hươu"],
-      "example": { "text": "骑马", "reading": "qímǎ", "meaning": "cưỡi ngựa" },
-      "note": "Trong cụm 骑马 (qímǎ), 骑 là “cưỡi”, còn 马 nghĩa là “ngựa”. 骑马 là cưỡi ngựa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=马", "key": "马" }
+      "example": {
+        "text": "骑马",
+        "traditional": "騎馬",
+        "reading": "qímǎ"
+      },
+      "vi": {
+        "meaning": "ngựa",
+        "distractors": ["trâu", "dê", "hươu"],
+        "note": "Trong cụm 骑马 (qímǎ), 骑 là “cưỡi”, còn 马 nghĩa là “ngựa”. 骑马 là cưỡi ngựa."
+      },
+      "en": {
+        "meaning": "horse",
+        "distractors": ["buffalo", "goat", "deer"],
+        "note": "In 骑马 (qímǎ), 骑 means “to ride” and 马 means “horse”. 骑马 is to ride a horse."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=马",
+        "key": "马"
+      }
     },
     {
       "id": "zh-yu-ca",
       "glyph": "鱼",
       "traditional": "魚",
       "reading": "yú",
-      "meaning": "cá",
-      "distractors": ["chim", "rắn", "ếch"],
-      "example": { "text": "金鱼", "reading": "jīnyú", "meaning": "cá vàng" },
-      "note": "Trong từ 金鱼 (jīnyú), 金 là “vàng”, còn 鱼 nghĩa là “cá”. 金鱼 là cá vàng.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=鱼", "key": "鱼" }
+      "example": {
+        "text": "金鱼",
+        "traditional": "金魚",
+        "reading": "jīnyú"
+      },
+      "vi": {
+        "meaning": "cá",
+        "distractors": ["chim", "rắn", "ếch"],
+        "note": "Trong từ 金鱼 (jīnyú), 金 là “vàng”, còn 鱼 nghĩa là “cá”. 金鱼 là cá vàng."
+      },
+      "en": {
+        "meaning": "fish",
+        "distractors": ["bird", "snake", "frog"],
+        "note": "In 金鱼 (jīnyú), 金 means “gold” and 鱼 means “fish”. 金鱼 is a goldfish."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=鱼",
+        "key": "鱼"
+      }
     },
     {
       "id": "zh-niao",
       "glyph": "鸟",
       "traditional": "鳥",
       "reading": "niǎo",
-      "meaning": "chim",
-      "distractors": ["bướm", "ong", "dơi"],
-      "example": { "text": "鸟窝", "reading": "niǎowō", "meaning": "tổ chim" },
-      "note": "Trong từ 鸟窝 (niǎowō), 鸟 nghĩa là “chim”, còn 窝 là “tổ”. 鸟窝 là tổ chim.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=鸟", "key": "鸟" }
+      "example": {
+        "text": "鸟窝",
+        "traditional": "鳥窩",
+        "reading": "niǎowō"
+      },
+      "vi": {
+        "meaning": "chim",
+        "distractors": ["bướm", "ong", "dơi"],
+        "note": "Trong từ 鸟窝 (niǎowō), 鸟 nghĩa là “chim”, còn 窝 là “tổ”. 鸟窝 là tổ chim."
+      },
+      "en": {
+        "meaning": "bird",
+        "distractors": ["butterfly", "bee", "bat"],
+        "note": "In 鸟窝 (niǎowō), 鸟 means “bird” and 窝 means “nest”. 鸟窝 is a bird's nest."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=鸟",
+        "key": "鸟"
+      }
     },
     {
       "id": "zh-niu",
       "glyph": "牛",
       "reading": "niú",
-      "meaning": "bò",
-      "distractors": ["ngựa", "cừu", "lợn"],
-      "example": { "text": "牛奶", "reading": "niúnǎi", "meaning": "sữa bò" },
-      "note": "Trong từ 牛奶 (niúnǎi), 牛 nghĩa là “bò”, còn 奶 là “sữa”. 牛奶 là sữa bò.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=牛", "key": "牛" }
+      "example": {
+        "text": "牛奶",
+        "reading": "niúnǎi"
+      },
+      "vi": {
+        "meaning": "bò",
+        "distractors": ["ngựa", "cừu", "lợn"],
+        "note": "Trong từ 牛奶 (niúnǎi), 牛 nghĩa là “bò”, còn 奶 là “sữa”. 牛奶 là sữa bò."
+      },
+      "en": {
+        "meaning": "cow",
+        "distractors": ["horse", "sheep", "pig"],
+        "note": "In 牛奶 (niúnǎi), 牛 means “cow” and 奶 means “milk”. 牛奶 is cow's milk."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=牛",
+        "key": "牛"
+      }
     },
     {
       "id": "zh-gou",
       "glyph": "狗",
       "reading": "gǒu",
-      "meaning": "chó",
-      "distractors": ["mèo", "thỏ", "chuột"],
-      "example": { "text": "小狗", "reading": "xiǎogǒu", "meaning": "chó con" },
-      "note": "Trong từ 小狗 (xiǎogǒu), 小 là “nhỏ”, còn 狗 nghĩa là “chó”. 小狗 là chó con.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=狗", "key": "狗" }
+      "example": {
+        "text": "小狗",
+        "reading": "xiǎogǒu"
+      },
+      "vi": {
+        "meaning": "chó",
+        "distractors": ["mèo", "thỏ", "chuột"],
+        "note": "Trong từ 小狗 (xiǎogǒu), 小 là “nhỏ”, còn 狗 nghĩa là “chó”. 小狗 là chó con."
+      },
+      "en": {
+        "meaning": "dog",
+        "distractors": ["cat", "rabbit", "mouse"],
+        "note": "In 小狗 (xiǎogǒu), 小 means “small” and 狗 means “dog”. 小狗 is a puppy."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=狗",
+        "key": "狗"
+      }
     },
     {
       "id": "zh-mao",
       "glyph": "猫",
       "traditional": "貓",
       "reading": "māo",
-      "meaning": "mèo",
-      "distractors": ["chó", "thỏ", "khỉ"],
-      "example": { "text": "小猫", "reading": "xiǎomāo", "meaning": "mèo con" },
-      "note": "Trong từ 小猫 (xiǎomāo), 小 là “nhỏ”, còn 猫 nghĩa là “mèo”. 小猫 là mèo con.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=猫", "key": "猫" }
+      "example": {
+        "text": "小猫",
+        "traditional": "小貓",
+        "reading": "xiǎomāo"
+      },
+      "vi": {
+        "meaning": "mèo",
+        "distractors": ["chó", "thỏ", "khỉ"],
+        "note": "Trong từ 小猫 (xiǎomāo), 小 là “nhỏ”, còn 猫 nghĩa là “mèo”. 小猫 là mèo con."
+      },
+      "en": {
+        "meaning": "cat",
+        "distractors": ["dog", "rabbit", "monkey"],
+        "note": "In 小猫 (xiǎomāo), 小 means “small” and 猫 means “cat”. 小猫 is a kitten."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=猫",
+        "key": "猫"
+      }
     },
     {
       "id": "zh-men",
       "glyph": "门",
       "traditional": "門",
       "reading": "mén",
-      "meaning": "cửa",
-      "distractors": ["tường", "mái", "sàn"],
-      "example": { "text": "开门", "reading": "kāimén", "meaning": "mở cửa" },
-      "note": "Trong cụm 开门 (kāimén), 开 là “mở”, còn 门 nghĩa là “cửa”. 开门 là mở cửa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=门", "key": "门" }
+      "example": {
+        "text": "开门",
+        "traditional": "開門",
+        "reading": "kāimén"
+      },
+      "vi": {
+        "meaning": "cửa",
+        "distractors": ["tường", "mái", "sàn"],
+        "note": "Trong cụm 开门 (kāimén), 开 là “mở”, còn 门 nghĩa là “cửa”. 开门 là mở cửa."
+      },
+      "en": {
+        "meaning": "door",
+        "distractors": ["wall", "roof", "floor"],
+        "note": "In 开门 (kāimén), 开 means “to open” and 门 means “door”. 开门 is to open the door."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=门",
+        "key": "门"
+      }
     },
     {
       "id": "zh-shu-sach",
       "glyph": "书",
       "traditional": "書",
       "reading": "shū",
-      "meaning": "sách",
-      "distractors": ["bút", "bàn", "ghế"],
-      "example": { "text": "书店", "reading": "shūdiàn", "meaning": "hiệu sách" },
-      "note": "Trong từ 书店 (shūdiàn), 书 nghĩa là “sách”, còn 店 là “cửa hàng”. 书店 là hiệu sách.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=书", "key": "书" }
+      "example": {
+        "text": "书店",
+        "traditional": "書店",
+        "reading": "shūdiàn"
+      },
+      "vi": {
+        "meaning": "sách",
+        "distractors": ["bút", "bàn", "ghế"],
+        "note": "Trong từ 书店 (shūdiàn), 书 nghĩa là “sách”, còn 店 là “cửa hàng”. 书店 là hiệu sách."
+      },
+      "en": {
+        "meaning": "book",
+        "distractors": ["pen", "table", "chair"],
+        "note": "In 书店 (shūdiàn), 书 means “book” and 店 means “shop”. 书店 is a bookshop."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=书",
+        "key": "书"
+      }
     },
     {
       "id": "zh-che",
       "glyph": "车",
       "traditional": "車",
       "reading": "chē",
-      "meaning": "xe",
-      "distractors": ["thuyền", "cầu", "đường"],
-      "example": { "text": "火车", "reading": "huǒchē", "meaning": "tàu hỏa" },
-      "note": "Trong từ 火车 (huǒchē), 火 là “lửa”, còn 车 nghĩa là “xe”. 火车 là tàu hỏa, tiếng Việt cũng gọi là xe lửa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=车", "key": "车" }
+      "example": {
+        "text": "火车",
+        "traditional": "火車",
+        "reading": "huǒchē"
+      },
+      "vi": {
+        "meaning": "xe",
+        "distractors": ["thuyền", "cầu", "đường"],
+        "note": "Trong từ 火车 (huǒchē), 火 là “lửa”, còn 车 nghĩa là “xe”. 火车 là tàu hỏa, tiếng Việt cũng gọi là xe lửa."
+      },
+      "en": {
+        "meaning": "car",
+        "distractors": ["boat", "bridge", "road"],
+        "note": "In 火车 (huǒchē), 火 means “fire” and 车 means “car” or “vehicle”. 火车 is a train."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=车",
+        "key": "车"
+      }
     },
     {
       "id": "zh-yu-mua",
       "glyph": "雨",
       "reading": "yǔ",
-      "meaning": "mưa",
-      "distractors": ["gió", "mây", "sấm"],
-      "example": { "text": "雨伞", "reading": "yǔsǎn", "meaning": "ô che mưa" },
-      "note": "Trong từ 雨伞 (yǔsǎn), 雨 nghĩa là “mưa”, còn 伞 là “cái ô”. 雨伞 là ô che mưa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=雨", "key": "雨" }
+      "example": {
+        "text": "雨伞",
+        "traditional": "雨傘",
+        "reading": "yǔsǎn"
+      },
+      "vi": {
+        "meaning": "mưa",
+        "distractors": ["gió", "mây", "sấm"],
+        "note": "Trong từ 雨伞 (yǔsǎn), 雨 nghĩa là “mưa”, còn 伞 là “cái ô”. 雨伞 là ô che mưa."
+      },
+      "en": {
+        "meaning": "rain",
+        "distractors": ["wind", "cloud", "thunder"],
+        "note": "In 雨伞 (yǔsǎn), 雨 means “rain” and 伞 means “umbrella”. 雨伞 is an umbrella for the rain."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=雨",
+        "key": "雨"
+      }
     },
     {
       "id": "zh-hua",
       "glyph": "花",
       "reading": "huā",
-      "meaning": "hoa",
-      "distractors": ["lá", "cỏ", "quả"],
-      "example": { "text": "花园", "reading": "huāyuán", "meaning": "vườn hoa" },
-      "note": "Trong từ 花园 (huāyuán), 花 nghĩa là “hoa”, còn 园 là “vườn”. 花园 là vườn hoa.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=花", "key": "花" }
+      "example": {
+        "text": "花园",
+        "traditional": "花園",
+        "reading": "huāyuán"
+      },
+      "vi": {
+        "meaning": "hoa",
+        "distractors": ["lá", "cỏ", "quả"],
+        "note": "Trong từ 花园 (huāyuán), 花 nghĩa là “hoa”, còn 园 là “vườn”. 花园 là vườn hoa."
+      },
+      "en": {
+        "meaning": "flower",
+        "distractors": ["leaf", "grass", "fruit"],
+        "note": "In 花园 (huāyuán), 花 means “flower” and 园 means “garden”. 花园 is a flower garden."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=花",
+        "key": "花"
+      }
     },
     {
       "id": "zh-shu-cay",
       "glyph": "树",
       "traditional": "樹",
       "reading": "shù",
-      "meaning": "cây",
-      "distractors": ["cành", "rễ", "hạt"],
-      "example": { "text": "树叶", "reading": "shùyè", "meaning": "lá cây" },
-      "note": "Trong từ 树叶 (shùyè), 树 nghĩa là “cây”, còn 叶 là “lá”. 树叶 là lá cây.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=树", "key": "树" }
+      "example": {
+        "text": "树叶",
+        "traditional": "樹葉",
+        "reading": "shùyè"
+      },
+      "vi": {
+        "meaning": "cây",
+        "distractors": ["cành", "rễ", "hạt"],
+        "note": "Trong từ 树叶 (shùyè), 树 nghĩa là “cây”, còn 叶 là “lá”. 树叶 là lá cây."
+      },
+      "en": {
+        "meaning": "tree",
+        "distractors": ["branch", "root", "seed"],
+        "note": "In 树叶 (shùyè), 树 means “tree” and 叶 means “leaf”. 树叶 means tree leaves."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=树",
+        "key": "树"
+      }
     },
     {
       "id": "zh-cha",
       "glyph": "茶",
       "reading": "chá",
-      "meaning": "trà",
-      "distractors": ["sữa", "rượu", "bia"],
-      "example": { "text": "茶杯", "reading": "chábēi", "meaning": "tách trà" },
-      "note": "Trong từ 茶杯 (chábēi), 茶 nghĩa là “trà”, còn 杯 là “cái tách”. 茶杯 là tách trà.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=茶", "key": "茶" }
+      "example": {
+        "text": "茶杯",
+        "reading": "chábēi"
+      },
+      "vi": {
+        "meaning": "trà",
+        "distractors": ["sữa", "rượu", "bia"],
+        "note": "Trong từ 茶杯 (chábēi), 茶 nghĩa là “trà”, còn 杯 là “cái tách”. 茶杯 là tách trà."
+      },
+      "en": {
+        "meaning": "tea",
+        "distractors": ["milk", "wine", "beer"],
+        "note": "In 茶杯 (chábēi), 茶 means “tea” and 杯 means “cup”. 茶杯 is a teacup."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=茶",
+        "key": "茶"
+      }
     },
     {
       "id": "zh-xue",
       "glyph": "雪",
       "reading": "xuě",
-      "meaning": "tuyết",
-      "distractors": ["sương", "băng", "mây"],
-      "example": { "text": "雪人", "reading": "xuěrén", "meaning": "người tuyết" },
-      "note": "Trong từ 雪人 (xuěrén), 雪 nghĩa là “tuyết”, còn 人 là “người”. 雪人 là người tuyết.",
-      "source": { "url": "https://www.mdbg.net/chinese/dictionary?wdqb=雪", "key": "雪" }
+      "example": {
+        "text": "雪人",
+        "reading": "xuěrén"
+      },
+      "vi": {
+        "meaning": "tuyết",
+        "distractors": ["sương", "băng", "mây"],
+        "note": "Trong từ 雪人 (xuěrén), 雪 nghĩa là “tuyết”, còn 人 là “người”. 雪人 là người tuyết."
+      },
+      "en": {
+        "meaning": "snow",
+        "distractors": ["fog", "ice", "cloud"],
+        "note": "In 雪人 (xuěrén), 雪 means “snow” and 人 means “person”. 雪人 is a snowman."
+      },
+      "source": {
+        "url": "https://www.mdbg.net/chinese/dictionary?wdqb=雪",
+        "key": "雪"
+      }
     }
   ]
 }

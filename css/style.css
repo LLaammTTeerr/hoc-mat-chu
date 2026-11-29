@@ -83,24 +83,35 @@ button {
 }
 
 .han,
-.glyph,
-.answer-glyph,
-.missed-glyph {
+.glyph {
   font-family: var(--han-font), "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif;
   font-weight: 400;
 }
 
-/* Deck selector and progress */
+/* Deck selector, progress, script and language switchers */
 
 .top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  display: grid;
+  gap: 8px;
   margin-bottom: 12px;
 }
 
-.decks {
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bar-settings {
+  justify-content: flex-end;
+}
+
+.bar-settings #scripts {
+  margin-right: auto;
+}
+
+.pill {
   display: inline-flex;
   padding: 3px;
   border: 1px solid var(--card-edge);
@@ -108,7 +119,11 @@ button {
   background: var(--card);
 }
 
-.decks button {
+.pill[hidden] {
+  display: none;
+}
+
+.pill button {
   min-height: 40px;
   padding: 0 14px;
   border: 0;
@@ -119,7 +134,13 @@ button {
   white-space: nowrap;
 }
 
-.decks button[aria-pressed="true"] {
+.pill.small button {
+  min-height: 34px;
+  padding: 0 9px;
+  font-size: 0.86rem;
+}
+
+.pill button[aria-pressed="true"] {
   background: var(--ink);
   color: var(--card);
   font-weight: 600;
@@ -130,6 +151,11 @@ button {
   color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+
+html[lang="vi"] [data-lang="en"],
+html[lang="en"] [data-lang="vi"] {
+  display: none;
 }
 
 /* The study card */
@@ -158,9 +184,31 @@ button {
   border-bottom: 1px solid var(--rule);
 }
 
+.glyph-area.is-pair {
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: clamp(8px, 4vw, 28px);
+}
+
+.glyph-fig {
+  margin: 0;
+  text-align: center;
+}
+
+.glyph-fig figcaption {
+  margin-top: -2px;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+
 .glyph {
+  display: block;
   font-size: clamp(7rem, 36vw, 11rem);
   line-height: 1.15;
+}
+
+.is-pair .glyph {
+  font-size: clamp(5.6rem, 30vw, 9rem);
 }
 
 .prompt {
@@ -284,8 +332,14 @@ button {
 
 .answer-glyph {
   flex: none;
+  display: inline-flex;
+  gap: 4px;
   font-size: 3.4rem;
   line-height: 1.1;
+}
+
+.answer-glyph.is-pair {
+  font-size: 2.6rem;
 }
 
 .facts {
@@ -391,10 +445,12 @@ a {
 
 .missed-glyph {
   flex: none;
-  width: 1.2em;
+  display: inline-flex;
+  justify-content: center;
+  gap: 2px;
+  min-width: 1.2em;
   font-size: 2.6rem;
   line-height: 1.1;
-  text-align: center;
 }
 
 .missed-text {

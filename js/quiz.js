@@ -16,10 +16,12 @@ export function answerId(card) {
   return `${card.id}/ok`;
 }
 
-export function optionsFor(card) {
+/** Option IDs do not depend on the language, so a round survives a language switch. */
+export function optionsFor(card, lang = "vi") {
+  const t = card[lang];
   return [
-    { id: answerId(card), text: card.meaning },
-    ...card.distractors.map((text, i) => ({ id: `${card.id}/d${i + 1}`, text })),
+    { id: answerId(card), text: t.meaning },
+    ...t.distractors.map((text, i) => ({ id: `${card.id}/d${i + 1}`, text })),
   ];
 }
 

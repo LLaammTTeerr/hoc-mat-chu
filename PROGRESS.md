@@ -8,10 +8,13 @@
 - Checks passing: `node tools/validate.mjs`, `node tools/test-quiz.mjs`,
   `python3 tools/verify_sources.py --cedict … --nom`.
 - Browser playthrough of both decks at 360 px, served from a subdirectory.
+- Language switcher (VN/EN) and Mandarin script switcher (giản thể / phồn thể / cả hai): English
+  text and traditional example forms added to the decks, fonts rebuilt, checks and browser
+  pass re-run.
 
 ## Running
 - Nothing.
 
 ## Next
-- Committed on branch `feat/hoc-mat-chu` (no remote, nothing pushed; `main` has no commits yet).
+- All work is committed on branch `feat/hoc-mat-chu` (no remote, nothing pushed; `main` has no commits yet).
 - Optional: more cards per deck (verified alternates: 𩯀 tóc, 㙁 muối, 𩚵 cơm, 𩄲 mây; 风, 云, 鸡, 猪, 海, 河, 石, 耳).

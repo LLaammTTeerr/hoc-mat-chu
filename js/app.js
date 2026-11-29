@@ -1,24 +1,49 @@
 import { ROUND_SIZE, optionsFor, answerId, pickCards, prepareRound, answer, advance, score, missed } from "./quiz.js";
+import { STR, LANGS, SCRIPTS } from "./i18n.js";
 
 const DECKS = [
   { id: "tieng-trung", file: "../data/tieng-trung.json" },
   { id: "chu-nom", file: "../data/chu-nom.json" },
 ];
+const SCRIPT_DECK = "tieng-trung";
 
 const app = document.getElementById("app");
 const progressEl = document.getElementById("progress");
 const liveEl = document.getElementById("live");
-const deckButtons = Array.from(document.querySelectorAll("[data-deck]"));
+const deckButtons = Array.from(document.querySelectorAll("button[data-deck]"));
+const scriptGroup = document.getElementById("scripts");
+const scriptButtons = Array.from(document.querySelectorAll("[data-script]"));
+const langButtons = Array.from(document.querySelectorAll("[data-lang-choice]"));
 const sourcesDialog = document.getElementById("sources");
 
 /** Per-deck session state: { meta, cards, byId, options, seen, round } */
-const state = { current: "tieng-trung", decks: {} };
+const state = {
+  current: "tieng-trung",
+  lang: pref("hmc.lang", LANGS),
+  script: pref("hmc.script", SCRIPTS),
+  decks: {},
+};
 
 const HAN_RUN = /(\p{Script=Han}+)/u;
 const ICON = {
   check: "M5 12.5l4.5 4.5L19 7.5",
   cross: "M6.5 6.5l11 11M17.5 6.5l-11 11",
 };
+
+// Preferences are a convenience only: the page works when storage is blocked.
+function pref(key, allowed) {
+  try {
+    const v = localStorage.getItem(key);
+    if (allowed.includes(v)) return v;
+  } catch {}
+  return allowed[0];
+}
+
+function savePref(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {}
+}
 
 function h(tag, attrs, ...children) {
   const el = document.createElement(tag);
@@ -28,7 +53,7 @@ function h(tag, attrs, ...children) {
     else if (k === "on") for (const [ev, fn] of Object.entries(v)) el.addEventListener(ev, fn);
     else el.setAttribute(k, v === true ? "" : v);
   }
-  for (const child of children.flat()) {
+  for (const child of children.flat(Infinity)) {
     if (child === null || child === undefined || child === false) continue;
     el.append(child.nodeType ? child : document.createTextNode(String(child)));
   }
@@ -51,12 +76,60 @@ function han(text, lang, cls = "han") {
   return h("span", { class: cls, lang }, text);
 }
 
-function rich(text, lang) {
-  return text.split(HAN_RUN).map((part, i) => (i % 2 ? han(part, lang) : part));
-}
-
 function deck() {
   return state.decks[state.current];
+}
+
+function S() {
+  return STR[state.lang];
+}
+
+/** The card's text in the interface language. */
+function T(card) {
+  return card[state.lang];
+}
+
+function optionText(d, id) {
+  return d.options.get(id)[state.lang];
+}
+
+function usesScripts() {
+  return state.current === SCRIPT_DECK;
+}
+
+/**
+ * The forms of the headword to show for the chosen script:
+ * one form, or simplified + traditional when "both" is chosen and they differ.
+ */
+function glyphForms(d, card) {
+  const simp = { text: card.glyph, kind: "simp", lang: d.meta.lang };
+  if (!usesScripts() || !card.traditional || card.traditional === card.glyph) return [simp];
+  const trad = { text: card.traditional, kind: "trad", lang: "zh-Hant" };
+  if (state.script === "trad") return [trad];
+  return state.script === "both" ? [simp, trad] : [simp];
+}
+
+/** Simplified -> traditional for the characters a card uses (headword and example word). */
+function tradMap(card) {
+  const map = new Map();
+  if (card.traditional) map.set(card.glyph, card.traditional);
+  const simp = Array.from(card.example.text);
+  const trad = Array.from(card.example.traditional || card.example.text);
+  simp.forEach((ch, i) => map.set(ch, trad[i]));
+  return map;
+}
+
+/** A note with its Han runs set in the deck font and in the chosen script. */
+function rich(d, card, text) {
+  const lang = d.meta.lang;
+  const map = usesScripts() && state.script !== "simp" ? tradMap(card) : null;
+  return text.split(HAN_RUN).map((part, i) => {
+    if (i % 2 === 0) return part;
+    if (!map) return han(part, lang);
+    const trad = Array.from(part, (ch) => map.get(ch) || ch).join("");
+    if (state.script === "trad") return han(trad, "zh-Hant");
+    return trad === part ? han(part, lang) : [han(part, lang), "/", han(trad, "zh-Hant")];
+  });
 }
 
 // A double-click fires two click events; only the first one counts.
@@ -83,10 +156,27 @@ function announce(text) {
   });
 }
 
-function render({ focus } = {}) {
-  const d = deck();
-  for (const b of deckButtons) b.setAttribute("aria-pressed", String(b.dataset.deck === state.current));
+function renderChrome() {
+  const s = S();
+  document.documentElement.lang = state.lang;
   document.documentElement.dataset.deck = state.current;
+  for (const el of document.querySelectorAll("[data-i18n]")) el.textContent = s[el.dataset.i18n];
+  for (const el of document.querySelectorAll("[data-i18n-label]")) el.setAttribute("aria-label", s[el.dataset.i18nLabel]);
+  for (const b of deckButtons) {
+    b.textContent = s.deck[b.dataset.deck];
+    b.setAttribute("aria-pressed", String(b.dataset.deck === state.current));
+  }
+  for (const b of scriptButtons) {
+    b.textContent = s.script[b.dataset.script];
+    b.setAttribute("aria-pressed", String(b.dataset.script === state.script));
+  }
+  for (const b of langButtons) b.setAttribute("aria-pressed", String(b.dataset.langChoice === state.lang));
+  scriptGroup.hidden = !usesScripts();
+}
+
+function render({ focus } = {}) {
+  renderChrome();
+  const d = deck();
   if (!d) return;
   const view = d.round.done ? resultsView(d) : questionView(d);
   app.replaceChildren(view);
@@ -97,16 +187,15 @@ function render({ focus } = {}) {
 }
 
 function questionView(d) {
+  const s = S();
   const { round } = d;
   const total = round.questions.length;
   const q = round.questions[round.index];
   const card = d.byId.get(q.cardId);
   const given = round.answers[round.index];
-  const lang = d.meta.lang;
-  progressEl.textContent = `Câu ${round.index + 1}/${total}`;
+  progressEl.textContent = s.progress(round.index + 1, total);
 
   const options = q.optionIds.map((id) => {
-    const opt = d.options.get(id);
     const isAnswer = id === answerId(card);
     const isChosen = given && given.optionId === id;
     let cls = "option";
@@ -114,10 +203,10 @@ function questionView(d) {
     if (given) {
       if (isAnswer) {
         cls += " is-correct";
-        tag = h("span", { class: "tag" }, icon("check"), isChosen ? "Bạn chọn đúng" : "Đáp án đúng");
+        tag = h("span", { class: "tag" }, icon("check"), isChosen ? s.tagChosenRight : s.tagAnswer);
       } else if (isChosen) {
         cls += " is-wrong";
-        tag = h("span", { class: "tag" }, icon("cross"), "Bạn chọn");
+        tag = h("span", { class: "tag" }, icon("cross"), s.tagChosen);
       } else {
         cls += " is-muted";
       }
@@ -131,76 +220,93 @@ function questionView(d) {
         "aria-disabled": given ? "true" : null,
         on: { click: once(() => choose(id)) },
       },
-      h("span", { class: "option-text" }, opt.text),
+      h("span", { class: "option-text" }, optionText(d, id)),
       tag
     );
   });
 
+  const forms = glyphForms(d, card);
+  const glyphs = forms.map((f) =>
+    h("figure", { class: "glyph-fig" }, han(f.text, f.lang, "glyph"), forms.length > 1 ? h("figcaption", {}, s.caption[f.kind]) : null)
+  );
+
   return h(
     "section",
     { class: "card", "aria-labelledby": "prompt" },
-    round.kind === "retry" ? h("p", { class: "round-tag" }, "Ôn lại chữ sai") : null,
-    h("div", { class: "glyph-area" }, han(card.glyph, lang, "glyph")),
-    h("h2", { id: "prompt", class: "prompt", tabindex: "-1" }, "Chữ này có nghĩa là gì?"),
+    round.kind === "retry" ? h("p", { class: "round-tag" }, s.retryTag) : null,
+    h("div", { class: forms.length > 1 ? "glyph-area is-pair" : "glyph-area" }, glyphs),
+    h("h2", { id: "prompt", class: "prompt", tabindex: "-1" }, s.prompt),
     h("div", { class: "options", role: "group", "aria-labelledby": "prompt" }, options),
     given ? feedbackView(d, card, given, round.index === total - 1) : null
   );
 }
 
 function feedbackView(d, card, given, isLast) {
-  const lang = d.meta.lang;
-  const chosen = d.options.get(given.optionId);
+  const s = S();
+  const t = T(card);
   const verdict = given.correct
-    ? h("p", { class: "verdict is-right" }, icon("check"), h("span", {}, "Đúng rồi!"))
-    : h("p", { class: "verdict is-wrong" }, icon("cross"), h("span", {}, `Chưa đúng. Bạn chọn “${chosen.text}”, đáp án là “${card.meaning}”.`));
+    ? h("p", { class: "verdict is-right" }, icon("check"), h("span", {}, s.right))
+    : h("p", { class: "verdict is-wrong" }, icon("cross"), h("span", {}, s.wrong(optionText(d, given.optionId), t.meaning)));
 
+  // In single-script modes, name the other form when the two differ.
+  let other = null;
+  if (usesScripts() && card.traditional && card.traditional !== card.glyph && state.script !== "both") {
+    other =
+      state.script === "simp"
+        ? h("div", {}, h("dt", {}, s.script.trad), h("dd", {}, han(card.traditional, "zh-Hant")))
+        : h("div", {}, h("dt", {}, s.script.simp), h("dd", {}, han(card.glyph, d.meta.lang)));
+  }
   const facts = [
-    h("div", {}, h("dt", {}, d.meta.readingLabel), h("dd", { class: "reading" }, card.reading)),
-    card.traditional && card.traditional !== card.glyph
-      ? h("div", {}, h("dt", {}, "Phồn thể"), h("dd", {}, han(card.traditional, "zh-Hant")))
-      : null,
-    h("div", {}, h("dt", {}, "Nghĩa"), h("dd", {}, card.meaning)),
+    h("div", {}, h("dt", {}, d.meta.readingLabel[state.lang]), h("dd", { class: "reading" }, card.reading)),
+    other,
+    h("div", {}, h("dt", {}, s.meaning), h("dd", {}, t.meaning)),
   ];
+  const forms = glyphForms(d, card);
 
   return h(
     "div",
-    { class: "feedback", "data-focus": "feedback" },
+    { class: "feedback" },
     verdict,
-    h("div", { class: "answer" }, han(card.glyph, lang, "answer-glyph"), h("dl", { class: "facts" }, facts)),
-    h("p", { class: "note" }, rich(card.note, lang)),
+    h(
+      "div",
+      { class: "answer" },
+      h("span", { class: forms.length > 1 ? "answer-glyph is-pair" : "answer-glyph" }, forms.map((f) => han(f.text, f.lang))),
+      h("dl", { class: "facts" }, facts)
+    ),
+    h("p", { class: "note" }, rich(d, card, t.note)),
     h(
       "p",
       { class: "lookup" },
-      h("a", { href: new URL(card.source.url).href, target: "_blank", rel: "noopener noreferrer" }, "Tra từ điển"),
-      h("span", { class: "lookup-key" }, " · mục tra: ", ...rich(card.source.key, lang))
+      h("a", { href: new URL(card.source.url).href, target: "_blank", rel: "noopener noreferrer" }, s.lookup),
+      h("span", { class: "lookup-key" }, s.lookupKey, card.source.key.split(HAN_RUN).map((part, i) => (i % 2 ? han(part, d.meta.lang) : part)))
     ),
-    h("button", { type: "button", class: "primary", "data-action": "next", on: { click: once(next) } }, isLast ? "Xem kết quả" : "Câu tiếp")
+    h("button", { type: "button", class: "primary", "data-action": "next", on: { click: once(next) } }, isLast ? s.seeResults : s.next)
   );
 }
 
 function resultsView(d) {
+  const s = S();
   const { round } = d;
   const total = round.questions.length;
   const right = score(round);
   const misses = missed(round);
-  const lang = d.meta.lang;
-  progressEl.textContent = "Kết quả";
+  progressEl.textContent = s.results;
 
   const actions = [];
   if (misses.length) {
-    actions.push(h("button", { type: "button", class: "primary", "data-action": "retry", on: { click: once(retry) } }, `Ôn lại ${misses.length} chữ sai`));
+    actions.push(h("button", { type: "button", class: "primary", "data-action": "retry", on: { click: once(retry) } }, s.retry(misses.length)));
   }
   actions.push(
-    h("button", { type: "button", class: misses.length ? "secondary" : "primary", "data-action": "new", on: { click: once(fresh) } }, "Làm lượt mới")
+    h("button", { type: "button", class: misses.length ? "secondary" : "primary", "data-action": "new", on: { click: once(fresh) } }, s.newRound)
   );
 
   return h(
     "section",
     { class: "card results", "aria-labelledby": "result-title" },
-    h("h2", { id: "result-title", class: "result-title", tabindex: "-1" }, `Đúng ${right}/${total}`),
+    h("h2", { id: "result-title", class: "result-title", tabindex: "-1" }, s.score(right, total)),
     misses.length
       ? [
-          h("p", { class: "result-lead" }, "Các chữ bạn trả lời chưa đúng:"),
+          h("p", { class: "result-lead" }, s.missedLead),
           h(
             "ul",
             { class: "missed" },
@@ -209,18 +315,18 @@ function resultsView(d) {
               return h(
                 "li",
                 {},
-                han(card.glyph, lang, "missed-glyph"),
+                h("span", { class: "missed-glyph" }, glyphForms(d, card).map((f) => han(f.text, f.lang))),
                 h(
                   "div",
                   { class: "missed-text" },
-                  h("p", { class: "missed-wrong" }, icon("cross"), h("span", {}, "Bạn chọn: ", h("strong", {}, d.options.get(m.optionId).text))),
-                  h("p", { class: "missed-right" }, icon("check"), h("span", {}, "Đáp án: ", h("strong", {}, card.meaning), ` (${card.reading})`))
+                  h("p", { class: "missed-wrong" }, icon("cross"), h("span", {}, s.youChose, h("strong", {}, optionText(d, m.optionId)))),
+                  h("p", { class: "missed-right" }, icon("check"), h("span", {}, s.answer, h("strong", {}, T(card).meaning), ` (${card.reading})`))
                 )
               );
             })
           ),
         ]
-      : h("p", { class: "result-lead" }, `Bạn đã trả lời đúng cả ${total} câu.`),
+      : h("p", { class: "result-lead" }, s.perfect(total)),
     h("div", { class: "actions" }, actions)
   );
 }
@@ -228,8 +334,10 @@ function resultsView(d) {
 function choose(optionId) {
   const d = deck();
   if (!answer(d.round, optionId)) return;
+  const s = S();
   const q = d.round.questions[d.round.index];
   const card = d.byId.get(q.cardId);
+  const t = T(card);
   const given = d.round.answers[d.round.index];
   render({ focus: `[data-option="${CSS.escape(optionId)}"]` });
   const panel = app.querySelector(".feedback");
@@ -237,10 +345,8 @@ function choose(optionId) {
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     panel.scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
   }
-  const verdict = given.correct
-    ? "Đúng rồi."
-    : `Chưa đúng. Bạn chọn “${d.options.get(given.optionId).text}”, đáp án là “${card.meaning}”.`;
-  announce(`${verdict} ${d.meta.readingLabel}: ${card.reading}. Nghĩa: ${card.meaning}. ${card.note}`);
+  const verdict = given.correct ? s.right : s.wrong(optionText(d, given.optionId), t.meaning);
+  announce(`${verdict} ${d.meta.readingLabel[state.lang]}: ${card.reading}. ${s.meaning}: ${t.meaning}. ${t.note}`);
 }
 
 function next() {
@@ -248,10 +354,7 @@ function next() {
   if (!advance(d.round)) return;
   render({ focus: d.round.done ? "#result-title" : "#prompt" });
   window.scrollTo({ top: 0 });
-  if (d.round.done) {
-    const total = d.round.questions.length;
-    announce(`Kết quả: đúng ${score(d.round)}/${total}.`);
-  }
+  if (d.round.done) announce(S().resultSpoken(score(d.round), d.round.questions.length));
 }
 
 function retry() {
@@ -277,6 +380,20 @@ function switchDeck(id) {
   render();
 }
 
+function setScript(script) {
+  if (script === state.script) return;
+  state.script = script;
+  savePref("hmc.script", script);
+  render();
+}
+
+function setLang(lang) {
+  if (lang === state.lang) return;
+  state.lang = lang;
+  savePref("hmc.lang", lang);
+  render();
+}
+
 async function loadDeck({ id, file }) {
   const res = await fetch(new URL(file, import.meta.url));
   if (!res.ok) throw new Error(`${id}: HTTP ${res.status}`);
@@ -284,7 +401,12 @@ async function loadDeck({ id, file }) {
   const d = { meta: data.meta, cards: data.cards, byId: new Map(), options: new Map(), seen: new Set(), round: null };
   for (const card of data.cards) {
     d.byId.set(card.id, card);
-    for (const opt of optionsFor(card)) d.options.set(opt.id, opt);
+    for (const lang of LANGS) {
+      for (const opt of optionsFor(card, lang)) {
+        if (!d.options.has(opt.id)) d.options.set(opt.id, {});
+        d.options.get(opt.id)[lang] = opt.text;
+      }
+    }
   }
   newRound(d);
   state.decks[id] = d;
@@ -292,20 +414,17 @@ async function loadDeck({ id, file }) {
 
 async function init() {
   for (const b of deckButtons) b.addEventListener("click", () => switchDeck(b.dataset.deck));
+  for (const b of scriptButtons) b.addEventListener("click", () => setScript(b.dataset.script));
+  for (const b of langButtons) b.addEventListener("click", () => setLang(b.dataset.langChoice));
   document.getElementById("open-sources").addEventListener("click", () => sourcesDialog.showModal());
+  renderChrome();
   try {
     await Promise.all(DECKS.map(loadDeck));
     render();
   } catch (err) {
     console.error(err);
     progressEl.textContent = "";
-    app.replaceChildren(
-      h(
-        "section",
-        { class: "card" },
-        h("p", { class: "load-error", role: "alert" }, "Không tải được bộ thẻ. Hãy mở trang qua một máy chủ HTTP (ví dụ: python3 -m http.server) rồi tải lại.")
-      )
-    );
+    app.replaceChildren(h("section", { class: "card" }, h("p", { class: "load-error", role: "alert" }, S().loadError)));
   }
 }
 
