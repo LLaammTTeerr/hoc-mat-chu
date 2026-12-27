@@ -69,6 +69,10 @@ node tools/test-quiz.mjs
 ```
 
 ```bash
+node tools/test-app.mjs
+```
+
+```bash
 python3 tools/verify_sources.py --cedict path/to/cedict_1_0_ts_utf-8_mdbg.txt --nom
 ```
 

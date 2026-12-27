@@ -488,7 +488,8 @@ async function loadLevel(deckId, levelId) {
     }
   }
   newRound(d);
-  state.decks[`${deckId}/${levelId}`] = d;
+  // A level asked for twice while loading keeps the first copy: it is the one on screen.
+  state.decks[`${deckId}/${levelId}`] ||= d;
 }
 
 async function init() {
